@@ -24,7 +24,7 @@ The script applies each edit on its own and keeps it only if the file has fewer 
 - `bin/`            the solver builds the cases need (not in git)
 - `.env`            for LLM api key
 
-## Commands (WSL terminal, from /<...>/lpr)
+## Setup (from /<...>/lpr)
 
     LPR_MODEL=gemini-3.5-flash python3 scripts/llm_shrink.py cases/cast-case10   # defaults: start ddsmt_best.smt2, 15 rounds, stop after 5 rounds with nothing kept
     scripts/ddsmt_best.sh CASE [hybrid|ddmin|hierarchical] [SECONDS]
