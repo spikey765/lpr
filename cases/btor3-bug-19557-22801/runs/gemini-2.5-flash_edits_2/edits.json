@@ -1,0 +1,37 @@
+[
+  {
+    "find": "(bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4))))))",
+    "replace": "(_ bv0 7)",
+    "result": "failure lost"
+  },
+  {
+    "find": "((_ zero_extend 3) (select a (_ bv0 4)))",
+    "replace": "(_ bv0 7)",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4)))",
+    "replace": "a",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_ bv0 7)",
+    "replace": "(_ bv0 1)",
+    "result": "not smaller"
+  },
+  {
+    "find": "(_ bv1 7)",
+    "replace": "(_ bv1 1)",
+    "result": "not smaller"
+  },
+  {
+    "find": "(bvnot ((_ zero_extend 6) (select a (_ bv0 4))))",
+    "replace": "(_ bv0 7)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_ bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4)))))",
+    "replace": "(_ bv0 7)",
+    "result": "text not found exactly once"
+  }
+]

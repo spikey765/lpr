@@ -1,0 +1,81 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/btor3-bug-8222-10721/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 718,
+    "tokens": 300
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(concat (select a (_ bv0 4)) (_ bv0 13))",
+      "replace": "(_ bv0 17)"
+    },
+    "result": "failure lost",
+    "secs": 1.8,
+    "bytes": 718,
+    "tokens": 300
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(concat (bvnot (_ bv0 13)) (select a (_ bv0 4)))",
+      "replace": "(_ bv0 17)"
+    },
+    "result": "failure lost",
+    "secs": 1.8,
+    "bytes": 718,
+    "tokens": 300
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(concat (select a (_ bv0 4)) (_ bv0 2))",
+      "replace": "(_ bv0 6)"
+    },
+    "result": "failure lost",
+    "secs": 1.9,
+    "bytes": 718,
+    "tokens": 300
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(bvnot (bvcomp (_ bv0 3) (ite (= (_ bv1 1) ((_ extract 2 2) (ite (= (_ bv1 1) (select a (_ bv1 4))) ((_ zero_extend 2) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 2))))) (_ bv1 3) (_ bv0 3))))",
+      "replace": "(_ bv0 1)"
+    },
+    "result": "failure lost",
+    "secs": 1.9,
+    "bytes": 718,
+    "tokens": 300
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(select a (concat (_ bv1 1) (bvnot (_ bv0 3))))",
+      "replace": "(_ bv0 1)"
+    },
+    "result": "failure lost",
+    "secs": 1.9,
+    "bytes": 718,
+    "tokens": 300
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(store a (_ bv0 4) (select a (_ bv0 4)))",
+      "replace": "a"
+    },
+    "result": "failure lost",
+    "secs": 2.5,
+    "bytes": 718,
+    "tokens": 300
+  }
+]

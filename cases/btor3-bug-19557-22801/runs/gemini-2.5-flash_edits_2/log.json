@@ -1,0 +1,92 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/btor3-bug-19557-22801/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 439,
+    "tokens": 180
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4))))))",
+      "replace": "(_ bv0 7)"
+    },
+    "result": "failure lost",
+    "secs": 1.1,
+    "bytes": 439,
+    "tokens": 180
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "((_ zero_extend 3) (select a (_ bv0 4)))",
+      "replace": "(_ bv0 7)"
+    },
+    "result": "text not found exactly once",
+    "secs": 1.1,
+    "bytes": 439,
+    "tokens": 180
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4)))",
+      "replace": "a"
+    },
+    "result": "failure lost",
+    "secs": 1.2,
+    "bytes": 439,
+    "tokens": 180
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(_ bv0 7)",
+      "replace": "(_ bv0 1)"
+    },
+    "result": "not smaller",
+    "secs": 4.8,
+    "bytes": 439,
+    "tokens": 180
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(_ bv1 7)",
+      "replace": "(_ bv1 1)"
+    },
+    "result": "not smaller",
+    "secs": 4.8,
+    "bytes": 439,
+    "tokens": 180
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(bvnot ((_ zero_extend 6) (select a (_ bv0 4))))",
+      "replace": "(_ bv0 7)"
+    },
+    "result": "failure lost",
+    "secs": 6.0,
+    "bytes": 439,
+    "tokens": 180
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(_ bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4)))))",
+      "replace": "(_ bv0 7)"
+    },
+    "result": "text not found exactly once",
+    "secs": 6.0,
+    "bytes": 439,
+    "tokens": 180
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/btor3-bug-14814-36310/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 367,
+    "tokens": 148
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(_ bv0 14)",
+      "replace": "(_ bv0 1)"
+    },
+    "result": "not smaller",
+    "secs": 1.6,
+    "bytes": 367,
+    "tokens": 148
+  }
+]

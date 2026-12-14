@@ -1,0 +1,27 @@
+[
+  {
+    "find": "(bvcomp (_ bv0 3) (ite (= (_ bv1 1) ((_ extract 2 2) (ite (= (_ bv1 1) (select a (_ bv1 4))) ((_ zero_extend 2) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 2))))) (_ bv1 3) (_ bv0 3)))",
+    "replace": "(_ bv0 1)",
+    "result": "failure lost"
+  },
+  {
+    "find": "((_ extract 13 13) (ite (= (_ bv1 1) (select (store a (_ bv0 4) (select a (_ bv0 4))) ((_ zero_extend 2) v))) (concat (bvnot (_ bv0 13)) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 13))))",
+    "replace": "(_ bv0 1)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(select a (concat (_ bv1 1) (bvnot (_ bv0 3))))",
+    "replace": "(_ bv0 1)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(select (store a (_ bv0 4) (_ bv0 1)) (concat (bvnot (_ bv0 3)) (select a (_ bv0 4))))",
+    "replace": "(_ bv0 1)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvnot (bvand (select a (concat (_ bv1 1) (bvnot (_ bv0 3)))) (bvnot (select (store a (_ bv0 4) (_ bv0 1)) (concat (bvnot (_ bv0 3)) (select a (_ bv0 4)))))))",
+    "replace": "(_ bv0 1)",
+    "result": "failure lost"
+  }
+]

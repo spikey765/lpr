@@ -1,0 +1,27 @@
+[
+  {
+    "find": "(declare-fun a () (Array (_ BitVec 1) (_ BitVec 1)))",
+    "replace": "(declare-fun a () (Array (_ BitVec 1) b))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_ bv0 14)",
+    "replace": "(_ bv0 1)",
+    "result": "not smaller"
+  },
+  {
+    "find": "(_ zero_extend 13)",
+    "replace": "(_ zero_extend 0)",
+    "result": "not smaller"
+  },
+  {
+    "find": "(_ zero_extend 13)",
+    "replace": "(_ zero_extend 1)",
+    "result": "not smaller"
+  },
+  {
+    "find": "(_ bv0 14)",
+    "replace": "(_ bv0 2)",
+    "result": "not smaller"
+  }
+]
