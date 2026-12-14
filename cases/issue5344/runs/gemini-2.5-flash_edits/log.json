@@ -1,0 +1,158 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/issue5344/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 779,
+    "tokens": 375
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(ite ((_ is b) (j i)) true false)",
+      "replace": "((_ is b) (j i))"
+    },
+    "result": "kept",
+    "secs": 56.6,
+    "bytes": 762,
+    "tokens": 370
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(or (f (g p (d o)) (_ bv1 3)))",
+      "replace": "(f (g p (d o)) (_ bv1 3))"
+    },
+    "result": "kept",
+    "secs": 56.8,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+      "replace": "(and (not ((_ is r) (j i))) ((_ is b) (j i)))"
+    },
+    "result": "not smaller",
+    "secs": 116.2,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+      "replace": "((_ is b) (j i))"
+    },
+    "result": "failure lost",
+    "secs": 169.6,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+      "replace": "(b (c (n i)) (n i))"
+    },
+    "result": "failure lost",
+    "secs": 169.7,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 169.8,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3))))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 169.9,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(not (f (g p o) (_ bv1 3)))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 170.0,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+      "replace": "(g (m i) (d (n i)))"
+    },
+    "result": "failure lost",
+    "secs": 246.9,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3)) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))))",
+      "replace": "(and (not (f (g p o) (_ bv1 3))) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))))"
+    },
+    "result": "failure lost",
+    "secs": 247.0,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "((_ is b) (j i))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 247.1,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "((_ is r) (n i))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 247.2,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(= (m q) (_ bv1 3))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 247.3,
+    "bytes": 757,
+    "tokens": 367
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "find": "(abs (str.len a))",
+    "replace": "(str.len a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.from_int (str.len (str.substr a 0 1)))",
+    "replace": "(str.from_int (str.len a))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-fun a () String)",
+    "replace": "(declare-const a String)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun b () String)",
+    "replace": "(declare-const b String)",
+    "result": "kept"
+  },
+  {
+    "find": "(str.from_int 0)",
+    "replace": "(str.from_int 0)",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(str.from_int (str.len b))",
+    "replace": "(str.from_int (str.len b))",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(str.substr a 0 1)",
+    "replace": "a",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.from_int (str.len a))",
+    "replace": "a",
+    "result": "failure lost"
+  },
+  {
+    "find": "(abs (str.len a))",
+    "replace": "(str.len a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.from_int (str.len (str.substr a 0 1)))",
+    "replace": "(str.from_int (str.len a))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace (str.from_int (str.len b)) (str.from_int 0) \"\")",
+    "replace": "(str.from_int (str.len b))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.from_int (abs (str.len a)))",
+    "replace": "(str.from_int (str.len a))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-const a String)",
+    "replace": "(declare-fun a () String)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-const b String)",
+    "replace": "(declare-fun b () String)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(str.from_int 0)",
+    "replace": "(int.to.str 0)",
+    "result": "text not found exactly once"
+  }
+]

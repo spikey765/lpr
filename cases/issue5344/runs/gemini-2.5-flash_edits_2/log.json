@@ -1,0 +1,433 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/issue5344/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 779,
+    "tokens": 375
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(ite ((_ is r) (j i)) false (ite ((_ is b) (j i)) true false)))",
+      "replace": "(ite ((_ is r) (j i)) false ((_ is b) (j i))))"
+    },
+    "result": "kept",
+    "secs": 66.6,
+    "bytes": 762,
+    "tokens": 370
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(((r) (b (c (_ BitVec 3)) (d a)))))",
+      "replace": "((r) (b (c (_ BitVec 3)) (d a)))"
+    },
+    "result": "failure lost",
+    "secs": 66.7,
+    "bytes": 762,
+    "tokens": 370
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 66.8,
+    "bytes": 762,
+    "tokens": 370
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(or (f (g p (d o)) (_ bv1 3)))",
+      "replace": "(f (g p (d o)) (_ bv1 3))"
+    },
+    "result": "kept",
+    "secs": 67.0,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(and (= o (n q)) (= (m q) (_ bv1 3)))",
+      "replace": "(= o (n q))"
+    },
+    "result": "failure lost",
+    "secs": 67.1,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "((i h))",
+      "replace": "(i h)"
+    },
+    "result": "failure lost",
+    "secs": 88.8,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "((i l))",
+      "replace": "(i l)"
+    },
+    "result": "failure lost",
+    "secs": 88.9,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "((o a) (p (_ BitVec 3)))",
+      "replace": "(o a) (p (_ BitVec 3))"
+    },
+    "result": "failure lost",
+    "secs": 89.0,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "((a 0))",
+      "replace": "(a 0)"
+    },
+    "result": "failure lost",
+    "secs": 89.1,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "((_ BitVec 3) a)",
+      "replace": "(_ BitVec 3) a"
+    },
+    "result": "failure lost",
+    "secs": 89.2,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(d (n i))",
+      "replace": "r"
+    },
+    "result": "failure lost",
+    "secs": 344.7,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(g (_ bv1 3) o)",
+      "replace": "o"
+    },
+    "result": "failure lost",
+    "secs": 344.8,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(g (m i) (n i))",
+      "replace": "r"
+    },
+    "result": "kept",
+    "secs": 345.0,
+    "bytes": 743,
+    "tokens": 357
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(b (c (n i)) (n i))",
+      "replace": "r"
+    },
+    "result": "failure lost",
+    "secs": 345.1,
+    "bytes": 743,
+    "tokens": 357
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(f (j i) (k i))",
+      "replace": "false"
+    },
+    "result": "kept",
+    "secs": 345.4,
+    "bytes": 733,
+    "tokens": 347
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(= false (ite ((_ is r) (j i)) false ((_ is b) (j i))))",
+      "replace": "(or ((_ is r) (j i)) (not ((_ is b) (j i))))"
+    },
+    "result": "kept",
+    "secs": 402.5,
+    "bytes": 722,
+    "tokens": 345
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(= r (ite ((_ is r) (n i)) r (ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))))",
+      "replace": "(or ((_ is r) (n i)) (= r (ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))))"
+    },
+    "result": "kept",
+    "secs": 402.6,
+    "bytes": 719,
+    "tokens": 344
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(g (m i) (d (n i)))",
+      "replace": "r"
+    },
+    "result": "failure lost",
+    "secs": 402.7,
+    "bytes": 719,
+    "tokens": 344
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(not (f (g p o) (_ bv1 3)))",
+      "replace": "(= (f (g p o) (_ bv1 3)) false)"
+    },
+    "result": "not smaller",
+    "secs": 402.7,
+    "bytes": 719,
+    "tokens": 344
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(j q)",
+      "replace": "o"
+    },
+    "result": "failure lost",
+    "secs": 402.8,
+    "bytes": 719,
+    "tokens": 344
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(or ((_ is r) (j i)) (not ((_ is b) (j i))))",
+      "replace": "(not ((_ is b) (j i)))"
+    },
+    "result": "failure lost",
+    "secs": 460.7,
+    "bytes": 719,
+    "tokens": 344
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(not (f (g p o) (_ bv1 3)))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 460.8,
+    "bytes": 719,
+    "tokens": 344
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(f (g p (d o)) (_ bv1 3))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 460.9,
+    "bytes": 719,
+    "tokens": 344
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(= o (n q))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 461.0,
+    "bytes": 719,
+    "tokens": 344
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(= (k q) (_ bv1 3))",
+      "replace": "true"
+    },
+    "result": "kept",
+    "secs": 461.2,
+    "bytes": 704,
+    "tokens": 333
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(declare-fun k (h) (_ BitVec 3))",
+      "replace": ""
+    },
+    "result": "kept",
+    "secs": 506.2,
+    "bytes": 671,
+    "tokens": 321
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(and true (= (j q) (g (_ bv1 3) o)))",
+      "replace": "(= (j q) (g (_ bv1 3) o))"
+    },
+    "result": "kept",
+    "secs": 506.4,
+    "bytes": 660,
+    "tokens": 317
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+      "replace": "(g (m i) (d (n i)))"
+    },
+    "result": "kept",
+    "secs": 506.6,
+    "bytes": 632,
+    "tokens": 299
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(declare-const x Bool)",
+      "replace": ""
+    },
+    "result": "kept",
+    "secs": 506.8,
+    "bytes": 609,
+    "tokens": 294
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": "(or ((_ is r) (j i)) (not ((_ is b) (j i))))",
+      "replace": "((_ is r) (j i))"
+    },
+    "result": "failure lost",
+    "secs": 551.1,
+    "bytes": 609,
+    "tokens": 294
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": "(or ((_ is r) (n i)) (= r (g (m i) (d (n i)))))",
+      "replace": "(=> ((_ is b) (n i)) (= r (g (m i) (d (n i)))))"
+    },
+    "result": "not smaller",
+    "secs": 551.1,
+    "bytes": 609,
+    "tokens": 294
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": "(exists ((q h)) (= (j q) (g (_ bv1 3) o)))",
+      "replace": "(= r (g (_ bv1 3) o))"
+    },
+    "result": "failure lost",
+    "secs": 551.2,
+    "bytes": 609,
+    "tokens": 294
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": "(= (m q) (_ bv1 3))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 551.3,
+    "bytes": 609,
+    "tokens": 294
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": "(c (_ BitVec 3))",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 551.4,
+    "bytes": 609,
+    "tokens": 294
+  },
+  {
+    "round": 9,
+    "edit": {
+      "find": "(c (_ BitVec 3))",
+      "replace": "(_ BitVec 3)"
+    },
+    "result": "failure lost",
+    "secs": 611.1,
+    "bytes": 609,
+    "tokens": 294
+  },
+  {
+    "round": 10,
+    "edit": {
+      "find": "(declare-sort h 0)",
+      "replace": "(declare-sort h)"
+    },
+    "result": "failure lost",
+    "secs": 666.2,
+    "bytes": 609,
+    "tokens": 294
+  },
+  {
+    "round": 10,
+    "edit": {
+      "find": "(declare-sort l 0)",
+      "replace": "(declare-sort l)"
+    },
+    "result": "failure lost",
+    "secs": 666.3,
+    "bytes": 609,
+    "tokens": 294
+  },
+  {
+    "round": 10,
+    "edit": {
+      "find": "(c (_ BitVec 3))",
+      "replace": "(_ (_ BitVec 3))"
+    },
+    "result": "not smaller",
+    "secs": 666.3,
+    "bytes": 609,
+    "tokens": 294
+  }
+]

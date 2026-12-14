@@ -1,0 +1,132 @@
+[
+  {
+    "find": "(or (f (g p (d o)) (_ bv1 3)))",
+    "replace": "(f (g p (d o)) (_ bv1 3))",
+    "result": "kept"
+  },
+  {
+    "find": "(ite ((_ is b) (j i)) true false)",
+    "replace": "((_ is b) (j i))",
+    "result": "kept"
+  },
+  {
+    "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": "(b (c (n i)) (n i))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x",
+    "replace": "(ite true",
+    "result": "not smaller"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+    "replace": "(not ((_ is r) (j i)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(b (c (n i)) (n i))",
+    "replace": "(b (m i) (n i))",
+    "result": "kept"
+  },
+  {
+    "find": "(and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))",
+    "replace": "(= (j q) (g (_ bv1 3) o))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(and (= o (n q)) (= (m q) (_ bv1 3)))",
+    "replace": "(= o (n q))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(g (_ bv1 3) o)",
+    "replace": "(g p o)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(= (m q) (_ bv1 3))",
+    "replace": "(= (m q) p)",
+    "result": "kept"
+  },
+  {
+    "find": "(= (k q) (_ bv1 3))",
+    "replace": "(= (k q) p)",
+    "result": "kept"
+  },
+  {
+    "find": "(f (g p o) (_ bv1 3))",
+    "replace": "(f (g p o) p)",
+    "result": "kept"
+  },
+  {
+    "find": "(f (g p (d o)) (_ bv1 3))",
+    "replace": "(f (g p (d o)) p)",
+    "result": "kept"
+  },
+  {
+    "find": "(and (not (f (g p o) p)) (f (g p (d o)) p)",
+    "replace": "(and (f (g p (d o)) p)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite ((_ is r) (n i)) r (ite x (b (m i) (n i)) (g (m i) (d (n i)))))",
+    "replace": "(ite x (b (m i) (n i)) (g (m i) (d (n i))))",
+    "result": "kept"
+  },
+  {
+    "find": "(and (= (k q) p) (= (j q) (g (_ bv1 3) o)))",
+    "replace": "(= (k q) p)",
+    "result": "failure lost"
+  },
+  {
+    "find": "((_ is b) (j i))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": " (exists ((q h)) (and (= (k q) p) (= (j q) (g (_ bv1 3) o)))))",
+    "replace": ")",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-datatypes ((a 0)) (((r) (b (c (_ BitVec 3)) (d a)))))",
+    "replace": "(declare-datatype a ((r) (b (c (_ BitVec 3)) (d a))))",
+    "result": "kept"
+  },
+  {
+    "find": "(_ bv1 3)",
+    "replace": "#b001",
+    "result": "kept"
+  },
+  {
+    "find": "((r)",
+    "replace": "(r",
+    "result": "failure lost"
+  },
+  {
+    "find": "(exists ((o a) (p (_ BitVec 3)))",
+    "replace": "(exists ((o a) (p (_ BitVec 3)) (q l))",
+    "result": "not smaller"
+  },
+  {
+    "find": "(exists ((q l)) (and (= o (n q)) (= (m q) p)))",
+    "replace": "(and (= o (n q)) (= (m q) p))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(and (= o (n q)) (= (m q) p))",
+    "replace": "(= (m q) p)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x (b (m i) (n i)) (g (m i) (d (n i))))",
+    "replace": "(b (m i) (n i))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+    "replace": "((_ is b) (j i))",
+    "result": "failure lost"
+  }
+]

@@ -1,0 +1,7 @@
+(declare-fun a () (Array (_ BitVec 32) (_ BitVec 8)))
+(declare-fun b () (Array (_ BitVec 32) (_ BitVec 8)))
+(declare-fun j () (_ BitVec 32))
+(declare-fun k () (_ BitVec 32))
+(declare-fun m () (_ BitVec 32))
+(assert (= (_ bv1 1) (bvnor (bvcomp (_ bv0 32) (bvor (_ bv1 32) (bvlshr ((_ zero_extend 24) (select b (_ bv1 32))) ((_ zero_extend 24) (select b (bvadd k (_ bv2 32))))))) (bvsmod (_ bv1 1) (bvshl (ite (= b (store (store (store (store a (bvadd j (_ bv3 32)) (_ bv0 8)) (bvsdiv m (_ bv2 32)) (_ bv0 8)) (bvadd j (_ bv1 32)) (_ bv0 8)) j ((_ extract 7 0) j))) (_ bv1 1) (_ bv0 1)) (bvnot (ite (= (_ bv1 32) (bvor ((_ zero_extend 24) (select a m)) (bvadd (bvor (concat (_ bv0 24) (select a (bvnor m (_ bv0 32)))) (bvadd (_ bv1 32) (concat (_ bv0 24) (select a (_ bv1 32))))) ((_ zero_extend 24) (select a (bvadd m (_ bv2 32))))))) (_ bv1 1) (_ bv0 1))))))))
+(check-sat)

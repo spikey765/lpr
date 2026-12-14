@@ -1,0 +1,67 @@
+[
+  {
+    "find": "(abs (str.len a))",
+    "replace": "(str.len a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace (str.from_int 0) (str.from_int (str.len (str.substr a 0 1))) \"\")",
+    "replace": "(str.replace \"0\" (str.from_int (str.len (str.substr a 0 1))) \"\")",
+    "result": "kept"
+  },
+  {
+    "find": "(str.replace (str.from_int 0) (str.replace (str.from_int (str.len b)) (str.from_int 0) \"\") (str.replace (str.from_int (abs (str.len a))) (str.from_int (str.len b)) (str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))))",
+    "replace": "(str.replace \"0\" (str.replace (str.from_int (str.len b)) (str.from_int 0) \"\") (str.replace (str.from_int (abs (str.len a))) (str.from_int (str.len b)) (str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))))",
+    "result": "kept"
+  },
+  {
+    "find": "(str.replace (str.from_int (str.len b)) (str.from_int 0) \"\")",
+    "replace": "(str.replace (str.from_int (str.len b)) \"0\" \"\")",
+    "result": "kept"
+  },
+  {
+    "find": "(str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "replace": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun a () String)",
+    "replace": "(declare-const a String)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun b () String)",
+    "replace": "(declare-const b String)",
+    "result": "kept"
+  },
+  {
+    "find": "(str.substr a 0 1)",
+    "replace": "(str.at a 0)",
+    "result": "kept"
+  },
+  {
+    "find": "(str.replace \"0\" (str.from_int (str.len (str.at a 0))) \"\")",
+    "replace": "\"0\"",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "replace": "(ite (= (str.len b) 0) (str.from_int (str.len a)) \"0\")",
+    "result": "not smaller"
+  },
+  {
+    "find": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "replace": "\"\"",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.from_int (str.len b))",
+    "replace": "\"0\"",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(str.from_int (abs (str.len a)))",
+    "replace": "(str.from_int (str.len a))",
+    "result": "failure lost"
+  }
+]

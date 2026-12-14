@@ -1,0 +1,213 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/btor3-bug-19557-22801/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 439,
+    "tokens": 180
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvand (_ bv1 1) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4)))",
+      "replace": "(select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4))"
+    },
+    "result": "kept",
+    "secs": 69.0,
+    "bytes": 421,
+    "tokens": 172
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvcomp (_ bv0 1) (bvand (_ bv1 1) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4))))",
+      "replace": "(bvnot (bvand (_ bv1 1) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4))))"
+    },
+    "result": "text not found exactly once",
+    "secs": 69.0,
+    "bytes": 421,
+    "tokens": 172
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4))))))",
+      "replace": "(bvnot (select a (_ bv0 4)))"
+    },
+    "result": "failure lost",
+    "secs": 69.0,
+    "bytes": 421,
+    "tokens": 172
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvnot (bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4)))))))",
+      "replace": "(select a (_ bv0 4))"
+    },
+    "result": "failure lost",
+    "secs": 69.0,
+    "bytes": 421,
+    "tokens": 172
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(not (= (_ bv0 1) (bvand (bvnot (bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4))))))) (bvcomp (_ bv0 1) (bvand (_ bv1 1) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4))))))))",
+      "replace": "(bvand (bvnot (bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4))))))) (bvcomp (_ bv0 1) (bvand (_ bv1 1) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4))))))"
+    },
+    "result": "text not found exactly once",
+    "secs": 69.1,
+    "bytes": 421,
+    "tokens": 172
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(not (= (_ bv0 1) (bvand (bvnot (bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4))))))) (bvcomp (_ bv0 1) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4)))))))",
+      "replace": "(bvnot (bvand (bvnot (bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4))))))) (bvcomp (_ bv0 1) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4))))))"
+    },
+    "result": "failure lost",
+    "secs": 354.6,
+    "bytes": 421,
+    "tokens": 172
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(bvcomp (_ bv0 1) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4))))",
+      "replace": "(bvnot (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4))))"
+    },
+    "result": "kept",
+    "secs": 354.7,
+    "bytes": 410,
+    "tokens": 167
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(not (= (_ bv0 1) (bvand (bvnot (bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4))))))) (bvnot (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4)))))))",
+      "replace": "(bvand (bvnot (bvcomp (_ bv0 7) (bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4))))))) (bvnot (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4))))))"
+    },
+    "result": "failure lost",
+    "secs": 436.0,
+    "bytes": 410,
+    "tokens": 167
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4)))",
+      "replace": "(ite (= (select a (_ bv0 4)) (_ bv0 1)) (select a (_ bv1 4)) (_ bv1 1))"
+    },
+    "result": "failure lost",
+    "secs": 436.1,
+    "bytes": 410,
+    "tokens": 167
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(bvadd (_ bv1 7) (bvnot ((_ zero_extend 6) (select a (_ bv0 4)))))",
+      "replace": "(bvneg ((_ zero_extend 6) (select a (_ bv0 4))))"
+    },
+    "result": "kept",
+    "secs": 497.3,
+    "bytes": 392,
+    "tokens": 159
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(bvnot (bvcomp (_ bv0 7) (bvneg ((_ zero_extend 6) (select a (_ bv0 4))))))",
+      "replace": "(select a (_ bv0 4))"
+    },
+    "result": "failure lost",
+    "secs": 576.8,
+    "bytes": 392,
+    "tokens": 159
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(= (_ bv0 1) (bvand (bvnot (bvcomp (_ bv0 7) (bvneg ((_ zero_extend 6) (select a (_ bv0 4)))))) (bvnot (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))) (_ bv0 4)))))))",
+      "replace": "(= false (bvand (bvnot (bvcomp (_ bv0 7) (bvneg ((_ zero_extend 6) (select a (_ bv0 4)))))) (bvnot (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) false) (_ bv1 4))) (_ bv0 4)))))))"
+    },
+    "result": "failure lost",
+    "secs": 649.0,
+    "bytes": 392,
+    "tokens": 159
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))",
+      "replace": "(select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) false) (_ bv1 4))"
+    },
+    "result": "failure lost",
+    "secs": 649.1,
+    "bytes": 392,
+    "tokens": 159
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(bvneg ((_ zero_extend 6) (select a (_ bv0 4))))",
+      "replace": "(_ bv127 7)"
+    },
+    "result": "failure lost",
+    "secs": 691.9,
+    "bytes": 392,
+    "tokens": 159
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(select (store (store a (_ bv0 4) (_ bv1 1)) ((_ zero_extend 3) (select a (_ bv0 4))) (_ bv0 1)) (_ bv1 4))",
+      "replace": "(_ bv0 1)"
+    },
+    "result": "failure lost",
+    "secs": 692.0,
+    "bytes": 392,
+    "tokens": 159
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "((_ zero_extend 3) (select a (_ bv0 4)))",
+      "replace": "(_ bv1 4)"
+    },
+    "result": "text not found exactly once",
+    "secs": 692.0,
+    "bytes": 392,
+    "tokens": 159
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(select (store (store a (_ bv0 4) (_ bv1 1)) (_ bv1 4) (_ bv0 1)) (_ bv0 4))",
+      "replace": "(_ bv1 1)"
+    },
+    "result": "text not found exactly once",
+    "secs": 692.0,
+    "bytes": 392,
+    "tokens": 159
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(bvnot (bvcomp (_ bv0 7) (_ bv127 7)))",
+      "replace": "(_ bv1 1)"
+    },
+    "result": "text not found exactly once",
+    "secs": 692.0,
+    "bytes": 392,
+    "tokens": 159
+  }
+]

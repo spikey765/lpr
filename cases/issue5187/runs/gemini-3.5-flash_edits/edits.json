@@ -1,0 +1,77 @@
+[
+  {
+    "find": "(set-logic QF_ANIA)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-const v Bool)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(push)\n",
+    "replace": "",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(pop)\n",
+    "replace": "",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": " (select (store a true 0) v)",
+    "replace": " 1",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-const a (Array Bool Int))\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(store a true 0)",
+    "replace": "a",
+    "result": "failure lost"
+  },
+  {
+    "find": " (div 2 2)",
+    "replace": " 1",
+    "result": "failure lost"
+  },
+  {
+    "find": "(div 1 (div 2 2))",
+    "replace": "1",
+    "result": "failure lost"
+  },
+  {
+    "find": " (select (store a true 0) v)",
+    "replace": " (select a v)",
+    "result": "failure lost"
+  },
+  {
+    "find": " (div 2 2)",
+    "replace": " 1",
+    "result": "failure lost"
+  },
+  {
+    "find": " (div 1 (div 2 2))",
+    "replace": " 1",
+    "result": "failure lost"
+  },
+  {
+    "find": " (select (store a true 0) v)",
+    "replace": " (select a v)",
+    "result": "failure lost"
+  },
+  {
+    "find": " (store a true 0)",
+    "replace": " a",
+    "result": "failure lost"
+  },
+  {
+    "find": "(* 3 i)",
+    "replace": "i",
+    "result": "failure lost"
+  }
+]

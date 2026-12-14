@@ -1,0 +1,2831 @@
+[tool-version] Z3 5.1.0
+[mk-app] #1 true
+[mk-app] #2 false
+[mk-app] #1 true
+[mk-app] #2 false
+[mk-app] #3 pi
+[mk-app] #4 euler
+[mk-var] datatype#0 0
+[mk-var] datatype#1 1
+[mk-app] datatype#2 insert datatype#0 datatype#1
+[mk-app] datatype#3 pattern datatype#2
+[mk-app] datatype#4 head datatype#2
+[mk-app] datatype#5 = datatype#0 datatype#4
+[mk-quant] datatype#6 constructor_accessor_axiom 2 datatype#3 datatype#5
+[attach-var-names] datatype#6 (;k!0) (;List)
+[mk-app] datatype#7 tail datatype#2
+[mk-app] datatype#8 = datatype#1 datatype#7
+[mk-quant] datatype#9 constructor_accessor_axiom 2 datatype#3 datatype#8
+[attach-var-names] datatype#9 (;k!0) (;List)
+[mk-app] #5 bv
+[attach-meaning] #5 bv #b0
+[mk-var] #6 0
+[mk-var] #7 1
+[mk-var] #8 2
+[mk-var] #9 3
+[mk-var] #10 4
+[mk-var] #11 5
+[mk-var] #12 6
+[mk-var] #13 7
+[mk-var] #14 8
+[mk-var] #15 9
+[mk-var] #16 10
+[mk-var] #17 11
+[mk-var] #18 12
+[mk-var] #19 13
+[mk-var] #20 14
+[mk-app] #21 + #14 #12
+[attach-enode] #1 0
+[attach-enode] #2 0
+[mk-app] #22 Int
+[attach-meaning] #22 arith 1
+[mk-app] #23 < #22 #22
+[mk-app] #24 not #23
+[mk-app] #25 not #24
+[mk-app] #26 e
+[mk-app] #27 c
+[mk-app] #28 g
+[mk-app] #29 to_real #27
+[mk-app] #30 to_real #28
+[mk-app] #31 / #29 #30
+[mk-app] #32 d
+[mk-app] #33 i
+[mk-app] #34 to_real #32
+[mk-app] #35 to_real #33
+[mk-app] #36 / #34 #35
+[mk-app] #37 + #31 #36
+[mk-app] #38 f
+[mk-app] #39 to_real #38
+[mk-app] #40 + #39 #36
+[mk-app] #41 + #40
+[mk-app] #42 * #41 #35
+[mk-app] #43 + #37 #42
+[mk-app] #44 Int
+[attach-meaning] #44 arith 0
+[mk-app] #45 to_real #26
+[mk-app] #46 = #45 #43
+[mk-app] #47 to_real #44
+[mk-app] #48 = #43 #47
+[mk-app] #49 and #46 #48
+[mk-app] #50 or #25 #49
+[mk-app] #51 h
+[mk-app] #52 * #51 #26
+[mk-app] #53 b
+[mk-app] #54 to_real #53
+[mk-app] #55 to_real #51
+[mk-app] #56 / #54 #55
+[mk-app] #57 - #31 #56
+[mk-app] #58 * #57
+[mk-app] #59 Int
+[attach-meaning] #59 arith 2
+[mk-app] #60 to_real #59
+[mk-app] #61 + #58 #60
+[mk-app] #62 a
+[mk-app] #63 to_real #62
+[mk-app] #64 / #63 #56
+[mk-app] #65 + #64
+[mk-app] #66 - #61 #65
+[mk-app] #67 to_real #52
+[mk-app] #68 / #67 #66
+[mk-app] #69 + #68
+[mk-app] #70 + #69
+[mk-app] #71 Int
+[attach-meaning] #71 arith 6
+[mk-app] #72 to_real #71
+[mk-app] #73 <= #70 #72
+[mk-app] #74 not #73
+[mk-app] #75 > #27 #22
+[mk-app] #76 = #74 #75
+[mk-app] #77 * #72
+[mk-app] #78 + #77
+[mk-app] #79 - #78 #56
+[mk-app] #80 + #79
+[mk-app] #81 * #36
+[mk-app] #82 + #81 #60
+[mk-app] #83 * #31
+[mk-app] #84 * #82 #83
+[mk-app] #85 + #80 #84
+[mk-app] #86 + #85
+[mk-app] #87 to_real #22
+[mk-app] #88 = #86 #87
+[mk-app] #89 and #50 #76 #88
+[mk-app] #90 <= #22 #22
+[mk-app] #91 not #90
+[inst-discovered] theory-solving 0x0 arith# ; #23
+[mk-app] #92 = #23 #91
+[instance] 0x0 #92
+[attach-enode] #92 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #90
+[mk-app] #92 = #90 #1
+[instance] 0x0 #92
+[attach-enode] #92 0
+[end-of-instance]
+[mk-app] #92 not #1
+[inst-discovered] theory-solving 0x0 basic# ; #92
+[mk-app] #93 = #92 #2
+[instance] 0x0 #93
+[attach-enode] #93 0
+[end-of-instance]
+[mk-app] #92 not #2
+[inst-discovered] theory-solving 0x0 basic# ; #92
+[mk-app] #93 = #92 #1
+[instance] 0x0 #93
+[attach-enode] #93 0
+[end-of-instance]
+[mk-app] #92 not #1
+[inst-discovered] theory-solving 0x0 basic# ; #92
+[mk-app] #93 = #92 #2
+[instance] 0x0 #93
+[attach-enode] #93 0
+[end-of-instance]
+[mk-app] #92 + #36 #39
+[inst-discovered] theory-solving 0x0 arith# ; #40
+[mk-app] #93 = #40 #92
+[instance] 0x0 #93
+[attach-enode] #93 0
+[end-of-instance]
+[mk-app] #93 * #36 #35
+[mk-app] #94 * #39 #35
+[mk-app] #95 + #93 #94
+[mk-app] #96 * #92 #35
+[inst-discovered] theory-solving 0x0 arith# ; #96
+[mk-app] #97 = #96 #95
+[instance] 0x0 #97
+[attach-enode] #97 0
+[end-of-instance]
+[mk-app] #92 * #35 #36
+[inst-discovered] theory-solving 0x0 arith# ; #93
+[mk-app] #96 = #93 #92
+[instance] 0x0 #96
+[attach-enode] #96 0
+[end-of-instance]
+[mk-app] #96 * #35 #39
+[inst-discovered] theory-solving 0x0 arith# ; #94
+[mk-app] #97 = #94 #96
+[instance] 0x0 #97
+[attach-enode] #97 0
+[end-of-instance]
+[mk-app] #97 + #92 #96
+[mk-app] #98 + #31 #36 #92 #96
+[mk-app] #99 + #31 #36 #97
+[inst-discovered] theory-solving 0x0 arith# ; #99
+[mk-app] #100 = #99 #98
+[instance] 0x0 #100
+[attach-enode] #100 0
+[end-of-instance]
+[mk-app] #99 Real
+[attach-meaning] #99 arith (- 1)
+[mk-app] #100 * #99 #31
+[attach-meaning] #99 arith (- 1)
+[mk-app] #101 * #99 #36
+[attach-meaning] #99 arith (- 1)
+[mk-app] #102 * #99 #92
+[attach-meaning] #99 arith (- 1)
+[mk-app] #103 * #99 #96
+[mk-app] #104 Real
+[attach-meaning] #104 arith 0
+[mk-app] #105 + #100 #101 #45 #102 #103
+[attach-meaning] #99 arith (- 1)
+[mk-app] #106 * #99 #45
+[mk-app] #107 + #31 #36 #106 #92 #96
+[mk-app] #100 = #107 #104
+[mk-app] #101 = #45 #98
+[inst-discovered] theory-solving 0x0 arith# ; #101
+[mk-app] #102 = #101 #100
+[instance] 0x0 #102
+[attach-enode] #102 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #47
+[mk-app] #101 = #47 #104
+[instance] 0x0 #101
+[attach-enode] #101 0
+[end-of-instance]
+[mk-app] #101 = #98 #104
+[mk-app] #102 and #100 #101
+[mk-app] #103 or #2 #102
+[inst-discovered] theory-solving 0x0 basic# ; #103
+[mk-app] #105 = #103 #102
+[instance] 0x0 #105
+[attach-enode] #105 0
+[end-of-instance]
+[mk-app] #103 * #26 #51
+[inst-discovered] theory-solving 0x0 arith# ; #52
+[mk-app] #105 = #52 #103
+[instance] 0x0 #105
+[attach-enode] #105 0
+[end-of-instance]
+[mk-app] #105 * #45 #55
+[mk-app] #108 to_real #103
+[inst-discovered] theory-solving 0x0 arith# ; #108
+[mk-app] #109 = #108 #105
+[instance] 0x0 #109
+[attach-enode] #109 0
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #103 * #99 #56
+[mk-app] #108 + #31 #103
+[inst-discovered] theory-solving 0x0 arith# ; #57
+[mk-app] #109 = #57 #108
+[instance] 0x0 #109
+[attach-enode] #109 0
+[end-of-instance]
+[mk-app] #109 * #108
+[inst-discovered] theory-solving 0x0 arith# ; #109
+[mk-app] #110 = #109 #108
+[instance] 0x0 #110
+[attach-enode] #110 0
+[end-of-instance]
+[mk-app] #109 Real
+[attach-meaning] #109 arith 2
+[inst-discovered] theory-solving 0x0 arith# ; #60
+[mk-app] #110 = #60 #109
+[instance] 0x0 #110
+[attach-enode] #110 0
+[end-of-instance]
+[mk-app] #110 + #109 #31 #103
+[mk-app] #111 + #108 #109
+[inst-discovered] theory-solving 0x0 arith# ; #111
+[mk-app] #112 = #111 #110
+[instance] 0x0 #112
+[attach-enode] #112 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #65
+[mk-app] #111 = #65 #64
+[instance] 0x0 #111
+[attach-enode] #111 0
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #111 * #99 #64
+[mk-app] #112 + #110 #111
+[mk-app] #113 - #110 #64
+[inst-discovered] theory-solving 0x0 arith# ; #113
+[mk-app] #114 = #113 #112
+[instance] 0x0 #114
+[attach-enode] #114 0
+[end-of-instance]
+[mk-app] #113 + #109 #31 #103 #111
+[mk-app] #114 / #105 #113
+[mk-app] #115 + #114
+[inst-discovered] theory-solving 0x0 arith# ; #115
+[mk-app] #116 = #115 #114
+[instance] 0x0 #116
+[attach-enode] #116 0
+[end-of-instance]
+[mk-app] #115 Real
+[attach-meaning] #115 arith 6
+[inst-discovered] theory-solving 0x0 arith# ; #72
+[mk-app] #116 = #72 #115
+[instance] 0x0 #116
+[attach-enode] #116 0
+[end-of-instance]
+[mk-app] #116 <= #114 #115
+[mk-app] #117 not #116
+[mk-app] #118 <= #27 #22
+[mk-app] #119 not #118
+[inst-discovered] theory-solving 0x0 arith# ; #75
+[mk-app] #120 = #75 #119
+[instance] 0x0 #120
+[attach-enode] #120 0
+[end-of-instance]
+[mk-app] #120 = #116 #118
+[mk-app] #121 = #117 #119
+[inst-discovered] theory-solving 0x0 basic# ; #121
+[mk-app] #122 = #121 #120
+[instance] 0x0 #122
+[attach-enode] #122 0
+[end-of-instance]
+[mk-app] #117 * #115
+[inst-discovered] theory-solving 0x0 arith# ; #117
+[mk-app] #121 = #117 #115
+[instance] 0x0 #121
+[attach-enode] #121 0
+[end-of-instance]
+[mk-app] #117 + #115
+[inst-discovered] theory-solving 0x0 arith# ; #117
+[mk-app] #121 = #117 #115
+[instance] 0x0 #121
+[attach-enode] #121 0
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #117 + #115 #103
+[mk-app] #121 - #115 #56
+[inst-discovered] theory-solving 0x0 arith# ; #121
+[mk-app] #122 = #121 #117
+[instance] 0x0 #122
+[attach-enode] #122 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #81
+[mk-app] #121 = #81 #36
+[instance] 0x0 #121
+[attach-enode] #121 0
+[end-of-instance]
+[mk-app] #121 + #109 #36
+[mk-app] #122 + #36 #109
+[inst-discovered] theory-solving 0x0 arith# ; #122
+[mk-app] #123 = #122 #121
+[instance] 0x0 #123
+[attach-enode] #123 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #83
+[mk-app] #122 = #83 #31
+[instance] 0x0 #122
+[attach-enode] #122 0
+[end-of-instance]
+[mk-app] #122 * #109 #31
+[mk-app] #123 * #36 #31
+[mk-app] #124 + #122 #123
+[mk-app] #125 * #121 #31
+[inst-discovered] theory-solving 0x0 arith# ; #125
+[mk-app] #126 = #125 #124
+[instance] 0x0 #126
+[attach-enode] #126 0
+[end-of-instance]
+[mk-app] #121 * #31 #36
+[inst-discovered] theory-solving 0x0 arith# ; #123
+[mk-app] #125 = #123 #121
+[instance] 0x0 #125
+[attach-enode] #125 0
+[end-of-instance]
+[mk-app] #125 + #122 #121
+[mk-app] #126 + #115 #122 #103 #121
+[mk-app] #127 + #117 #125
+[inst-discovered] theory-solving 0x0 arith# ; #127
+[mk-app] #128 = #127 #126
+[instance] 0x0 #128
+[attach-enode] #128 0
+[end-of-instance]
+[mk-app] #127 Real
+[attach-meaning] #127 arith 1
+[inst-discovered] theory-solving 0x0 arith# ; #87
+[mk-app] #128 = #87 #127
+[instance] 0x0 #128
+[attach-enode] #128 0
+[end-of-instance]
+[mk-app] #128 Real
+[attach-meaning] #128 arith (- 5)
+[mk-app] #129 + #122 #103 #121
+[mk-app] #130 = #129 #128
+[mk-app] #131 = #126 #127
+[inst-discovered] theory-solving 0x0 arith# ; #131
+[mk-app] #132 = #131 #130
+[instance] 0x0 #132
+[attach-enode] #132 0
+[end-of-instance]
+[mk-app] #126 and #100 #101 #120 #130
+[mk-app] #131 and #102 #120 #130
+[inst-discovered] theory-solving 0x0 basic# ; #131
+[mk-app] #132 = #131 #126
+[instance] 0x0 #132
+[attach-enode] #132 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #23
+[mk-app] #102 = #23 #91
+[instance] 0x0 #102
+[attach-enode] #102 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #90
+[mk-app] #102 = #90 #1
+[instance] 0x0 #102
+[attach-enode] #102 0
+[end-of-instance]
+[mk-app] #102 not #1
+[inst-discovered] theory-solving 0x0 basic# ; #102
+[mk-app] #131 = #102 #2
+[instance] 0x0 #131
+[attach-enode] #131 0
+[end-of-instance]
+[mk-app] #102 not #2
+[inst-discovered] theory-solving 0x0 basic# ; #102
+[mk-app] #131 = #102 #1
+[instance] 0x0 #131
+[attach-enode] #131 0
+[end-of-instance]
+[mk-app] #102 not #1
+[inst-discovered] theory-solving 0x0 basic# ; #102
+[mk-app] #131 = #102 #2
+[instance] 0x0 #131
+[attach-enode] #131 0
+[end-of-instance]
+[mk-app] #102 * #35 #40
+[mk-app] #131 * #40 #35
+[inst-discovered] theory-solving 0x0 arith# ; #131
+[mk-app] #132 = #131 #102
+[instance] 0x0 #132
+[attach-enode] #132 0
+[end-of-instance]
+[mk-app] #131 + #31 #36 #102
+[mk-app] #132 = #45 #131
+[inst-discovered] theory-solving 0x0 arith# ; #47
+[mk-app] #133 = #47 #104
+[instance] 0x0 #133
+[attach-enode] #133 0
+[end-of-instance]
+[mk-app] #133 = #131 #104
+[mk-app] #134 and #132 #133
+[mk-app] #135 or #2 #134
+[inst-discovered] theory-solving 0x0 basic# ; #135
+[mk-app] #136 = #135 #134
+[instance] 0x0 #136
+[attach-enode] #136 0
+[end-of-instance]
+[mk-app] #135 * #26 #51
+[inst-discovered] theory-solving 0x0 arith# ; #52
+[mk-app] #136 = #52 #135
+[instance] 0x0 #136
+[attach-enode] #136 0
+[end-of-instance]
+[mk-app] #136 to_real #135
+[inst-discovered] theory-solving 0x0 arith# ; #136
+[mk-app] #137 = #136 #105
+[instance] 0x0 #137
+[attach-enode] #137 0
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[inst-discovered] theory-solving 0x0 arith# ; #57
+[mk-app] #135 = #57 #108
+[instance] 0x0 #135
+[attach-enode] #135 0
+[end-of-instance]
+[mk-app] #135 * #108
+[inst-discovered] theory-solving 0x0 arith# ; #135
+[mk-app] #136 = #135 #108
+[instance] 0x0 #136
+[attach-enode] #136 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #60
+[mk-app] #135 = #60 #109
+[instance] 0x0 #135
+[attach-enode] #135 0
+[end-of-instance]
+[mk-app] #135 + #108 #109
+[inst-discovered] theory-solving 0x0 arith# ; #135
+[mk-app] #136 = #135 #110
+[instance] 0x0 #136
+[attach-enode] #136 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #65
+[mk-app] #135 = #65 #64
+[instance] 0x0 #135
+[attach-enode] #135 0
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #135 - #110 #64
+[inst-discovered] theory-solving 0x0 arith# ; #135
+[mk-app] #136 = #135 #112
+[instance] 0x0 #136
+[attach-enode] #136 0
+[end-of-instance]
+[mk-app] #135 + #114
+[inst-discovered] theory-solving 0x0 arith# ; #135
+[mk-app] #136 = #135 #114
+[instance] 0x0 #136
+[attach-enode] #136 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #72
+[mk-app] #135 = #72 #115
+[instance] 0x0 #135
+[attach-enode] #135 0
+[end-of-instance]
+[mk-app] #135 not #116
+[inst-discovered] theory-solving 0x0 arith# ; #75
+[mk-app] #136 = #75 #119
+[instance] 0x0 #136
+[attach-enode] #136 0
+[end-of-instance]
+[mk-app] #136 = #135 #119
+[inst-discovered] theory-solving 0x0 basic# ; #136
+[mk-app] #137 = #136 #120
+[instance] 0x0 #137
+[attach-enode] #137 0
+[end-of-instance]
+[mk-app] #134 * #115
+[inst-discovered] theory-solving 0x0 arith# ; #134
+[mk-app] #135 = #134 #115
+[instance] 0x0 #135
+[attach-enode] #135 0
+[end-of-instance]
+[mk-app] #134 + #115
+[inst-discovered] theory-solving 0x0 arith# ; #134
+[mk-app] #135 = #134 #115
+[instance] 0x0 #135
+[attach-enode] #135 0
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #134 - #115 #56
+[inst-discovered] theory-solving 0x0 arith# ; #134
+[mk-app] #135 = #134 #117
+[instance] 0x0 #135
+[attach-enode] #135 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #81
+[mk-app] #134 = #81 #36
+[instance] 0x0 #134
+[attach-enode] #134 0
+[end-of-instance]
+[mk-app] #134 + #109 #36
+[mk-app] #135 + #36 #109
+[inst-discovered] theory-solving 0x0 arith# ; #135
+[mk-app] #136 = #135 #134
+[instance] 0x0 #136
+[attach-enode] #136 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #83
+[mk-app] #135 = #83 #31
+[instance] 0x0 #135
+[attach-enode] #135 0
+[end-of-instance]
+[mk-app] #135 * #31 #134
+[mk-app] #136 * #134 #31
+[inst-discovered] theory-solving 0x0 arith# ; #136
+[mk-app] #137 = #136 #135
+[instance] 0x0 #137
+[attach-enode] #137 0
+[end-of-instance]
+[mk-app] #136 + #115 #103 #135
+[mk-app] #137 + #117 #135
+[inst-discovered] theory-solving 0x0 arith# ; #137
+[mk-app] #138 = #137 #136
+[instance] 0x0 #138
+[attach-enode] #138 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #87
+[mk-app] #137 = #87 #127
+[instance] 0x0 #137
+[attach-enode] #137 0
+[end-of-instance]
+[attach-meaning] #128 arith (- 5)
+[mk-app] #137 + #103 #135
+[mk-app] #138 = #137 #128
+[mk-app] #139 = #136 #127
+[inst-discovered] theory-solving 0x0 arith# ; #139
+[mk-app] #140 = #139 #138
+[instance] 0x0 #140
+[attach-enode] #140 0
+[end-of-instance]
+[mk-app] #136 = #45 #104
+[mk-app] #132 * #104 #55
+[inst-discovered] theory-solving 0x0 arith# ; #132
+[mk-app] #139 = #132 #104
+[instance] 0x0 #139
+[attach-enode] #139 0
+[end-of-instance]
+[mk-app] #132 / #104 #113
+[mk-app] #139 <= #132 #115
+[mk-app] #140 = #139 #118
+[inst-discovered] theory-solving 0x0 arith# ; #113
+[mk-app] #141 = #113 #113
+[instance] 0x0 #141
+[attach-enode] #141 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #134
+[mk-app] #141 = #134 #134
+[instance] 0x0 #141
+[attach-enode] #141 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #137
+[mk-app] #141 = #137 #137
+[instance] 0x0 #141
+[attach-enode] #141 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #40
+[mk-app] #141 = #40 #40
+[instance] 0x0 #141
+[attach-enode] #141 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #131
+[mk-app] #141 = #131 #131
+[instance] 0x0 #141
+[attach-enode] #141 0
+[end-of-instance]
+[mk-app] #141 = #47 #104
+[inst-discovered] theory-solving 0x0 arith# ; #47
+[instance] 0x0 #141
+[end-of-instance]
+[mk-app] #142 = #104 #104
+[inst-discovered] theory-solving 0x0 arith# ; #142
+[mk-app] #143 = #142 #1
+[instance] 0x0 #143
+[attach-enode] #143 0
+[end-of-instance]
+[attach-meaning] #5 bv #b0
+[attach-enode] #1 0
+[attach-enode] #2 0
+[mk-app] #136 * #31 #109
+[mk-app] #141 + #136 #121
+[inst-discovered] theory-solving 0x0 arith# ; #135
+[mk-app] #142 = #135 #141
+[instance] 0x0 #142
+[attach-enode] #142 0
+[end-of-instance]
+[inst-discovered] theory-solving 0x0 arith# ; #136
+[mk-app] #142 = #136 #122
+[instance] 0x0 #142
+[attach-enode] #142 0
+[end-of-instance]
+[mk-app] #142 + #103 #125
+[inst-discovered] theory-solving 0x0 arith# ; #142
+[mk-app] #143 = #142 #129
+[instance] 0x0 #143
+[attach-enode] #143 0
+[end-of-instance]
+[mk-app] #142 + #36 #39
+[inst-discovered] theory-solving 0x0 arith# ; #40
+[mk-app] #143 = #40 #142
+[instance] 0x0 #143
+[attach-enode] #143 0
+[end-of-instance]
+[mk-app] #143 * #35 #142
+[inst-discovered] theory-solving 0x0 arith# ; #143
+[mk-app] #144 = #143 #97
+[instance] 0x0 #144
+[attach-enode] #144 0
+[end-of-instance]
+[mk-app] #143 + #31 #36 #97
+[inst-discovered] theory-solving 0x0 arith# ; #143
+[mk-app] #144 = #143 #98
+[instance] 0x0 #144
+[attach-enode] #144 0
+[end-of-instance]
+[begin-check] 0
+[attach-enode] #22 0
+[attach-enode] #127 0
+[attach-enode] #44 0
+[attach-enode] #104 0
+[attach-enode] #62 0
+[attach-enode] #63 0
+[attach-enode] #53 0
+[attach-enode] #54 0
+[attach-enode] #51 0
+[attach-enode] #55 0
+[attach-enode] #56 0
+[mk-app] #142 /0 #54 #55
+[mk-app] #136 = #56 #142
+[attach-enode] #142 0
+[attach-enode] #136 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #141 * #99 #142
+[mk-app] #143 + #56 #141
+[mk-app] #144 <= #143 #104
+[mk-app] #145 >= #143 #104
+[attach-enode] #99 0
+[attach-enode] #141 0
+[attach-enode] #143 0
+[mk-app] #146 = #55 #104
+[attach-enode] #146 0
+[mk-app] #147 <= #55 #104
+[mk-app] #148 >= #55 #104
+[mk-app] #149 * #55 #56
+[mk-app] #150 = #54 #149
+[attach-enode] #149 0
+[attach-enode] #150 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #151 * #99 #149
+[mk-app] #152 + #54 #151
+[mk-app] #153 <= #152 #104
+[mk-app] #154 >= #152 #104
+[attach-enode] #151 0
+[attach-enode] #152 0
+[mk-app] #155 or #146 #150
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #155
+[end-of-instance]
+[assign] #136 axiom
+[attach-enode] #64 0
+[mk-app] #155 /0 #63 #56
+[mk-app] #156 = #64 #155
+[attach-enode] #155 0
+[attach-enode] #156 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #157 * #99 #155
+[mk-app] #158 + #64 #157
+[mk-app] #159 <= #158 #104
+[mk-app] #160 >= #158 #104
+[attach-enode] #157 0
+[attach-enode] #158 0
+[mk-app] #161 = #56 #104
+[attach-enode] #161 0
+[mk-app] #162 <= #56 #104
+[mk-app] #163 >= #56 #104
+[mk-app] #164 * #56 #64
+[mk-app] #165 = #63 #164
+[attach-enode] #164 0
+[attach-enode] #165 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #166 * #99 #164
+[mk-app] #167 + #63 #166
+[mk-app] #168 <= #167 #104
+[mk-app] #169 >= #167 #104
+[attach-enode] #166 0
+[attach-enode] #167 0
+[mk-app] #170 or #161 #165
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #170
+[end-of-instance]
+[assign] #156 axiom
+[attach-enode] #109 0
+[attach-enode] #27 0
+[attach-enode] #29 0
+[attach-enode] #28 0
+[attach-enode] #30 0
+[attach-enode] #31 0
+[mk-app] #170 /0 #29 #30
+[mk-app] #171 = #31 #170
+[attach-enode] #170 0
+[attach-enode] #171 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #172 * #99 #170
+[mk-app] #173 + #31 #172
+[mk-app] #174 <= #173 #104
+[mk-app] #175 >= #173 #104
+[attach-enode] #172 0
+[attach-enode] #173 0
+[mk-app] #176 = #30 #104
+[attach-enode] #176 0
+[mk-app] #177 <= #30 #104
+[mk-app] #178 >= #30 #104
+[mk-app] #179 * #30 #31
+[mk-app] #180 = #29 #179
+[attach-enode] #179 0
+[attach-enode] #180 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #181 * #99 #179
+[mk-app] #182 + #29 #181
+[mk-app] #183 <= #182 #104
+[mk-app] #184 >= #182 #104
+[attach-enode] #181 0
+[attach-enode] #182 0
+[mk-app] #185 or #176 #180
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #185
+[end-of-instance]
+[assign] #171 axiom
+[attach-enode] #103 0
+[attach-enode] #111 0
+[attach-enode] #113 0
+[attach-enode] #132 0
+[mk-app] #185 /0 #104 #113
+[mk-app] #186 = #132 #185
+[attach-enode] #185 0
+[attach-enode] #186 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #187 * #99 #185
+[mk-app] #188 + #132 #187
+[mk-app] #189 <= #188 #104
+[mk-app] #190 >= #188 #104
+[attach-enode] #187 0
+[attach-enode] #188 0
+[mk-app] #191 = #104 #113
+[attach-enode] #191 0
+[mk-app] #192 <= #113 #104
+[mk-app] #193 >= #113 #104
+[mk-app] #194 * #113 #132
+[mk-app] #195 = #104 #194
+[attach-enode] #194 0
+[attach-enode] #195 0
+[mk-app] #196 <= #194 #104
+[mk-app] #197 >= #194 #104
+[mk-app] #198 or #191 #195
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #198
+[end-of-instance]
+[assign] #186 axiom
+[attach-enode] #32 0
+[attach-enode] #34 0
+[attach-enode] #33 0
+[attach-enode] #35 0
+[attach-enode] #36 0
+[mk-app] #198 /0 #34 #35
+[mk-app] #199 = #36 #198
+[attach-enode] #198 0
+[attach-enode] #199 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #200 * #99 #198
+[mk-app] #201 + #36 #200
+[mk-app] #202 <= #201 #104
+[mk-app] #203 >= #201 #104
+[attach-enode] #200 0
+[attach-enode] #201 0
+[mk-app] #204 = #35 #104
+[attach-enode] #204 0
+[mk-app] #205 <= #35 #104
+[mk-app] #206 >= #35 #104
+[mk-app] #207 = #34 #92
+[attach-enode] #92 0
+[attach-enode] #207 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #208 * #99 #92
+[mk-app] #209 + #34 #208
+[mk-app] #210 <= #209 #104
+[mk-app] #211 >= #209 #104
+[attach-enode] #208 0
+[attach-enode] #209 0
+[mk-app] #212 or #204 #207
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #212
+[end-of-instance]
+[assign] #199 axiom
+[attach-enode] #121 0
+[attach-enode] #122 0
+[attach-enode] #129 0
+[attach-enode] #128 0
+[attach-enode] #130 0
+[mk-app] #212 = #128 #129
+[mk-app] #213 <= #129 #128
+[mk-app] #214 >= #129 #128
+[attach-enode] #212 0
+[assign] #130 justification -1: 
+[attach-enode] #38 0
+[attach-enode] #39 0
+[attach-enode] #96 0
+[attach-enode] #98 0
+[attach-enode] #101 0
+[mk-app] #215 <= #98 #104
+[mk-app] #216 >= #98 #104
+[assign] #101 justification -1: 
+[assign] #145 bin 2
+[assign] #144 bin 2
+[assign] #160 bin 11
+[assign] #159 bin 11
+[assign] #175 bin 20
+[assign] #174 bin 20
+[assign] #190 bin 29
+[assign] #189 bin 29
+[assign] #203 bin 39
+[assign] #202 bin 39
+[assign] #216 bin 52
+[assign] #215 bin 52
+[assign] #212 justification -1: 48
+[mk-app] #217 = #143 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[mk-app] #217 = #158 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[mk-app] #217 = #173 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[mk-app] #217 = #188 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[mk-app] #217 = #201 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[assign] #214 bin 49
+[assign] #213 bin 49
+[push] 0
+[assign] (not #204) decision axiom
+[assign] #207 bin -42
+[assign] #211 bin 45
+[assign] #210 bin 45
+[mk-app] #217 = #209 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[push] 1
+[assign] (not #206) decision axiom
+[assign] #205 bin -44
+[push] 2
+[assign] (not #118) decision axiom
+[assign] (not #139) bin -38
+[push] 3
+[assign] (not #197) decision axiom
+[assign] #196 bin -37
+[assign] (not #195) bin -37
+[assign] #191 bin -35
+[assign] #193 bin 32
+[assign] #192 bin 32
+[push] 4
+[assign] (not #184) decision axiom
+[assign] #183 bin -28
+[assign] (not #180) bin -28
+[assign] #176 bin -26
+[assign] #178 bin 23
+[assign] #177 bin 23
+[mk-app] #217 = #29 #182
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 0 (not #178)
+[resolve-lit] 0 (not #177)
+[resolve-lit] 2 #118
+[resolve-lit] 0 #184
+[resolve-process] (not #177)
+[resolve-lit] 0 (not #176)
+[resolve-process] (not #178)
+[resolve-process] (not #176)
+[resolve-lit] 0 #180
+[resolve-process] #180
+[conflict] #184 #118
+[pop] 2 5
+[assign] #184 clause 28 38
+[push] 3
+[assign] (not #178) decision axiom
+[assign] #177 bin -25
+[assign] (not #176) bin -25
+[assign] #180 bin -23
+[assign] #183 bin 26
+[mk-app] #217 = #182 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[push] 4
+[assign] #193 decision axiom
+[push] 5
+[assign] #192 decision axiom
+[assign] #191 clause 32 -33 -34
+[push] 6
+[assign] (not #146) decision axiom
+[assign] #150 bin -5
+[assign] #154 bin 8
+[assign] #153 bin 8
+[mk-app] #217 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[push] 7
+[assign] (not #169) decision axiom
+[assign] #168 bin -19
+[assign] (not #165) bin -19
+[assign] #161 bin -17
+[assign] #163 bin 14
+[assign] #162 bin 14
+[mk-app] #217 = #63 #167
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #217
+[end-of-instance]
+[push] 8
+[assign] (not #147) decision axiom
+[assign] #148 bin -6
+[push] 9
+[assign] (not #197) decision axiom
+[assign] #196 bin -37
+[assign] (not #195) bin -37
+[mk-app] #217 <= #33 #44
+[mk-app] #218 not #217
+[mk-app] #219 or #217 #218
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #219
+[end-of-instance]
+[push] 10
+[assign] (not #217) decision axiom
+[resolve-process] true
+[resolve-lit] 9 #206
+[resolve-lit] 0 #217
+[conflict] #217 #206
+[pop] 9 11
+[assign] #217 clause 55 44
+[push] 2
+[assign] #180 decision axiom
+[assign] #184 bin 26
+[assign] #183 bin 26
+[push] 3
+[assign] (not #176) decision axiom
+[mk-app] #218 = #182 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #218
+[end-of-instance]
+[push] 4
+[assign] #177 decision axiom
+[assign] (not #178) clause -25 -24 23
+[push] 5
+[assign] (not #118) decision axiom
+[assign] (not #139) bin -38
+[push] 6
+[assign] (not #165) decision axiom
+[assign] #161 bin -17
+[assign] #163 bin 14
+[assign] #162 bin 14
+[push] 7
+[assign] #193 decision axiom
+[push] 8
+[assign] #192 decision axiom
+[assign] #191 clause 32 -33 -34
+[push] 9
+[assign] (not #146) decision axiom
+[assign] #150 bin -5
+[assign] #154 bin 8
+[assign] #153 bin 8
+[mk-app] #218 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #218
+[end-of-instance]
+[mk-app] #218 = #104 #54
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #218
+[end-of-instance]
+[mk-app] #218 = #44 #53
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #218
+[end-of-instance]
+[push] 10
+[assign] (not #169) decision axiom
+[assign] #168 bin -19
+[push] 11
+[assign] #196 decision axiom
+[push] 12
+[assign] #148 decision axiom
+[assign] (not #147) clause -6 -7 5
+[push] 13
+[assign] (not #195) decision axiom
+[assign] (not #197) clause -37 35 -36
+[mk-app] #218 >= #28 #44
+[mk-app] #219 not #218
+[mk-app] #220 or #218 #219
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #220
+[end-of-instance]
+[push] 14
+[assign] (not #218) decision axiom
+[mk-app] #219 <= #62 #44
+[mk-app] #220 not #219
+[mk-app] #221 or #219 #220
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #221
+[end-of-instance]
+[push] 15
+[assign] (not #219) decision axiom
+[mk-app] #220 = #167 #63
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #220
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 9 (not #163)
+[resolve-lit] 9 (not #162)
+[resolve-lit] 0 #219
+[resolve-lit] 5 #169
+[conflict] #219 (not #163) (not #162) #169
+[pop] 5 16
+[assign] #219 clause 56 19 -15 -16
+[push] 11
+[assign] #196 decision axiom
+[push] 12
+[assign] (not #147) decision axiom
+[assign] #148 bin -6
+[push] 13
+[assign] (not #197) decision axiom
+[assign] (not #195) bin -37
+[mk-app] #218 >= #33 #44
+[mk-app] #220 not #218
+[mk-app] #221 or #218 #220
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #221
+[end-of-instance]
+[push] 14
+[assign] (not #218) decision axiom
+[mk-app] #220 Int
+[attach-meaning] #220 arith (- 1)
+[mk-app] #221 <= #62 #220
+[mk-app] #222 not #221
+[mk-app] #223 or #221 #222
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #223
+[end-of-instance]
+[push] 15
+[assign] (not #221) decision axiom
+[mk-app] #222 = #62 #44
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #222
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 9 (not #163)
+[resolve-lit] 9 (not #162)
+[resolve-lit] 0 #221
+[resolve-lit] 5 #169
+[conflict] #221 (not #163) (not #162) #169
+[pop] 5 16
+[assign] #221 clause 57 19 -15 -16
+[mk-app] #218 = #167 #63
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #218
+[end-of-instance]
+[push] 11
+[assign] #196 decision axiom
+[push] 12
+[assign] #148 decision axiom
+[assign] (not #147) clause -6 -7 5
+[push] 13
+[assign] (not #195) decision axiom
+[assign] (not #197) clause -37 35 -36
+[mk-app] #218 >= #33 #44
+[mk-app] #222 not #218
+[mk-app] #223 or #218 #222
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #223
+[end-of-instance]
+[push] 14
+[assign] (not #218) decision axiom
+[mk-app] #222 <= #51 #44
+[mk-app] #223 not #222
+[mk-app] #224 or #222 #223
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #224
+[end-of-instance]
+[push] 15
+[assign] (not #222) decision axiom
+[mk-app] #223 + #30 #29
+[mk-app] #224 <= #223 #104
+[attach-enode] #223 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #225 <= #31 #99
+[push] 16
+[assign] (not #225) decision axiom
+[assign] #224 clause 60 61
+[mk-app] #226 * #109 #29
+[mk-app] #227 + #30 #226
+[mk-app] #228 <= #227 #104
+[attach-enode] #226 0
+[attach-enode] #227 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #229 <= #122 #99
+[push] 17
+[assign] (not #229) decision axiom
+[assign] #228 clause 62 63
+[mk-app] #230 Real
+[attach-meaning] #230 arith 4
+[mk-app] #231 * #230 #29
+[mk-app] #232 + #30 #231
+[mk-app] #233 <= #232 #104
+[attach-enode] #230 0
+[attach-enode] #231 0
+[attach-enode] #232 0
+[mk-app] #234 * #230 #31
+[attach-meaning] #99 arith (- 1)
+[mk-app] #235 <= #234 #99
+[attach-enode] #234 0
+[push] 18
+[assign] (not #235) decision axiom
+[assign] #233 clause 64 65
+[mk-app] #236 Real
+[attach-meaning] #236 arith 8
+[mk-app] #237 * #236 #29
+[mk-app] #238 + #30 #237
+[mk-app] #239 <= #238 #104
+[attach-enode] #236 0
+[attach-enode] #237 0
+[attach-enode] #238 0
+[mk-app] #240 * #236 #31
+[attach-meaning] #99 arith (- 1)
+[mk-app] #241 <= #240 #99
+[attach-enode] #240 0
+[push] 19
+[assign] (not #239) decision axiom
+[assign] #241 clause 67 66
+[mk-app] #242 Real
+[attach-meaning] #242 arith 3
+[mk-app] #243 * #242 #30
+[mk-app] #244 Real
+[attach-meaning] #244 arith 16
+[mk-app] #245 * #244 #29
+[mk-app] #246 + #243 #245
+[mk-app] #247 <= #246 #104
+[attach-enode] #242 0
+[attach-enode] #243 0
+[attach-enode] #244 0
+[attach-enode] #245 0
+[attach-enode] #246 0
+[attach-meaning] #244 arith 16
+[mk-app] #248 * #244 #31
+[mk-app] #249 Real
+[attach-meaning] #249 arith (- 3)
+[mk-app] #250 <= #248 #249
+[attach-enode] #248 0
+[push] 20
+[assign] (not #247) decision axiom
+[assign] #250 clause 69 68
+[mk-app] #251 Real
+[attach-meaning] #251 arith 27
+[mk-app] #252 * #251 #31
+[attach-meaning] #99 arith (- 1)
+[mk-app] #253 + #252 #103
+[attach-meaning] #128 arith (- 5)
+[mk-app] #254 >= #253 #128
+[attach-enode] #251 0
+[attach-enode] #252 0
+[attach-enode] #253 0
+[mk-app] #255 Real
+[attach-meaning] #255 arith 25
+[mk-app] #256 <= #36 #255
+[push] 21
+[assign] (not #254) decision axiom
+[assign] #256 clause 71 70
+[mk-app] #257 Real
+[attach-meaning] #257 arith 26
+[mk-app] #258 * #257 #31
+[attach-meaning] #99 arith (- 1)
+[mk-app] #259 + #258 #103
+[attach-meaning] #128 arith (- 5)
+[mk-app] #260 >= #259 #128
+[attach-enode] #257 0
+[attach-enode] #258 0
+[attach-enode] #259 0
+[mk-app] #261 Real
+[attach-meaning] #261 arith 24
+[mk-app] #262 <= #36 #261
+[push] 22
+[assign] (not #260) decision axiom
+[assign] #262 clause 73 72
+[mk-app] #263 <= #39 #104
+[mk-app] #264 >= #96 #104
+[mk-app] #265 <= #36 #104
+[mk-app] #266 >= #92 #104
+[push] 23
+[assign] (not #265) decision axiom
+[assign] (not #266) clause -77 76
+[push] 24
+[assign] (not #263) decision axiom
+[push] 25
+[assign] (not #264) decision axiom
+[mk-app] #267 >= #38 #44
+[mk-app] #268 not #267
+[mk-app] #269 or #267 #268
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #269
+[end-of-instance]
+[push] 26
+[assign] (not #267) decision axiom
+[resolve-process] true
+[resolve-lit] 2 #263
+[resolve-lit] 0 #267
+[conflict] #267 #263
+[pop] 2 27
+[assign] #267 clause 78 74
+[push] 25
+[assign] (not #264) decision axiom
+[mk-app] #268 <= #38 #44
+[mk-app] #269 not #268
+[mk-app] #270 or #268 #269
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #270
+[end-of-instance]
+[push] 26
+[assign] (not #268) decision axiom
+[mk-app] #269 >= #32 #44
+[mk-app] #270 not #269
+[mk-app] #271 or #269 #270
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #271
+[end-of-instance]
+[push] 27
+[assign] (not #269) decision axiom
+[attach-meaning] #99 arith (- 1)
+[mk-app] #270 = #35 #99
+[attach-enode] #270 0
+[mk-app] #271 <= #35 #99
+[mk-app] #272 >= #35 #99
+[mk-app] #273 + #92 #36
+[mk-app] #274 = #273 #104
+[attach-enode] #273 0
+[attach-enode] #274 0
+[mk-app] #275 = #104 #273
+[mk-app] #276 <= #273 #104
+[mk-app] #277 >= #273 #104
+[attach-enode] #275 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #278 = #39 #127
+[attach-enode] #278 0
+[mk-app] #279 <= #39 #127
+[mk-app] #280 >= #39 #127
+[attach-meaning] #99 arith (- 1)
+[mk-app] #281 = #96 #99
+[attach-enode] #281 0
+[mk-app] #282 <= #96 #99
+[mk-app] #283 >= #96 #99
+[push] 28
+[assign] (not #277) decision axiom
+[assign] #276 clause 86 87
+[assign] (not #275) clause -85 87
+[assign] (not #274) justification -1: -85
+[resolve-process] true
+[resolve-lit] 20 (not #192)
+[resolve-lit] 8 (not #250)
+[resolve-lit] 21 (not #193)
+[resolve-lit] 22 (not #163)
+[resolve-lit] 22 (not #162)
+[resolve-lit] 4 #263
+[resolve-lit] 14 #218
+[resolve-lit] 0 #277
+[conflict] #277 (not #192) (not #250) (not #193) (not #163) (not #162) #263 #218
+[pop] 4 29
+[attach-enode] #273 0
+[assign] #277 clause 79 74 -69 -34 -16 -15 -33 58
+[push] 25
+[assign] (not #264) decision axiom
+[attach-meaning] #99 arith (- 1)
+[mk-app] #268 = #35 #99
+[attach-enode] #268 0
+[mk-app] #269 <= #35 #99
+[mk-app] #270 >= #35 #99
+[mk-app] #271 = #273 #104
+[attach-enode] #271 0
+[mk-app] #272 = #104 #273
+[mk-app] #274 <= #273 #104
+[attach-enode] #272 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #275 = #39 #127
+[attach-enode] #275 0
+[mk-app] #276 <= #39 #127
+[mk-app] #278 >= #39 #127
+[attach-meaning] #99 arith (- 1)
+[mk-app] #279 = #96 #99
+[attach-enode] #279 0
+[mk-app] #280 <= #96 #99
+[mk-app] #281 >= #96 #99
+[assign] (not #274) justification 5: -74 -58 54 69
+[assign] (not #272) clause -84 85
+[assign] (not #271) justification -1: -84
+[assign] (not #268) clause -80 83
+[push] 26
+[assign] (not #275) decision axiom
+[push] 27
+[assign] (not #278) decision axiom
+[assign] #276 clause 87 88
+[push] 28
+[assign] (not #269) decision axiom
+[assign] #270 clause 82 81
+[resolve-process] true
+[resolve-lit] 0 #269
+[resolve-lit] 14 #218
+[conflict] #269 #218
+[pop] 14 29
+[attach-enode] #273 0
+[attach-enode] #244 0
+[attach-enode] #248 0
+[assign] #269 clause 64 58
+[push] 15
+[assign] (not #222) decision axiom
+[push] 16
+[assign] (not #267) decision axiom
+[assign] #263 clause 61 60
+[push] 17
+[assign] (not #277) decision axiom
+[push] 18
+[assign] (not #250) decision axiom
+[mk-app] #223 <= #38 #44
+[assign] #223 justification -1: -60
+[mk-app] #224 not #223
+[mk-app] #225 or #223 #224
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #225
+[end-of-instance]
+[mk-app] #224 <= #28 #44
+[mk-app] #225 not #224
+[mk-app] #226 or #224 #225
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[push] 19
+[assign] (not #224) decision axiom
+[resolve-process] true
+[resolve-lit] 0 #224
+[resolve-lit] 15 #178
+[conflict] #224 #178
+[pop] 15 20
+[attach-enode] #273 0
+[attach-enode] #244 0
+[attach-enode] #248 0
+[assign] #224 clause 64 25
+[push] 5
+[assign] #162 decision axiom
+[push] 6
+[assign] #163 decision axiom
+[assign] #161 clause 14 -16 -15
+[mk-app] #222 = #63 #167
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #222
+[end-of-instance]
+[push] 7
+[assign] (not #169) decision axiom
+[assign] #168 bin -19
+[assign] (not #165) bin -19
+[assign] #219 clause 56 19 -15 -16
+[assign] #221 clause 57 19 -15 -16
+[push] 8
+[assign] #193 decision axiom
+[push] 9
+[assign] #192 decision axiom
+[assign] #191 clause 32 -33 -34
+[push] 10
+[assign] (not #118) decision axiom
+[assign] (not #139) bin -38
+[push] 11
+[assign] #196 decision axiom
+[push] 12
+[assign] #148 decision axiom
+[push] 13
+[assign] (not #147) decision axiom
+[assign] (not #146) bin -6
+[assign] #150 bin -5
+[assign] #154 bin 8
+[assign] #153 bin 8
+[mk-app] #222 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #222
+[end-of-instance]
+[mk-app] #222 = #104 #54
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #222
+[end-of-instance]
+[mk-app] #222 = #44 #53
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #222
+[end-of-instance]
+[push] 14
+[assign] (not #195) decision axiom
+[assign] (not #197) clause -37 35 -36
+[push] 15
+[assign] (not #267) decision axiom
+[assign] #263 clause 59 58
+[push] 16
+[assign] (not #277) decision axiom
+[push] 17
+[assign] (not #218) decision axiom
+[assign] #269 clause 63 62
+[push] 18
+[assign] (not #250) decision axiom
+[attach-meaning] #220 arith (- 1)
+[mk-app] #222 <= #28 #220
+[mk-app] #223 not #222
+[mk-app] #225 or #222 #223
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #225
+[end-of-instance]
+[push] 19
+[assign] (not #222) decision axiom
+[mk-app] #223 = #28 #44
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #223
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 0 #222
+[resolve-lit] 15 #178
+[conflict] #222 #178
+[pop] 15 20
+[assign] #222 clause 65 25
+[push] 5
+[assign] #163 decision axiom
+[push] 6
+[assign] #162 decision axiom
+[assign] #161 clause 14 -15 -16
+[mk-app] #223 = #63 #167
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #223
+[end-of-instance]
+[push] 7
+[assign] (not #169) decision axiom
+[assign] #168 bin -19
+[assign] (not #165) bin -19
+[assign] #219 clause 56 19 -15 -16
+[assign] #221 clause 57 19 -15 -16
+[push] 8
+[assign] #193 decision axiom
+[push] 9
+[assign] #192 decision axiom
+[assign] #191 clause 32 -33 -34
+[push] 10
+[assign] (not #118) decision axiom
+[assign] (not #139) bin -38
+[push] 11
+[assign] (not #197) decision axiom
+[assign] #196 bin -37
+[assign] (not #195) bin -37
+[push] 12
+[assign] (not #147) decision axiom
+[assign] #148 bin -6
+[assign] (not #146) bin -6
+[assign] #150 bin -5
+[assign] #154 bin 8
+[assign] #153 bin 8
+[mk-app] #223 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #223
+[end-of-instance]
+[mk-app] #223 = #104 #54
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #223
+[end-of-instance]
+[mk-app] #223 = #44 #53
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #223
+[end-of-instance]
+[push] 13
+[assign] (not #267) decision axiom
+[assign] #263 clause 59 58
+[push] 14
+[assign] (not #277) decision axiom
+[push] 15
+[assign] (not #218) decision axiom
+[assign] #269 clause 63 62
+[push] 16
+[assign] (not #250) decision axiom
+[mk-app] #223 not #218
+[mk-app] #225 or #218 #223
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #225
+[end-of-instance]
+[mk-app] #223 >= #96 #104
+[assign] #223 justification -1: -44 59
+[mk-app] #225 >= #32 #44
+[mk-app] #226 not #225
+[mk-app] #227 or #225 #226
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #227
+[end-of-instance]
+[push] 17
+[assign] (not #225) decision axiom
+[mk-app] #226 Int
+[attach-meaning] #226 arith (- 24)
+[mk-app] #227 <= #32 #226
+[mk-app] #228 not #227
+[mk-app] #229 or #227 #228
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #229
+[end-of-instance]
+[push] 18
+[assign] (not #227) decision axiom
+[mk-app] #228 >= #31 #104
+[mk-app] #229 <= #36 #104
+[mk-app] #231 >= #121 #104
+[push] 19
+[assign] (not #229) decision axiom
+[push] 20
+[assign] (not #228) decision axiom
+[assign] (not #231) clause -71 69 70
+[mk-app] #232 >= #39 #104
+[mk-app] #233 <= #96 #104
+[push] 21
+[assign] (not #232) decision axiom
+[push] 22
+[assign] (not #233) decision axiom
+[mk-app] #234 not #267
+[mk-app] #235 or #267 #234
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #235
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #234 = #35 #99
+[attach-enode] #234 0
+[mk-app] #235 >= #35 #99
+[attach-meaning] #99 arith (- 1)
+[mk-app] #237 = #39 #99
+[attach-enode] #237 0
+[mk-app] #238 <= #39 #99
+[mk-app] #239 >= #39 #99
+[mk-app] #240 = #96 #127
+[attach-enode] #240 0
+[mk-app] #241 <= #96 #127
+[mk-app] #243 >= #96 #127
+[attach-meaning] #99 arith (- 1)
+[mk-app] #245 = #36 #127
+[attach-enode] #245 0
+[mk-app] #246 <= #36 #127
+[mk-app] #247 >= #36 #127
+[attach-meaning] #99 arith (- 1)
+[mk-app] #251 = #92 #99
+[attach-enode] #251 0
+[mk-app] #252 <= #92 #99
+[mk-app] #253 >= #92 #99
+[attach-meaning] #99 arith (- 1)
+[mk-app] #254 * #99 #31
+[mk-app] #255 + #254 #121
+[mk-app] #256 = #255 #104
+[attach-enode] #254 0
+[attach-enode] #255 0
+[attach-enode] #256 0
+[mk-app] #257 = #104 #255
+[mk-app] #258 <= #255 #104
+[mk-app] #259 >= #255 #104
+[attach-enode] #257 0
+[assign] #238 justification 5: -58
+[push] 23
+[assign] (not #251) decision axiom
+[push] 24
+[assign] (not #241) decision axiom
+[assign] #243 clause 81 80
+[assign] (not #240) clause -79 80
+[push] 25
+[assign] (not #234) decision axiom
+[assign] (not #235) clause -75 74
+[push] 26
+[assign] (not #245) decision axiom
+[push] 27
+[assign] (not #247) decision axiom
+[assign] #246 clause 83 84
+[push] 28
+[assign] (not #252) decision axiom
+[assign] #253 clause 87 86
+[resolve-process] true
+[resolve-lit] 0 #252
+[resolve-lit] 28 (not #211)
+[resolve-lit] 11 #225
+[conflict] #252 (not #211) #225
+[pop] 11 29
+[assign] #252 clause 69 67 -47
+[push] 18
+[assign] (not #227) decision axiom
+[mk-app] #228 <= #31 #104
+[assign] #228 justification -1: 27 -38 65
+[mk-app] #229 <= #36 #104
+[mk-app] #231 <= #121 #104
+[push] 19
+[assign] (not #229) decision axiom
+[push] 20
+[assign] (not #231) decision axiom
+[resolve-process] true
+[resolve-lit] 0 #231
+[resolve-lit] 2 (not #228)
+[resolve-lit] 3 (not #252)
+[resolve-lit] 19 #206
+[conflict] #231 (not #228) (not #252) #206
+[pop] 2 21
+[assign] #231 clause 72 -70 -69 44
+[push] 19
+[assign] (not #229) decision axiom
+[mk-app] #232 >= #39 #104
+[mk-app] #233 <= #96 #104
+[mk-app] #234 >= #31 #104
+[mk-app] #235 >= #121 #104
+[push] 20
+[assign] (not #232) decision axiom
+[push] 21
+[assign] (not #235) decision axiom
+[push] 22
+[assign] (not #234) decision axiom
+[push] 23
+[assign] (not #233) decision axiom
+[mk-app] #237 not #267
+[mk-app] #238 or #267 #237
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #238
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #237 = #35 #99
+[attach-enode] #237 0
+[mk-app] #238 >= #35 #99
+[attach-meaning] #99 arith (- 1)
+[mk-app] #239 = #39 #99
+[attach-enode] #239 0
+[mk-app] #240 <= #39 #99
+[mk-app] #241 >= #39 #99
+[mk-app] #243 = #96 #127
+[attach-enode] #243 0
+[mk-app] #245 <= #96 #127
+[mk-app] #246 >= #96 #127
+[attach-meaning] #99 arith (- 1)
+[mk-app] #247 = #36 #127
+[attach-enode] #247 0
+[mk-app] #251 <= #36 #127
+[mk-app] #253 >= #36 #127
+[attach-meaning] #99 arith (- 1)
+[mk-app] #254 = #92 #99
+[attach-enode] #254 0
+[mk-app] #255 >= #92 #99
+[attach-meaning] #99 arith (- 1)
+[mk-app] #256 * #99 #31
+[mk-app] #257 + #256 #121
+[mk-app] #258 = #257 #104
+[attach-enode] #256 0
+[attach-enode] #257 0
+[attach-enode] #258 0
+[mk-app] #259 = #104 #257
+[mk-app] #260 <= #257 #104
+[mk-app] #261 >= #257 #104
+[attach-enode] #259 0
+[assign] #240 justification 5: -58
+[push] 24
+[assign] (not #237) decision axiom
+[assign] (not #238) clause -78 77
+[push] 25
+[assign] (not #246) decision axiom
+[assign] #245 clause 83 84
+[assign] (not #243) clause -82 84
+[resolve-process] true
+[resolve-lit] 0 #246
+[resolve-lit] 10 #218
+[resolve-lit] 12 #267
+[conflict] #246 #218 #267
+[pop] 10 26
+[assign] #246 clause 70 62 58
+[push] 16
+[assign] (not #250) decision axiom
+[push] 17
+[assign] (not #231) decision axiom
+[push] 18
+[assign] (not #225) decision axiom
+[assign] #252 clause 66 67 -47
+[assign] (not #228) clause -69 -66 68 44
+[mk-app] #223 >= #179 #104
+[assign] (not #223) justification -1: 65 -69
+[mk-app] #226 <= #36 #104
+[resolve-process] true
+[resolve-lit] 0 #223
+[resolve-lit] 8 #118
+[resolve-lit] 16 (not #183)
+[conflict] #223 #118 (not #183)
+[pop] 8 19
+[assign] #223 clause 71 38 -27
+[assign] (not #218) justification 5: -44
+[assign] #269 clause 63 62
+[push] 11
+[assign] (not #267) decision axiom
+[assign] #263 clause 59 58
+[assign] #246 clause 70 58 62
+[push] 12
+[assign] (not #146) decision axiom
+[assign] #150 bin -5
+[assign] #154 bin 8
+[assign] #153 bin 8
+[mk-app] #226 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[mk-app] #226 = #104 #54
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[mk-app] #226 = #44 #53
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[push] 13
+[assign] #148 decision axiom
+[assign] (not #147) clause -6 -7 5
+[push] 14
+[assign] (not #195) decision axiom
+[push] 15
+[assign] #196 decision axiom
+[assign] (not #197) clause -37 -36 35
+[push] 16
+[assign] (not #277) decision axiom
+[push] 17
+[assign] (not #250) decision axiom
+[push] 18
+[assign] (not #228) decision axiom
+[push] 19
+[assign] (not #252) decision axiom
+[assign] #225 clause 67 66 -47
+[push] 20
+[assign] (not #231) decision axiom
+[mk-app] #226 >= #31 #104
+[assign] #226 justification -1: -69
+[mk-app] #227 <= #36 #104
+[mk-app] #229 >= #121 #104
+[assign] #229 justification -1: -68
+[mk-app] #232 <= #179 #104
+[assign] #232 justification -1: 65 72
+[mk-app] #233 = #31 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #233
+[end-of-instance]
+[mk-app] #233 = #179 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #233
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 14 (not #162)
+[resolve-lit] 0 (not #229)
+[resolve-lit] 0 (not #226)
+[resolve-process] (not #229)
+[resolve-lit] 0 #231
+[resolve-process] (not #226)
+[resolve-lit] 2 #228
+[conflict] #231 (not #162) #228
+[pop] 2 21
+[assign] #231 clause 68 69 -15
+[push] 19
+[assign] (not #252) decision axiom
+[assign] #225 clause 67 66 -47
+[mk-app] #226 not #225
+[mk-app] #227 or #225 #226
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #227
+[end-of-instance]
+[mk-app] #226 >= #32 #59
+[mk-app] #227 not #226
+[mk-app] #229 or #226 #227
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #229
+[end-of-instance]
+[push] 20
+[assign] (not #226) decision axiom
+[mk-app] #227 not #218
+[mk-app] #229 or #218 #227
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #229
+[end-of-instance]
+[mk-app] #227 >= #31 #104
+[assign] #227 justification -1: -69
+[mk-app] #229 <= #179 #104
+[assign] #229 justification -1: 65 73
+[mk-app] #232 >= #36 #104
+[mk-app] #233 >= #121 #104
+[mk-app] #234 = #31 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #234
+[end-of-instance]
+[mk-app] #234 = #179 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #234
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 0 (not #229)
+[resolve-lit] 10 #118
+[resolve-lit] 18 (not #183)
+[conflict] (not #229) #118 (not #183)
+[pop] 10 21
+[assign] (not #229) clause -72 38 -27
+[push] 11
+[assign] (not #228) decision axiom
+[assign] #231 clause 68 69 -15
+[push] 12
+[assign] (not #267) decision axiom
+[assign] #263 clause 59 58
+[assign] #246 clause 70 58 62
+[push] 13
+[assign] #154 decision axiom
+[push] 14
+[assign] #153 decision axiom
+[assign] #150 clause 8 -9 -10
+[push] 15
+[assign] (not #146) decision axiom
+[mk-app] #226 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[mk-app] #226 = #104 #54
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[mk-app] #226 = #44 #53
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[push] 16
+[assign] (not #197) decision axiom
+[assign] #196 bin -37
+[assign] (not #195) bin -37
+[push] 17
+[assign] (not #147) decision axiom
+[assign] #148 bin -6
+[push] 18
+[assign] (not #277) decision axiom
+[push] 19
+[assign] (not #250) decision axiom
+[push] 20
+[assign] (not #252) decision axiom
+[assign] #225 clause 67 66 -47
+[mk-app] #226 >= #36 #104
+[mk-app] #227 >= #121 #104
+[mk-app] #232 >= #31 #104
+[assign] #232 justification -1: -69
+[resolve-process] true
+[resolve-lit] 16 (not #222)
+[resolve-lit] 10 #229
+[resolve-lit] 0 (not #232)
+[conflict] (not #232) (not #222) #229
+[pop] 10 21
+[assign] (not #232) clause -73 72 -65
+[assign] #228 clause 69 73
+[push] 11
+[assign] (not #267) decision axiom
+[assign] #263 clause 59 58
+[assign] #246 clause 70 58 62
+[push] 12
+[assign] #231 decision axiom
+[push] 13
+[assign] #196 decision axiom
+[push] 14
+[assign] (not #195) decision axiom
+[assign] (not #197) clause -37 35 -36
+[push] 15
+[assign] #154 decision axiom
+[push] 16
+[assign] #153 decision axiom
+[assign] #150 clause 8 -9 -10
+[push] 17
+[assign] (not #146) decision axiom
+[mk-app] #226 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[mk-app] #226 = #104 #54
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[mk-app] #226 = #44 #53
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #226
+[end-of-instance]
+[push] 18
+[assign] #148 decision axiom
+[assign] (not #147) clause -6 -7 5
+[push] 19
+[assign] (not #277) decision axiom
+[push] 20
+[assign] (not #250) decision axiom
+[push] 21
+[assign] (not #252) decision axiom
+[assign] #225 clause 67 66 -47
+[mk-app] #226 >= #36 #104
+[mk-app] #227 <= #92 #104
+[mk-app] #233 <= #36 #104
+[mk-app] #234 >= #121 #104
+[push] 22
+[assign] (not #226) decision axiom
+[assign] #233 clause 76 74
+[assign] #234 clause 77 -76
+[push] 23
+[assign] (not #227) decision axiom
+[mk-app] #235 >= #39 #104
+[mk-app] #237 <= #96 #104
+[assign] (not #237) justification -1: 70
+[assign] (not #235) justification -1: -44 -79
+[resolve-process] true
+[resolve-lit] 16 (not #162)
+[resolve-lit] 10 (not #231)
+[resolve-lit] 0 #226
+[resolve-lit] 0 (not #234)
+[resolve-process] (not #234)
+[resolve-lit] 0 (not #233)
+[resolve-lit] 12 #232
+[resolve-process] (not #233)
+[conflict] #226 (not #162) (not #231) #232
+[pop] 11 24
+[assign] #226 clause 74 -68 -15 73
+[push] 13
+[assign] #154 decision axiom
+[push] 14
+[assign] (not #197) decision axiom
+[assign] #196 bin -37
+[assign] (not #195) bin -37
+[push] 15
+[assign] #153 decision axiom
+[assign] #150 clause 8 -9 -10
+[push] 16
+[assign] (not #147) decision axiom
+[assign] #148 bin -6
+[assign] (not #146) bin -6
+[mk-app] #227 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #227
+[end-of-instance]
+[mk-app] #227 = #104 #54
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #227
+[end-of-instance]
+[mk-app] #227 = #44 #53
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #227
+[end-of-instance]
+[push] 17
+[assign] (not #277) decision axiom
+[push] 18
+[assign] (not #250) decision axiom
+[push] 19
+[assign] (not #252) decision axiom
+[assign] #225 clause 67 66 -47
+[mk-app] #227 >= #39 #104
+[mk-app] #233 <= #96 #104
+[assign] (not #233) justification -1: 70
+[assign] (not #227) justification -1: -44 -76
+[attach-meaning] #220 arith (- 1)
+[mk-app] #234 <= #33 #220
+[assign] #234 justification -1: -62
+[mk-app] #235 not #234
+[mk-app] #237 or #234 #235
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #237
+[end-of-instance]
+[mk-app] #235 not #267
+[mk-app] #237 or #267 #235
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #237
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #235 = #35 #99
+[attach-enode] #235 0
+[mk-app] #237 >= #35 #99
+[attach-meaning] #99 arith (- 1)
+[mk-app] #238 = #39 #99
+[attach-enode] #238 0
+[mk-app] #239 <= #39 #99
+[mk-app] #240 >= #39 #99
+[mk-app] #241 = #96 #127
+[attach-enode] #241 0
+[mk-app] #243 <= #96 #127
+[attach-meaning] #99 arith (- 1)
+[mk-app] #245 = #30 #99
+[attach-enode] #245 0
+[mk-app] #247 <= #30 #99
+[mk-app] #251 >= #30 #99
+[mk-app] #253 + #31 #179
+[mk-app] #254 = #253 #104
+[attach-enode] #253 0
+[attach-enode] #254 0
+[mk-app] #255 = #104 #253
+[mk-app] #256 <= #253 #104
+[mk-app] #257 >= #253 #104
+[attach-enode] #255 0
+[push] 20
+[assign] (not #239) decision axiom
+[assign] #240 clause 82 81
+[assign] (not #238) clause -80 81
+[resolve-process] true
+[resolve-lit] 0 #239
+[resolve-lit] 9 #267
+[conflict] #239 #267
+[pop] 9 21
+[assign] #239 clause 75 58
+[push] 12
+[assign] #231 decision axiom
+[assign] #226 clause 74 -68 -15 73
+[push] 13
+[assign] (not #197) decision axiom
+[assign] #196 bin -37
+[assign] (not #195) bin -37
+[push] 14
+[assign] #153 decision axiom
+[push] 15
+[assign] (not #146) decision axiom
+[assign] #150 bin -5
+[assign] #154 bin 8
+[mk-app] #227 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #227
+[end-of-instance]
+[mk-app] #227 = #104 #54
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #227
+[end-of-instance]
+[mk-app] #227 = #44 #53
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #227
+[end-of-instance]
+[push] 16
+[assign] #148 decision axiom
+[assign] (not #147) clause -6 -7 5
+[push] 17
+[assign] (not #277) decision axiom
+[push] 18
+[assign] (not #250) decision axiom
+[push] 19
+[assign] (not #252) decision axiom
+[assign] #225 clause 67 66 -47
+[mk-app] #227 <= #36 #104
+[mk-app] #233 >= #121 #104
+[push] 20
+[assign] (not #233) decision axiom
+[assign] (not #227) clause -76 77
+[attach-meaning] #220 arith (- 1)
+[mk-app] #234 <= #33 #220
+[assign] #234 justification -1: -62
+[mk-app] #235 not #234
+[mk-app] #237 or #234 #235
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #237
+[end-of-instance]
+[mk-app] #235 not #225
+[mk-app] #237 or #225 #235
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #237
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 1 (not #225)
+[resolve-lit] 0 #227
+[resolve-lit] 19 #206
+[resolve-lit] 20 (not #210)
+[conflict] #227 (not #225) #206 (not #210)
+[pop] 1 21
+[assign] #227 clause 76 -67 44 -46
+[assign] #233 clause 77 -76
+[mk-app] #234 = #30 #167
+[attach-enode] #234 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #235 * #99 #167
+[mk-app] #237 + #30 #235
+[mk-app] #238 <= #237 #104
+[mk-app] #240 >= #237 #104
+[attach-enode] #235 0
+[attach-enode] #237 0
+[push] 20
+[assign] #234 decision axiom
+[assign] #238 clause 79 -78
+[assign] #240 clause 80 -78
+[mk-app] #241 = #237 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #241
+[end-of-instance]
+[mk-app] #241 <= #92 #104
+[assign] #241 justification -1: -44 74
+[mk-app] #243 = #36 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #243
+[end-of-instance]
+[mk-app] #243 = #92 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #243
+[end-of-instance]
+[mk-app] #243 = #104 #198
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #243
+[end-of-instance]
+[mk-app] #243 = #104 #273
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #243
+[end-of-instance]
+[mk-app] #243 = #104 #34
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #243
+[end-of-instance]
+[mk-app] #243 = #44 #32
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #243
+[end-of-instance]
+[mk-app] #243 <= #27 #59
+[mk-app] #245 not #243
+[mk-app] #247 or #243 #245
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #247
+[end-of-instance]
+[push] 21
+[assign] (not #243) decision axiom
+[attach-meaning] #220 arith (- 1)
+[mk-app] #245 >= #28 #220
+[mk-app] #247 not #245
+[mk-app] #251 or #245 #247
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #251
+[end-of-instance]
+[push] 22
+[assign] (not #245) decision axiom
+[mk-app] #247 not #218
+[mk-app] #251 or #218 #247
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #251
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #247 = #35 #99
+[attach-enode] #247 0
+[mk-app] #251 >= #35 #99
+[attach-meaning] #99 arith (- 1)
+[mk-app] #253 = #39 #99
+[attach-enode] #253 0
+[mk-app] #254 >= #39 #99
+[mk-app] #255 = #96 #127
+[attach-enode] #255 0
+[mk-app] #256 <= #96 #127
+[assign] (not #256) justification 5: 74 76 50 15 54 76 81
+[assign] (not #255) clause -88 89
+[push] 23
+[assign] (not #253) decision axiom
+[assign] (not #254) clause -87 86
+[push] 24
+[assign] (not #251) decision axiom
+[assign] (not #247) clause -84 85
+[mk-app] #257 Int
+[attach-meaning] #257 arith (- 2)
+[mk-app] #258 <= #33 #257
+[mk-app] #259 not #258
+[mk-app] #260 or #258 #259
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #260
+[end-of-instance]
+[push] 25
+[assign] (not #258) decision axiom
+[resolve-process] true
+[resolve-lit] 1 #251
+[resolve-lit] 0 #258
+[conflict] #258 #251
+[pop] 1 26
+[assign] #258 clause 90 85
+[attach-meaning] #257 arith (- 2)
+[mk-app] #259 <= #38 #257
+[mk-app] #260 not #259
+[mk-app] #261 or #259 #260
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #261
+[end-of-instance]
+[push] 25
+[assign] (not #259) decision axiom
+[resolve-process] true
+[resolve-lit] 2 #254
+[resolve-lit] 0 #259
+[conflict] #259 #254
+[pop] 2 26
+[assign] #259 clause 91 87
+[push] 24
+[assign] (not #251) decision axiom
+[assign] (not #247) clause -84 85
+[assign] #258 clause 90 85
+[mk-app] #260 Real
+[attach-meaning] #260 arith (- 2)
+[mk-app] #261 <= #35 #260
+[mk-app] #262 * #109 #39
+[mk-app] #264 + #262 #96
+[mk-app] #265 >= #264 #104
+[attach-enode] #262 0
+[attach-enode] #264 0
+[attach-meaning] #260 arith (- 2)
+[mk-app] #266 <= #39 #260
+[mk-app] #268 * #109 #35
+[mk-app] #270 + #96 #268
+[mk-app] #271 >= #270 #104
+[attach-enode] #268 0
+[attach-enode] #270 0
+[push] 25
+[assign] (not #261) decision axiom
+[push] 26
+[assign] (not #271) decision axiom
+[assign] (not #266) clause -94 95
+[resolve-process] true
+[resolve-lit] 0 #266
+[resolve-lit] 3 (not #259)
+[conflict] #266 (not #259)
+[pop] 3 27
+[assign] #266 clause 92 -91
+[push] 24
+[assign] (not #251) decision axiom
+[assign] (not #247) clause -84 85
+[assign] #258 clause 90 85
+[attach-meaning] #257 arith (- 2)
+[mk-app] #261 not #258
+[mk-app] #262 or #258 #261
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #262
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 18 (not #162)
+[resolve-lit] 19 (not #163)
+[resolve-lit] 23 #206
+[resolve-lit] 12 (not #226)
+[resolve-lit] 5 (not #227)
+[resolve-lit] 4 (not #241)
+[resolve-lit] 0 (not #258)
+[resolve-lit] 1 (not #259)
+[conflict] (not #258) (not #162) (not #163) #206 (not #226) (not #227) (not #259)
+[pop] 1 25
+[assign] (not #258) clause -90 -91 -16 44 -74 -76 -15
+[assign] #251 clause 85 90
+[assign] #247 clause 84 -85
+[mk-app] #261 = #39 #170
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #261
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 18 (not #163)
+[resolve-lit] 17 (not #162)
+[resolve-lit] 0 (not #251)
+[resolve-lit] 11 (not #226)
+[resolve-lit] 4 (not #227)
+[resolve-lit] 22 #206
+[resolve-lit] 13 (not #269)
+[resolve-lit] 3 (not #241)
+[conflict] (not #251) (not #163) (not #162) (not #226) (not #227) #206
+[pop] 4 24
+[assign] (not #251) clause -82 -76 -15 -74 -16 44
+[assign] #258 clause 81 82
+[assign] (not #259) clause -83 -81 -16 44 -74 -76 -15
+[assign] #254 clause 84 83
+[assign] (not #266) clause -85 -84
+[mk-app] #241 = #36 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #241
+[end-of-instance]
+[mk-app] #241 = #104 #198
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #241
+[end-of-instance]
+[mk-app] #241 = #104 #273
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #241
+[end-of-instance]
+[mk-app] #241 = #44 #32
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #241
+[end-of-instance]
+[mk-app] #241 = #104 #34
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #241
+[end-of-instance]
+[push] 20
+[assign] #234 decision axiom
+[assign] #238 clause 79 -78
+[assign] #240 clause 80 -78
+[mk-app] #241 = #237 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #241
+[end-of-instance]
+[attach-meaning] #257 arith (- 2)
+[mk-app] #241 not #258
+[mk-app] #243 or #258 #241
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #243
+[end-of-instance]
+[mk-app] #241 Real
+[attach-meaning] #241 arith (/ (- 3) 2)
+[mk-app] #243 <= #39 #241
+[assign] (not #243) justification -1: 84
+[mk-app] #245 >= #96 #242
+[assign] (not #245) justification 5: 74 76 51 16 53 74 74 76
+[attach-meaning] #257 arith (- 2)
+[mk-app] #247 not #259
+[mk-app] #253 or #259 #247
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #253
+[end-of-instance]
+[mk-app] #247 = #28 #62
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #247
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 7 (not #226)
+[resolve-lit] 13 (not #162)
+[resolve-lit] 14 (not #163)
+[resolve-lit] 8 (not #239)
+[resolve-lit] 0 #259
+[resolve-lit] 0 (not #227)
+[resolve-process] #259
+[resolve-lit] 0 (not #258)
+[resolve-lit] 18 #206
+[resolve-process] (not #258)
+[resolve-lit] 0 #251
+[resolve-process] #251
+[conflict] (not #227) (not #226) (not #162) (not #163) (not #239) #206
+[pop] 8 21
+[assign] (not #227) clause -76 -74 -15 -16 -75 44
+[assign] (not #225) clause -67 76 44 -46
+[assign] #252 clause 66 67 -47
+[push] 13
+[assign] (not #195) decision axiom
+[push] 14
+[assign] #154 decision axiom
+[push] 15
+[assign] #153 decision axiom
+[assign] #150 clause 8 -9 -10
+[push] 16
+[assign] (not #147) decision axiom
+[assign] #148 bin -6
+[assign] (not #146) bin -6
+[mk-app] #233 = #152 #104
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #233
+[end-of-instance]
+[mk-app] #233 = #104 #54
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #233
+[end-of-instance]
+[mk-app] #233 = #44 #53
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #233
+[end-of-instance]
+[push] 17
+[assign] (not #197) decision axiom
+[assign] #196 bin -37
+[push] 18
+[assign] (not #277) decision axiom
+[push] 19
+[assign] (not #250) decision axiom
+[push] 20
+[assign] (not #258) decision axiom
+[assign] #251 clause 78 77
+[push] 21
+[assign] (not #254) decision axiom
+[assign] #259 clause 79 80
+[assign] #266 clause 81 -79
+[attach-meaning] #220 arith (- 1)
+[mk-app] #233 <= #33 #220
+[assign] #233 justification -1: -62
+[mk-app] #234 not #233
+[mk-app] #235 or #233 #234
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #235
+[end-of-instance]
+[mk-app] #234 <= #32 #44
+[assign] #234 justification -1: -67
+[mk-app] #235 not #234
+[mk-app] #237 or #234 #235
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #237
+[end-of-instance]
+[attach-meaning] #220 arith (- 1)
+[mk-app] #235 <= #32 #220
+[assign] #235 justification -1: -67
+[mk-app] #237 not #235
+[mk-app] #238 or #235 #237
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #238
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #237 = #35 #99
+[attach-enode] #237 0
+[assign] #237 justification -1: 63 78
+[attach-meaning] #99 arith (- 1)
+[mk-app] #238 = #39 #99
+[attach-enode] #238 0
+[assign] (not #238) justification -1: -80
+[mk-app] #240 = #96 #127
+[attach-enode] #240 0
+[mk-app] #241 <= #96 #127
+[mk-app] #243 = #36 #127
+[attach-enode] #243 0
+[mk-app] #245 <= #36 #127
+[mk-app] #247 >= #36 #127
+[attach-meaning] #99 arith (- 1)
+[mk-app] #253 * #99 #31
+[mk-app] #255 + #253 #121
+[mk-app] #256 = #255 #104
+[attach-enode] #253 0
+[attach-enode] #255 0
+[attach-enode] #256 0
+[mk-app] #261 = #104 #255
+[mk-app] #262 <= #255 #104
+[mk-app] #264 >= #255 #104
+[attach-enode] #261 0
+[push] 22
+[assign] (not #245) decision axiom
+[assign] #247 clause 91 90
+[assign] (not #243) clause -89 90
+[push] 23
+[assign] (not #256) decision axiom
+[assign] (not #261) justification -1: -92
+[push] 24
+[assign] (not #241) decision axiom
+[assign] (not #240) clause -87 88
+[push] 25
+[assign] (not #264) decision axiom
+[assign] #262 clause 94 95
+[attach-meaning] #220 arith (- 1)
+[mk-app] #265 >= #38 #220
+[assign] (not #265) justification -1: 79
+[mk-app] #268 not #265
+[mk-app] #270 or #265 #268
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #270
+[end-of-instance]
+[attach-meaning] #220 arith (- 1)
+[mk-app] #268 >= #32 #220
+[mk-app] #270 not #268
+[mk-app] #271 or #268 #270
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #271
+[end-of-instance]
+[push] 26
+[assign] (not #268) decision axiom
+[resolve-process] true
+[resolve-lit] 20 (not #162)
+[resolve-lit] 21 (not #163)
+[resolve-lit] 26 (not #210)
+[resolve-lit] 26 (not #211)
+[resolve-lit] 6 (not #251)
+[resolve-lit] 5 (not #233)
+[resolve-lit] 1 #265
+[resolve-lit] 0 #268
+[conflict] #268 (not #162) (not #163) (not #210) (not #211) (not #251) (not #233) #265
+[pop] 1 27
+[assign] #268 clause 97 96 -16 -46 -47 -78 -82 -15
+[resolve-process] true
+[resolve-lit] 0 #264
+[resolve-lit] 20 (not #163)
+[resolve-lit] 25 (not #210)
+[resolve-lit] 0 (not #268)
+[resolve-lit] 0 #265
+[resolve-lit] 5 (not #251)
+[resolve-lit] 4 (not #233)
+[resolve-lit] 3 #245
+[resolve-process] (not #268)
+[resolve-lit] 25 (not #211)
+[resolve-lit] 19 (not #162)
+[resolve-process] #265
+[resolve-lit] 4 (not #259)
+[conflict] #264 (not #163) (not #210) (not #251) (not #233) #245 (not #211) (not #162) (not #259)
+[pop] 3 26
+[assign] (not #265) justification -1: 79
+[assign] #268 clause 96 97 -16 -46 -47 -78 -82 -15
+[assign] #264 clause 95 90 -46 -78 -82 -16 -47 -15 -79
+[push] 23
+[assign] (not #256) decision axiom
+[assign] (not #261) justification -1: -92
+[assign] (not #262) clause -94 93 -95
+[push] 24
+[assign] (not #241) decision axiom
+[assign] (not #240) clause -87 88
+[attach-meaning] #220 arith (- 1)
+[mk-app] #270 not #268
+[mk-app] #271 or #268 #270
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #271
+[end-of-instance]
+[resolve-process] true
+[resolve-lit] 0 (not #268)
+[resolve-lit] 22 (not #210)
+[resolve-lit] 2 (not #251)
+[resolve-lit] 1 (not #233)
+[resolve-lit] 17 (not #163)
+[resolve-lit] 16 (not #162)
+[resolve-lit] 0 #245
+[resolve-process] (not #268)
+[resolve-lit] 0 #265
+[resolve-lit] 22 (not #211)
+[resolve-process] #265
+[resolve-lit] 1 (not #259)
+[conflict] #245 (not #210) (not #251) (not #233) (not #163) (not #162) (not #211) (not #259)
+[pop] 3 25
+[assign] (not #265) justification -1: 79
+[assign] #268 clause 96 -82 -16 -46 -47 -78 -15 97
+[assign] #245 clause 90 -82 -78 -46 -16 -15 -47 -79
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #243
+[end-of-instance]
+[mk-app] #270 = #127 #198
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #270
+[end-of-instance]
+[assign] #243 justification -1: 90 78 82 84 47
+[assign] #247 clause 91 -89
+[assign] #256 clause 92 -89
+[assign] #261 justification -1: 92
+[assign] #262 clause 94 -93
+[assign] #264 clause 95 -93
+[mk-app] #270 = #31 #121
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #270
+[end-of-instance]
+[mk-app] #270 = #104 #273
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #270
+[end-of-instance]
+[mk-app] #270 = #99 #34
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #270
+[end-of-instance]
+[mk-app] #270 = #121 #39
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #270
+[end-of-instance]
+[assign] (not #241) justification 5: 15 95 54 90 84 47 50
+[assign] (not #240) clause -87 88
+[resolve-process] true
+[resolve-lit] 0 (not #235)
+[resolve-lit] 16 (not #163)
+[resolve-lit] 0 (not #245)
+[resolve-lit] 15 (not #162)
+[resolve-lit] 0 (not #247)
+[resolve-lit] 0 (not #262)
+[resolve-lit] 0 (not #264)
+[resolve-lit] 1 (not #251)
+[resolve-lit] 21 (not #211)
+[resolve-lit] 0 (not #233)
+[resolve-process] (not #264)
+[resolve-lit] 0 (not #261)
+[resolve-process] (not #262)
+[resolve-process] (not #261)
+[resolve-lit] 0 (not #256)
+[resolve-process] (not #256)
+[resolve-lit] 0 (not #243)
+[resolve-process] (not #247)
+[resolve-process] (not #243)
+[resolve-process] (not #245)
+[resolve-lit] 21 (not #210)
+[resolve-lit] 0 (not #259)
+[resolve-process] (not #235)
+[resolve-lit] 9 #225
+[resolve-process] (not #233)
+[resolve-lit] 11 #218
+[conflict] (not #259) (not #163) (not #162) (not #251) (not #211) (not #210) #225 #218
+[pop] 1 22
+[attach-enode] #253 0
+[attach-enode] #255 0
+[assign] #233 justification -1: -62
+[assign] (not #259) clause -79 -78 -15 -16 -47 -46 67 62
+[assign] #254 clause 80 79
+[assign] #265 clause 86 79
+[assign] (not #266) clause -81 -80
+[push] 21
+[assign] (not #268) decision axiom
+[push] 22
+[assign] (not #245) decision axiom
+[push] 23
+[assign] (not #264) decision axiom
+[mk-app] #234 not #225
+[mk-app] #235 or #225 #234
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #235
+[end-of-instance]
+[mk-app] #234 = #36 #127
+[attach-enode] #234 0
+[mk-app] #235 >= #36 #127
+[assign] #235 justification -1: -84
+[assign] (not #234) justification -1: -84
+[attach-meaning] #99 arith (- 1)
+[mk-app] #237 = #255 #104
+[attach-enode] #237 0
+[mk-app] #238 = #104 #255
+[mk-app] #240 <= #255 #104
+[attach-enode] #238 0
+[assign] #240 justification -1: -82
+[assign] (not #238) justification -1: -82
+[attach-meaning] #99 arith (- 1)
+[mk-app] #241 = #35 #99
+[attach-enode] #241 0
+[assign] #241 justification -1: 63 78
+[attach-meaning] #99 arith (- 1)
+[mk-app] #243 = #39 #99
+[attach-enode] #243 0
+[assign] #243 justification -1: 75 80
+[mk-app] #247 = #96 #127
+[attach-enode] #247 0
+[mk-app] #256 <= #96 #127
+[assign] #247 justification -1: 92 93
+[assign] #256 clause 95 -94
+[assign] (not #237) justification -1: -90
+[mk-app] #261 = #104 #273
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #261
+[end-of-instance]
+[mk-app] #261 = #99 #31
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #261
+[end-of-instance]
+[mk-app] #261 = #99 #170
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #261
+[end-of-instance]
+[mk-app] #261 = #127 #64
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #261
+[end-of-instance]
+[mk-app] #261 = #127 #155
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #261
+[end-of-instance]
+[attach-meaning] #220 arith (- 1)
+[mk-app] #261 not #268
+[mk-app] #262 or #268 #261
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #262
+[end-of-instance]
+[attach-meaning] #99 arith (- 1)
+[mk-app] #261 = #30 #99
+[attach-enode] #261 0
+[mk-app] #262 <= #30 #99
+[mk-app] #270 >= #30 #99
+[assign] (not #261) justification -1: 27 -38 53 54 63 70 78 95
+[mk-app] #271 + #121 #36
+[mk-app] #272 = #271 #104
+[attach-enode] #271 0
+[attach-enode] #272 0
+[mk-app] #274 = #104 #271
+[mk-app] #275 <= #271 #104
+[mk-app] #276 >= #271 #104
+[attach-enode] #274 0
+[assign] #272 justification -1: 53 54 63 70 78 95
+[assign] #274 justification -1: 99
+[assign] #275 clause 101 -100
+[assign] #276 clause 102 -100
+[assign] #262 justification 5: 27 -38 54 53 95 70 78 63
+[assign] (not #270) justification 5: 27 -38 54 53 95 70 78 63
+[mk-app] #278 = #30 #63
+[attach-enode] #278 0
+[attach-meaning] #99 arith (- 1)
+[mk-app] #279 * #99 #63
+[mk-app] #280 + #30 #279
+[mk-app] #281 <= #280 #104
+[mk-app] #282 >= #280 #104
+[attach-enode] #279 0
+[attach-enode] #280 0
+[push] 24
+[assign] #281 decision axiom
+[push] 25
+[assign] #282 decision axiom
+[assign] #278 clause 103 -105 -104
+[mk-app] #283 = #62 #28
+[inst-discovered] theory-solving 0x0 arith#
+[instance] 0x0 #283
+[end-of-instance]
+[attach-meaning] #257 arith (- 2)
+[attach-meaning] #260 arith (- 2)
+[attach-meaning] #260 arith (- 2)
+[attach-meaning] #257 arith (- 2)
+[attach-meaning] #260 arith (- 2)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #99 arith (- 1)
+[mk-app] #102 Real
+[attach-meaning] #102 arith 7
+[mk-app] #131 Int
+[attach-meaning] #131 arith (- 3)
+[attach-meaning] #249 arith (- 3)
+[attach-meaning] #220 arith (- 1)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #249 arith (- 3)
+[attach-meaning] #249 arith (- 3)
+[attach-meaning] #128 arith (- 5)
+[attach-meaning] #128 arith (- 5)
+[attach-meaning] #220 arith (- 1)
+[attach-meaning] #99 arith (- 1)
+[mk-app] #133 Real
+[attach-meaning] #133 arith (- 16)
+[attach-meaning] #260 arith (- 2)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #260 arith (- 2)
+[attach-meaning] #257 arith (- 2)
+[attach-meaning] #131 arith (- 3)
+[attach-meaning] #220 arith (- 1)
+[attach-meaning] #249 arith (- 3)
+[attach-meaning] #249 arith (- 3)
+[attach-meaning] #128 arith (- 5)
+[attach-meaning] #220 arith (- 1)
+[attach-meaning] #260 arith (- 2)
+[mk-app] #134 Real
+[attach-meaning] #134 arith 5
+[mk-app] #135 Real
+[attach-meaning] #135 arith 9
+[mk-app] #137 Real
+[attach-meaning] #137 arith 10
+[mk-app] #138 Real
+[attach-meaning] #138 arith 11
+[mk-app] #283 Real
+[attach-meaning] #283 arith 12
+[mk-app] #284 Real
+[attach-meaning] #284 arith 13
+[mk-app] #285 Real
+[attach-meaning] #285 arith 14
+[mk-app] #286 Real
+[attach-meaning] #286 arith 15
+[attach-meaning] #244 arith 16
+[mk-app] #287 Real
+[attach-meaning] #287 arith 17
+[mk-app] #288 Real
+[attach-meaning] #288 arith 18
+[mk-app] #289 Real
+[attach-meaning] #289 arith 19
+[attach-meaning] #260 arith (- 2)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #249 arith (- 3)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #260 arith (- 2)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #260 arith (- 2)
+[mk-app] #132 = #6 #260
+[mk-app] #139 = #7 #104
+[mk-app] #289 and #132 #139
+[mk-app] #288 if #289 #127 #104
+[mk-app] #287 = #6 #109
+[mk-app] #244 = #7 #260
+[mk-app] #133 and #287 #244
+[mk-app] #140 if #133 #99 #288
+[mk-app] #142 = #6 #104
+[mk-app] #136 and #142 #139
+[mk-app] #141 if #136 #102 #140
+[mk-app] #143 = #6 #249
+[mk-app] #144 = #7 #99
+[mk-app] #145 and #143 #144
+[mk-app] #146 if #145 #242 #141
+[mk-app] #147 = #260 #249
+[mk-app] #148 = #104 #99
+[mk-app] #149 and #147 #148
+[mk-app] #150 = #260 #104
+[mk-app] #151 = #104 #104
+[mk-app] #152 and #150 #151
+[mk-app] #153 = #260 #109
+[mk-app] #154 = #104 #260
+[mk-app] #155 and #153 #154
+[mk-app] #156 = #260 #260
+[mk-app] #157 and #156 #151
+[mk-app] #158 if #157 #127 #104
+[mk-app] #159 if #155 #99 #158
+[mk-app] #160 if #152 #102 #159
+[mk-app] #161 if #149 #242 #160
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #260 arith (- 2)
+[attach-meaning] #99 arith (- 1)
+[mk-app] #162 * #99 #127
+[mk-app] #163 + #127 #162
+[attach-meaning] #99 arith (- 1)
+[mk-app] #164 = #104 #249
+[mk-app] #165 and #164 #148
+[mk-app] #166 and #151 #151
+[mk-app] #167 = #104 #109
+[mk-app] #168 and #167 #154
+[mk-app] #169 and #154 #151
+[mk-app] #170 if #169 #127 #104
+[mk-app] #171 if #168 #99 #170
+[mk-app] #172 if #166 #102 #171
+[mk-app] #173 if #165 #242 #172
+[attach-meaning] #249 arith (- 3)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #99 arith (- 1)
+[mk-app] #174 <= #59 #22
+[mk-app] #175 not #174
+[attach-meaning] #220 arith (- 1)
+[attach-meaning] #99 arith (- 1)
+[attach-meaning] #128 arith (- 5)
+[eof]

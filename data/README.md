@@ -1,0 +1,2 @@
+paper_ddsmt2_best.csv: for each of the 241 artifact inputs, its size and the smallest output of the paper's three ddSMT 2.0 runs (out_ae/ddsmt-paper-hybrid, -ddmin, -hierarchical). Computed 15 Nov from the artifact (Zenodo record 4721925, md5 d66d3c321c9bb471e583c9107f953633, copy in Downloads).
+cast-triage-cases/: the 10 cases from CAST's triage logs where C-Reduce was slow, each with original.smt2, best_reduced.smt2, interestingness_test.py and triage_job.log.

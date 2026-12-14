@@ -1,0 +1,47 @@
+[
+  {
+    "find": "(bvadd k (_ bv2 32))",
+    "replace": "k",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvadd j (_ bv3 32))",
+    "replace": "j",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvsdiv m (_ bv2 32))",
+    "replace": "m",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvadd j (_ bv1 32))",
+    "replace": "j",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvnor m (_ bv0 32))",
+    "replace": "m",
+    "result": "failure lost"
+  },
+  {
+    "find": "(concat (_ bv0 24) (select a (_ bv1 32)))",
+    "replace": "((_ zero_extend 24) (select a (_ bv1 32)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(concat (_ bv0 24) (select a (bvnor m (_ bv0 32))))",
+    "replace": "((_ zero_extend 24) (select a (bvnor m (_ bv0 32))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "((_ extract 7 0) j)",
+    "replace": "(_ bv0 8)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvadd m (_ bv2 32))",
+    "replace": "m",
+    "result": "failure lost"
+  }
+]

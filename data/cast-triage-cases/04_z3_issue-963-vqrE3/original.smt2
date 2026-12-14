@@ -1,0 +1,5 @@
+(declare-fun c2 () Int)
+(assert (xor (not (<= (div 8 8) (+ (str.indexof (str.at (str.substr (str.replace_all (str.substr "a123cdef" 0 c2) "a123cdef" (str.substr "a123cdef" 0 c2)) (* (str.indexof "a123cdef" (str.substr "a123cdef" 0 c2) (* 0 0)) 0) (* 0 c2)) 8) (str.from_int (- 8)) (- c2)) (- (str.indexof "a123cdef" (str.substr "a123cdef" 0 c2) 0))))) (str.< "a123cdef" (str.substr "a123cdef" 0 c2))))
+(assert (=> (or (<= c2 8) (not (<= 0 (* (mod (str.indexof "a123cdef" (str.at "a123cdef" 0) 0) (str.indexof "a123cdef" (str.at "a123cdef" 0) 0)) 0)))) (<= (div (- (abs (str.indexof "a123cdef" (str.substr "a123cdef" 0 c2) 0))) (- (abs (str.indexof "a123cdef" (str.substr "a123cdef" 0 c2) 0)))) (str.to_int "a123cdef"))))
+(assert (and (not (<= 0 (str.indexof "a123cdef" (str.substr (str.substr (str.++ (str.substr "a123cdef" 0 c2) (str.substr "a123cdef" 0 c2)) 0 c2) 0 (mod 8 c2)) (mod c2 8)))) (<= 0 (* 8 c2))))
+(check-sat)

@@ -1,0 +1,97 @@
+[
+  {
+    "find": "(div 1 (div 2 2))",
+    "replace": "1",
+    "result": "failure lost"
+  },
+  {
+    "find": "(push)\n(assert (< 0 (* (+ i 2) (select (store a true 0) v))))\n(check-sat)\n(pop)",
+    "replace": "(assert (< 0 (* (+ i 2) (select (store a true 0) v))))\n(check-sat)",
+    "result": "kept"
+  },
+  {
+    "find": "(set-logic QF_ANIA)",
+    "replace": "(set-logic QF_AUFLIA)",
+    "result": "not shorter"
+  },
+  {
+    "find": "declare-const v Bool",
+    "replace": "declare-const v Bool",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-const a (Array Bool Int))",
+    "replace": "(declare-const a (Array Bool Int))",
+    "result": "not shorter"
+  },
+  {
+    "find": "(push)",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(pop)",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(check-sat)\n(pop)\n(check-sat)",
+    "replace": "(check-sat)",
+    "result": "failure lost"
+  },
+  {
+    "find": "declare-const",
+    "replace": "declare-fun",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "set-logic QF_ANIA",
+    "replace": "set-logic QF_AUFNIA",
+    "result": "not shorter"
+  },
+  {
+    "find": "declare-const v Bool",
+    "replace": "declare-fun v () Bool",
+    "result": "not shorter"
+  },
+  {
+    "find": "declare-const i Int",
+    "replace": "declare-fun i () Int",
+    "result": "not shorter"
+  },
+  {
+    "find": "declare-const a (Array Bool Int)",
+    "replace": "declare-fun a () (Array Bool Int)",
+    "result": "not shorter"
+  },
+  {
+    "find": "set-logic QF_ANIA",
+    "replace": "set-logic QF_NIA",
+    "result": "failure lost"
+  },
+  {
+    "find": "select (store a true 0) v",
+    "replace": "ite v 0 (select a v)",
+    "result": "failure lost"
+  },
+  {
+    "find": "declare-const",
+    "replace": "declare-fun",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "v Bool",
+    "replace": "v () Bool",
+    "result": "not shorter"
+  },
+  {
+    "find": "i Int",
+    "replace": "i () Int",
+    "result": "not shorter"
+  },
+  {
+    "find": "a (Array Bool Int)",
+    "replace": "a () (Array Bool Int)",
+    "result": "not shorter"
+  }
+]

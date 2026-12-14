@@ -1,0 +1,132 @@
+[
+  {
+    "find": "(abs (str.len a))",
+    "replace": "(str.len a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.from_int (str.len (str.substr a 0 1)))",
+    "replace": "(str.from_int 0)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace (str.from_int (str.len b)) (str.from_int 0) \"\")",
+    "replace": "\"\"",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "replace": "(str.from_int (str.len a))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.from_int (str.len a))",
+    "replace": "(str.from_int 0)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.from_int (str.len (str.substr a 0 1)))",
+    "replace": "(str.from_int (str.len a))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(abs (str.len a))",
+    "replace": "(abs 0)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "replace": "(str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int 1))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(abs (str.len a))",
+    "replace": "1",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.len (str.substr a 0 1))",
+    "replace": "1",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace (str.from_int (str.len b)) (str.from_int 0) \"\")",
+    "replace": "(str.replace (str.from_int (str.len b)) \"0\" \"\")",
+    "result": "kept"
+  },
+  {
+    "find": "(str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "replace": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "result": "kept"
+  },
+  {
+    "find": "(str.replace (str.from_int 0) (str.from_int (str.len (str.substr a 0 1))) \"\")",
+    "replace": "(str.replace \"0\" (str.from_int (str.len (str.substr a 0 1))) \"\")",
+    "result": "kept"
+  },
+  {
+    "find": "(str.from_int 0)",
+    "replace": "\"0\"",
+    "result": "kept"
+  },
+  {
+    "find": "(str.replace \"0\" (str.from_int (str.len (str.substr a 0 1))) \"\")",
+    "replace": "(ite (= (str.len a) 0) \"\" \"1\")",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace \"0\" (str.from_int (str.len (str.substr a 0 1))) \"\")",
+    "replace": "(ite (= (str.len a) 0) \"\" \"0\")",
+    "result": "kept"
+  },
+  {
+    "find": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "replace": "(ite (= (str.len b) 0) (str.from_int (str.len a)) \"0\")",
+    "result": "not smaller"
+  },
+  {
+    "find": "(str.from_int (abs (str.len a)))",
+    "replace": "\"0\"",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace \"0\" (str.from_int (str.len b)) (ite (= (str.len b) 0) (str.from_int (str.len a)) \"0\"))",
+    "replace": "(ite (= (str.len b) 0) (str.from_int (str.len a)) \"0\")",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(str.from_int (str.len a))",
+    "replace": "\"0\"",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite (= (str.len b) 0) \"0\" \"0\")",
+    "replace": "\"0\"",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(abs (str.len a))",
+    "replace": "(str.len a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "replace": "\"0\"",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace (str.from_int (str.len b)) \"0\" \"\")",
+    "replace": "\"\"",
+    "result": "failure lost"
+  },
+  {
+    "find": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))",
+    "replace": "(str.from_int (str.len a))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite (= (str.len a) 0) \"\" \"0\")",
+    "replace": "\"0\"",
+    "result": "failure lost"
+  }
+]

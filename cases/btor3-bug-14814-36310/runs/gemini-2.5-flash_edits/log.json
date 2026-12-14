@@ -1,0 +1,114 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/btor3-bug-14814-36310/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 367,
+    "tokens": 148
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(= (_ bv0 1) (bvnot (",
+      "replace": "(= (_ bv1 1) ("
+    },
+    "result": "failure lost",
+    "secs": 84.8,
+    "bytes": 367,
+    "tokens": 148
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvcomp (_ bv0 1) (bvnot (ite (bvult (_ bv0 14) ((_ zero_extend 13) (select a (_ bv0 1)))) (_ bv1 1) (_ bv0 1))))",
+      "replace": "(ite (bvult (_ bv0 14) ((_ zero_extend 13) (select a (_ bv0 1)))) (_ bv1 1) (_ bv0 1))"
+    },
+    "result": "kept",
+    "secs": 84.9,
+    "bytes": 340,
+    "tokens": 137
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvand (bvnot (select (store a (_ bv1 1) (_ bv0 1)) b)) (bvcomp (_ bv0 1) (select (store a b (_ bv0 1)) (_ bv0 1))))",
+      "replace": "(bvnot (bvor (select (store a (_ bv1 1) (_ bv0 1)) b) (select (store a b (_ bv0 1)) (_ bv0 1))))"
+    },
+    "result": "kept",
+    "secs": 85.0,
+    "bytes": 320,
+    "tokens": 129
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(select a (_ bv0 1))",
+      "replace": "(select a b)"
+    },
+    "result": "failure lost",
+    "secs": 85.1,
+    "bytes": 320,
+    "tokens": 129
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(ite (bvult (_ bv0 14) ((_ zero_extend 13) (select a (_ bv0 1)))) (_ bv1 1) (_ bv0 1))",
+      "replace": "(select a (_ bv0 1))"
+    },
+    "result": "kept",
+    "secs": 144.4,
+    "bytes": 254,
+    "tokens": 101
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(store a b (_ bv0 1))",
+      "replace": "(store a b b)"
+    },
+    "result": "kept",
+    "secs": 387.1,
+    "bytes": 246,
+    "tokens": 97
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(bvnot (bvand (select a (_ bv0 1)) (bvnot (bvor (select (store a (_ bv1 1) (_ bv0 1)) b) (select (store a b b) (_ bv0 1)))))))",
+      "replace": "(bvor (bvnot (select a (_ bv0 1))) (select (store a (_ bv1 1) (_ bv0 1)) b) (select (store a b b) (_ bv0 1)))"
+    },
+    "result": "failure lost",
+    "secs": 569.4,
+    "bytes": 246,
+    "tokens": 97
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(store a (_ bv1 1) (_ bv0 1))",
+      "replace": "(store a (_ bv1 1) b)"
+    },
+    "result": "kept",
+    "secs": 652.9,
+    "bytes": 238,
+    "tokens": 93
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(select (store a b b) (_ bv0 1))",
+      "replace": "(select (store a b b) b)"
+    },
+    "result": "failure lost",
+    "secs": 652.9,
+    "bytes": 238,
+    "tokens": 93
+  }
+]

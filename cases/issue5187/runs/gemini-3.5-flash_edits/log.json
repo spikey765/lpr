@@ -1,0 +1,158 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "secs": 0.0,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(set-logic QF_ANIA)\n",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 1.1,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(declare-const v Bool)\n",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 1.1,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(push)\n",
+      "replace": ""
+    },
+    "result": "text not found exactly once",
+    "secs": 1.1,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(pop)\n",
+      "replace": ""
+    },
+    "result": "text not found exactly once",
+    "secs": 1.2,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": " (select (store a true 0) v)",
+      "replace": " 1"
+    },
+    "result": "failure lost",
+    "secs": 32.0,
+    "bytes": 244
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-const a (Array Bool Int))\n",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 37.9,
+    "bytes": 244
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(store a true 0)",
+      "replace": "a"
+    },
+    "result": "failure lost",
+    "secs": 68.7,
+    "bytes": 244
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": " (div 2 2)",
+      "replace": " 1"
+    },
+    "result": "failure lost",
+    "secs": 68.8,
+    "bytes": 244
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(div 1 (div 2 2))",
+      "replace": "1"
+    },
+    "result": "failure lost",
+    "secs": 68.9,
+    "bytes": 244
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": " (select (store a true 0) v)",
+      "replace": " (select a v)"
+    },
+    "result": "failure lost",
+    "secs": 99.8,
+    "bytes": 244
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": " (div 2 2)",
+      "replace": " 1"
+    },
+    "result": "failure lost",
+    "secs": 101.4,
+    "bytes": 244
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": " (div 1 (div 2 2))",
+      "replace": " 1"
+    },
+    "result": "failure lost",
+    "secs": 101.4,
+    "bytes": 244
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": " (select (store a true 0) v)",
+      "replace": " (select a v)"
+    },
+    "result": "failure lost",
+    "secs": 132.4,
+    "bytes": 244
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": " (store a true 0)",
+      "replace": " a"
+    },
+    "result": "failure lost",
+    "secs": 163.4,
+    "bytes": 244
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(* 3 i)",
+      "replace": "i"
+    },
+    "result": "failure lost",
+    "secs": 163.5,
+    "bytes": 244
+  }
+]

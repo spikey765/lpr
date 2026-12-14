@@ -1,0 +1,92 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/z3-4572/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 447,
+    "tokens": 187
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(push)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 58.6,
+    "bytes": 447,
+    "tokens": 187
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(fp (_ bv0 1) (_ bv0 8) (_ bv0 23))",
+      "replace": "(_ +inf)"
+    },
+    "result": "failure lost",
+    "secs": 58.8,
+    "bytes": 447,
+    "tokens": 187
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(or x (= (_ bv0 32) (t (select (select (store ! (_ bv0 32) (store (select ! (_ bv0 32)) (_ bv0 32) (k (_ bv0 32) (_ bv0 32) (_ bv0 32) (fp (_ bv0 1) (_ bv0 8) (_ bv0 23))))) (ite x (_ bv0 32) (_ bv1 32))) (_ bv0 32))))))",
+      "replace": "(= (_ bv0 32) (t (select (select (store ! (_ bv0 32) (store (select ! (_ bv0 32)) (_ bv0 32) (k (_ bv0 32) (_ bv0 32) (_ bv0 32) (fp (_ bv0 1) (_ bv0 8) (_ bv0 23))))) (ite x (_ bv0 32) (_ bv1 32))) (_ bv0 32))))))"
+    },
+    "result": "failure lost",
+    "secs": 58.9,
+    "bytes": 447,
+    "tokens": 187
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(ite x (_ bv0 32) (_ bv1 32))",
+      "replace": "(_ bv0 32)"
+    },
+    "result": "failure lost",
+    "secs": 122.0,
+    "bytes": 447,
+    "tokens": 187
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "((S (k (s T) (t T1) (r T2) (st T3))))",
+      "replace": "(S (k (s T) (t T1) (r T2) (st T3)))"
+    },
+    "result": "failure lost",
+    "secs": 122.1,
+    "bytes": 447,
+    "tokens": 187
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "()",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 122.2,
+    "bytes": 447,
+    "tokens": 187
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(declare-fun ! ()",
+      "replace": "(declare-const !"
+    },
+    "result": "kept",
+    "secs": 330.7,
+    "bytes": 446,
+    "tokens": 185
+  }
+]

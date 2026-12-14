@@ -1,0 +1,8 @@
+(declare-sort A 0)
+(declare-sort U 0)
+(declare-fun t () (Set (Tuple U)))
+(declare-fun th () (Set (Tuple A)))
+(declare-fun h () (Set (Tuple A U U)))
+(assert (subset h (product th (product t t))))
+(assert (forall ((t A)) (distinct (join th h) (as emptyset (Set (Tuple U U))))))
+(check-sat)

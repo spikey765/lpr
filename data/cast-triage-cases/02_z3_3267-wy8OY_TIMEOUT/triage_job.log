@@ -1,0 +1,1576 @@
+﻿2026-10-13T11:47:35.0867688Z Current runner version: '2.337.0'
+2026-10-13T11:47:35.0909145Z ##[group]Runner Image Provisioner
+2026-10-13T11:47:35.0909861Z Hosted Compute Agent
+2026-10-13T11:47:35.0910439Z Version: 20261002.596
+2026-10-13T11:47:35.0910954Z Commit: c3d12f3313a95f25162a1503be624f3b0617f8c0
+2026-10-13T11:47:35.0911580Z Build Date: 2026-10-02T22:28:27Z
+2026-10-13T11:47:35.0912146Z Worker ID: {ead37950-0f6d-453c-8855-45ab4512bae8}
+2026-10-13T11:47:35.0912746Z Region: westcentralus
+2026-10-13T11:47:35.0913527Z Cloud: Azure
+2026-10-13T11:47:35.0913972Z ##[endgroup]
+2026-10-13T11:47:35.0915220Z ##[group]Operating System
+2026-10-13T11:47:35.0915969Z Ubuntu
+2026-10-13T11:47:35.0916401Z 24.04.5
+2026-10-13T11:47:35.0916859Z LTS
+2026-10-13T11:47:35.0917284Z ##[endgroup]
+2026-10-13T11:47:35.0917723Z ##[group]Runner Image
+2026-10-13T11:47:35.0918272Z Image: ubuntu-24.04
+2026-10-13T11:47:35.0918763Z Version: 20261004.327.1
+2026-10-13T11:47:35.0919848Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261004.327/images/ubuntu/Ubuntu2404-Readme.md
+2026-10-13T11:47:35.0921070Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261004.327
+2026-10-13T11:47:35.0921942Z ##[endgroup]
+2026-10-13T11:47:35.0922908Z ##[group]GITHUB_TOKEN Permissions
+2026-10-13T11:47:35.0924742Z Contents: read
+2026-10-13T11:47:35.0925227Z Issues: write
+2026-10-13T11:47:35.0925966Z Metadata: read
+2026-10-13T11:47:35.0926450Z ##[endgroup]
+2026-10-13T11:47:35.0928139Z Secret source: Actions
+2026-10-13T11:47:35.0928939Z Cache mode: write
+2026-10-13T11:47:35.0929683Z Prepare workflow directory
+2026-10-13T11:47:35.2297354Z Prepare all required actions
+2026-10-13T11:47:35.2353164Z Getting action download info
+2026-10-13T11:47:35.5432277Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-10-13T11:47:36.2804096Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-10-13T11:47:36.8748869Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-10-13T11:47:37.1442344Z Uses: manchester-fme/CAST/.github/workflows/triage.yml@refs/tags/v0.3.4 (52f22138d9247d68e074f7336b2b4bbb19b34a5b)
+2026-10-13T11:47:37.1445919Z ##[group] Inputs
+2026-10-13T11:47:37.1446268Z   solver: z3
+2026-10-13T11:47:37.1446637Z   repo_url: https://github.com/manchester-fme/z3
+2026-10-13T11:47:37.1446982Z   solver_dir: z3/.cast
+2026-10-13T11:47:37.1447214Z   archive: 
+2026-10-13T11:47:37.1447416Z   commit_hash: 
+2026-10-13T11:47:37.1447711Z   target_cmd: z3 smt.threads=1 memory_max_size=2048 model_validate=true
+2026-10-13T11:47:37.1448138Z   oracle_cmd: cvc5 --check-models --check-proofs --strings-exp -q
+2026-10-13T11:47:37.1448818Z   post: true
+2026-10-13T11:47:37.1449032Z   repo: 
+2026-10-13T11:47:37.1449246Z ##[endgroup]
+2026-10-13T11:47:37.1449488Z Complete job name: CAST Triage / triage
+2026-10-13T11:47:37.1990139Z ##[group]Run actions/checkout@v4
+2026-10-13T11:47:37.1990626Z with:
+2026-10-13T11:47:37.1990879Z   repository: manchester-fme/CAST
+2026-10-13T11:47:37.1991134Z   ref: main
+2026-10-13T11:47:37.1993271Z   token: ***
+2026-10-13T11:47:37.1993486Z   ssh-strict: true
+2026-10-13T11:47:37.1993697Z   ssh-user: git
+2026-10-13T11:47:37.1993917Z   persist-credentials: true
+2026-10-13T11:47:37.1994155Z   clean: true
+2026-10-13T11:47:37.1994371Z   sparse-checkout-cone-mode: true
+2026-10-13T11:47:37.1994626Z   fetch-depth: 1
+2026-10-13T11:47:37.1994831Z   fetch-tags: false
+2026-10-13T11:47:37.1995041Z   show-progress: true
+2026-10-13T11:47:37.1995253Z   lfs: false
+2026-10-13T11:47:37.1995681Z   submodules: false
+2026-10-13T11:47:37.1995912Z   set-safe-directory: true
+2026-10-13T11:47:37.1996160Z   allow-unsafe-pr-checkout: false
+2026-10-13T11:47:37.1996585Z ##[endgroup]
+2026-10-13T11:47:37.2800542Z Syncing repository: manchester-fme/CAST
+2026-10-13T11:47:37.2801830Z ##[group]Getting Git version info
+2026-10-13T11:47:37.2802272Z Working directory is '/home/runner/work/z3/z3'
+2026-10-13T11:47:37.2802783Z [command]/usr/bin/git version
+2026-10-13T11:47:37.2835273Z git version 2.55.0
+2026-10-13T11:47:37.2850255Z ##[endgroup]
+2026-10-13T11:47:37.2861001Z Temporarily overriding HOME='/home/runner/work/_temp/2981cfc2-4feb-40f7-a458-5270e0607b02' before making global git config changes
+2026-10-13T11:47:37.2864984Z Adding repository directory to the temporary git global config as a safe directory
+2026-10-13T11:47:37.2865825Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/z3/z3
+2026-10-13T11:47:37.2900053Z Deleting the contents of '/home/runner/work/z3/z3'
+2026-10-13T11:47:37.2903201Z ##[group]Initializing the repository
+2026-10-13T11:47:37.2906384Z [command]/usr/bin/git init /home/runner/work/z3/z3
+2026-10-13T11:47:37.2989457Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-10-13T11:47:37.2990331Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-10-13T11:47:37.2990925Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-10-13T11:47:37.2991512Z hint: call:
+2026-10-13T11:47:37.2991709Z hint:
+2026-10-13T11:47:37.2992091Z hint: 	git config --global init.defaultBranch <name>
+2026-10-13T11:47:37.2992533Z hint:
+2026-10-13T11:47:37.2992894Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-10-13T11:47:37.2993350Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-10-13T11:47:37.2993693Z hint:
+2026-10-13T11:47:37.2993907Z hint: 	git branch -m <name>
+2026-10-13T11:47:37.2994135Z hint:
+2026-10-13T11:47:37.2994434Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-10-13T11:47:37.2995001Z Initialized empty Git repository in /home/runner/work/z3/z3/.git/
+2026-10-13T11:47:37.2996317Z [command]/usr/bin/git remote add origin https://github.com/manchester-fme/CAST
+2026-10-13T11:47:37.3062789Z ##[endgroup]
+2026-10-13T11:47:37.3063232Z ##[group]Disabling automatic garbage collection
+2026-10-13T11:47:37.3065884Z [command]/usr/bin/git config --local gc.auto 0
+2026-10-13T11:47:37.3089914Z ##[endgroup]
+2026-10-13T11:47:37.3090295Z ##[group]Setting up auth
+2026-10-13T11:47:37.3094926Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-10-13T11:47:37.3119356Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-10-13T11:47:37.3380221Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-10-13T11:47:37.3405804Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-10-13T11:47:37.3590031Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-10-13T11:47:37.3616952Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-10-13T11:47:37.3804107Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-10-13T11:47:37.3836100Z ##[endgroup]
+2026-10-13T11:47:37.3836603Z ##[group]Fetching the repository
+2026-10-13T11:47:37.3842978Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +refs/heads/main*:refs/remotes/origin/main* +refs/tags/main*:refs/tags/main*
+2026-10-13T11:47:38.1047497Z From https://github.com/manchester-fme/CAST
+2026-10-13T11:47:38.1048040Z  * [new branch]      main       -> origin/main
+2026-10-13T11:47:38.1051017Z ##[endgroup]
+2026-10-13T11:47:38.1051531Z ##[group]Determining the checkout info
+2026-10-13T11:47:38.1058275Z [command]/usr/bin/git branch --list --remote origin/main
+2026-10-13T11:47:38.1079109Z   origin/main
+2026-10-13T11:47:38.1082617Z ##[endgroup]
+2026-10-13T11:47:38.1086609Z [command]/usr/bin/git sparse-checkout disable
+2026-10-13T11:47:38.1132811Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-10-13T11:47:38.1155798Z ##[group]Checking out the ref
+2026-10-13T11:47:38.1158753Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-10-13T11:47:38.1252580Z Switched to a new branch 'main'
+2026-10-13T11:47:38.1257018Z branch 'main' set up to track 'origin/main'.
+2026-10-13T11:47:38.1261191Z ##[endgroup]
+2026-10-13T11:47:38.1292235Z [command]/usr/bin/git log -1 --format=%H
+2026-10-13T11:47:38.1312623Z 52f22138d9247d68e074f7336b2b4bbb19b34a5b
+2026-10-13T11:47:38.1655192Z ##[group]Run actions/setup-python@v5
+2026-10-13T11:47:38.1655836Z with:
+2026-10-13T11:47:38.1656093Z   python-version: 3.12
+2026-10-13T11:47:38.1656408Z   check-latest: false
+2026-10-13T11:47:38.1660210Z   token: ***
+2026-10-13T11:47:38.1660540Z   update-environment: true
+2026-10-13T11:47:38.1660856Z   allow-prereleases: false
+2026-10-13T11:47:38.1661161Z   freethreaded: false
+2026-10-13T11:47:38.1661465Z ##[endgroup]
+2026-10-13T11:47:38.2738374Z ##[group]Installed versions
+2026-10-13T11:47:38.2802382Z (node:2170) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-10-13T11:47:38.2803194Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-10-13T11:47:38.2803764Z Successfully set up CPython (3.12.15)
+2026-10-13T11:47:38.2804169Z ##[endgroup]
+2026-10-13T11:47:38.2955587Z ##[group]Run sudo apt-get update && sudo apt-get install -y creduce
+2026-10-13T11:47:38.2956080Z [36;1msudo apt-get update && sudo apt-get install -y creduce[0m
+2026-10-13T11:47:38.4411340Z shell: /usr/bin/bash -e {0}
+2026-10-13T11:47:38.4411633Z env:
+2026-10-13T11:47:38.4411875Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:38.4412258Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:47:38.4412605Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:38.4412935Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:38.4413245Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:38.4413554Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:47:38.4413821Z ##[endgroup]
+2026-10-13T11:47:38.5084846Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-10-13T11:47:38.5371947Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-10-13T11:47:38.5382426Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-10-13T11:47:38.5390003Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-10-13T11:47:38.5431635Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-10-13T11:47:38.5454108Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-10-13T11:47:38.6393116Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [513 kB]
+2026-10-13T11:47:38.6504218Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main all Packages [640 B]
+2026-10-13T11:47:38.6526057Z Get:9 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [571 kB]
+2026-10-13T11:47:38.6569901Z Get:10 https://packages.microsoft.com/ubuntu/24.04/prod noble/main armhf Packages [12.3 kB]
+2026-10-13T11:47:38.6826120Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1397 kB]
+2026-10-13T11:47:38.6911238Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [308 kB]
+2026-10-13T11:47:38.6928471Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1702 kB]
+2026-10-13T11:47:38.7000311Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [342 kB]
+2026-10-13T11:47:38.7022885Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [1805 kB]
+2026-10-13T11:47:38.7112200Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [411 kB]
+2026-10-13T11:47:38.7139145Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+2026-10-13T11:47:38.7151098Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.0 kB]
+2026-10-13T11:47:38.7423397Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [748 B]
+2026-10-13T11:47:38.7978871Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1144 kB]
+2026-10-13T11:47:38.8477592Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [230 kB]
+2026-10-13T11:47:38.8495931Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1221 kB]
+2026-10-13T11:47:38.8552008Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [246 kB]
+2026-10-13T11:47:38.8570530Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1713 kB]
+2026-10-13T11:47:38.8657069Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [392 kB]
+2026-10-13T11:47:38.8674855Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [45.4 kB]
+2026-10-13T11:47:38.8682996Z Get:27 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [12.1 kB]
+2026-10-13T11:47:45.5504435Z Fetched 12.5 MB in 1s (11.8 MB/s)
+2026-10-13T11:47:46.2364425Z Reading package lists...
+2026-10-13T11:47:46.2629426Z Reading package lists...
+2026-10-13T11:47:46.4374944Z Building dependency tree...
+2026-10-13T11:47:46.4380333Z Reading state information...
+2026-10-13T11:47:46.5656637Z The following additional packages will be installed:
+2026-10-13T11:47:46.5657254Z   libbenchmark-timer-perl libexporter-lite-perl libfile-which-perl
+2026-10-13T11:47:46.5660843Z   libgetopt-tabular-perl libregexp-common-perl
+2026-10-13T11:47:46.5799351Z The following NEW packages will be installed:
+2026-10-13T11:47:46.5800131Z   creduce libbenchmark-timer-perl libexporter-lite-perl libfile-which-perl
+2026-10-13T11:47:46.5804084Z   libgetopt-tabular-perl libregexp-common-perl
+2026-10-13T11:47:46.5945273Z 0 upgraded, 6 newly installed, 0 to remove and 29 not upgraded.
+2026-10-13T11:47:46.5945894Z Need to get 3581 kB of archives.
+2026-10-13T11:47:46.5946317Z After this operation, 25.6 MB of additional disk space will be used.
+2026-10-13T11:47:46.5946866Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-10-13T11:47:46.6603985Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libexporter-lite-perl all 0.09-2 [9748 B]
+2026-10-13T11:47:46.7078901Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libfile-which-perl all 1.27-2 [12.5 kB]
+2026-10-13T11:47:46.7559754Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libgetopt-tabular-perl all 0.3-4 [40.2 kB]
+2026-10-13T11:47:46.8037281Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libregexp-common-perl all 2017060201-3 [171 kB]
+2026-10-13T11:47:46.8527201Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libbenchmark-timer-perl all 0.7112-3 [13.6 kB]
+2026-10-13T11:47:46.9016844Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 creduce amd64 2.11.0~20240312-1build1 [3334 kB]
+2026-10-13T11:47:47.2959073Z Fetched 3581 kB in 0s (9582 kB/s)
+2026-10-13T11:47:47.3126081Z Selecting previously unselected package libexporter-lite-perl.
+2026-10-13T11:47:47.3314736Z (Reading database ... 
+2026-10-13T11:47:47.3315241Z (Reading database ... 5%
+2026-10-13T11:47:47.3315910Z (Reading database ... 10%
+2026-10-13T11:47:47.3316131Z (Reading database ... 15%
+2026-10-13T11:47:47.3316357Z (Reading database ... 20%
+2026-10-13T11:47:47.3316542Z (Reading database ... 25%
+2026-10-13T11:47:47.3316792Z (Reading database ... 30%
+2026-10-13T11:47:47.3316971Z (Reading database ... 35%
+2026-10-13T11:47:47.3317151Z (Reading database ... 40%
+2026-10-13T11:47:47.3317327Z (Reading database ... 45%
+2026-10-13T11:47:47.3317715Z (Reading database ... 50%
+2026-10-13T11:47:47.3695617Z (Reading database ... 55%
+2026-10-13T11:47:47.5247292Z (Reading database ... 60%
+2026-10-13T11:47:47.7147498Z (Reading database ... 65%
+2026-10-13T11:47:47.8773083Z (Reading database ... 70%
+2026-10-13T11:47:48.0809012Z (Reading database ... 75%
+2026-10-13T11:47:48.2237434Z (Reading database ... 80%
+2026-10-13T11:47:48.4297012Z (Reading database ... 85%
+2026-10-13T11:47:48.6204163Z (Reading database ... 90%
+2026-10-13T11:47:49.0504063Z (Reading database ... 95%
+2026-10-13T11:47:49.0504424Z (Reading database ... 100%
+2026-10-13T11:47:49.0505119Z (Reading database ... 203191 files and directories currently installed.)
+2026-10-13T11:47:49.0551456Z Preparing to unpack .../0-libexporter-lite-perl_0.09-2_all.deb ...
+2026-10-13T11:47:49.0825581Z Unpacking libexporter-lite-perl (0.09-2) ...
+2026-10-13T11:47:49.1169684Z Selecting previously unselected package libfile-which-perl.
+2026-10-13T11:47:49.1290217Z Preparing to unpack .../1-libfile-which-perl_1.27-2_all.deb ...
+2026-10-13T11:47:49.1297360Z Unpacking libfile-which-perl (1.27-2) ...
+2026-10-13T11:47:49.1465228Z Selecting previously unselected package libgetopt-tabular-perl.
+2026-10-13T11:47:49.1579709Z Preparing to unpack .../2-libgetopt-tabular-perl_0.3-4_all.deb ...
+2026-10-13T11:47:49.1606070Z Unpacking libgetopt-tabular-perl (0.3-4) ...
+2026-10-13T11:47:49.1755467Z Selecting previously unselected package libregexp-common-perl.
+2026-10-13T11:47:49.1869091Z Preparing to unpack .../3-libregexp-common-perl_2017060201-3_all.deb ...
+2026-10-13T11:47:49.1874448Z Unpacking libregexp-common-perl (2017060201-3) ...
+2026-10-13T11:47:49.2146428Z Selecting previously unselected package libbenchmark-timer-perl.
+2026-10-13T11:47:49.2259845Z Preparing to unpack .../4-libbenchmark-timer-perl_0.7112-3_all.deb ...
+2026-10-13T11:47:49.2265549Z Unpacking libbenchmark-timer-perl (0.7112-3) ...
+2026-10-13T11:47:49.2422142Z Selecting previously unselected package creduce.
+2026-10-13T11:47:49.2532962Z Preparing to unpack .../5-creduce_2.11.0~20240312-1build1_amd64.deb ...
+2026-10-13T11:47:49.2538380Z Unpacking creduce (2.11.0~20240312-1build1) ...
+2026-10-13T11:47:49.4708291Z Setting up libfile-which-perl (1.27-2) ...
+2026-10-13T11:47:49.4725106Z Setting up libregexp-common-perl (2017060201-3) ...
+2026-10-13T11:47:49.4776400Z Setting up libgetopt-tabular-perl (0.3-4) ...
+2026-10-13T11:47:49.4791175Z Setting up libexporter-lite-perl (0.09-2) ...
+2026-10-13T11:47:49.4805118Z Setting up libbenchmark-timer-perl (0.7112-3) ...
+2026-10-13T11:47:49.4820435Z Setting up creduce (2.11.0~20240312-1build1) ...
+2026-10-13T11:47:49.4841525Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-10-13T11:47:49.4857716Z Not building database; man-db/auto-update is not 'true'.
+2026-10-13T11:47:50.1197914Z 
+2026-10-13T11:47:50.1198416Z Running kernel seems to be up-to-date.
+2026-10-13T11:47:50.1198711Z 
+2026-10-13T11:47:50.1198829Z No services need to be restarted.
+2026-10-13T11:47:50.1199048Z 
+2026-10-13T11:47:50.1199167Z No containers need to be restarted.
+2026-10-13T11:47:50.1199418Z 
+2026-10-13T11:47:50.1199571Z No user sessions are running outdated binaries.
+2026-10-13T11:47:50.1199827Z 
+2026-10-13T11:47:50.1200065Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-10-13T11:47:50.9722413Z ##[group]Run SOLVER="z3"
+2026-10-13T11:47:50.9722655Z [36;1mSOLVER="z3"[0m
+2026-10-13T11:47:50.9722842Z [36;1mif [ ! -d "$SOLVER" ]; then[0m
+2026-10-13T11:47:50.9723183Z [36;1m  git clone --depth 1 "https://github.com/manchester-fme/z3" "$SOLVER"[0m
+2026-10-13T11:47:50.9723485Z [36;1mfi[0m
+2026-10-13T11:47:50.9778075Z shell: /usr/bin/bash -e {0}
+2026-10-13T11:47:50.9778283Z env:
+2026-10-13T11:47:50.9778507Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:50.9778867Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:47:50.9779225Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:50.9779531Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:50.9779979Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:50.9780289Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:47:50.9780551Z ##[endgroup]
+2026-10-13T11:47:50.9859372Z Cloning into 'z3'...
+2026-10-13T11:47:51.3765137Z ##[group]Run SOLVER="z3"
+2026-10-13T11:47:51.3765623Z [36;1mSOLVER="z3"[0m
+2026-10-13T11:47:51.3765847Z [36;1mSOLVER_DIR="z3/.cast"[0m
+2026-10-13T11:47:51.3766143Z [36;1mif [ -z "$SOLVER_DIR" ]; then SOLVER_DIR="src/solvers/$SOLVER"; fi[0m
+2026-10-13T11:47:51.3766469Z [36;1mMANIFEST="$SOLVER_DIR/manifest.json"[0m
+2026-10-13T11:47:51.3766788Z [36;1mORACLE_SOLVER=$(jq -r '.fuzzer.oracle_solver // empty' "$MANIFEST")[0m
+2026-10-13T11:47:51.3767100Z [36;1mif [ -z "$ORACLE_SOLVER" ]; then[0m
+2026-10-13T11:47:51.3767384Z [36;1m  echo "::error::no fuzzer.oracle_solver declared in $MANIFEST"[0m
+2026-10-13T11:47:51.3767659Z [36;1m  exit 1[0m
+2026-10-13T11:47:51.3767819Z [36;1mfi[0m
+2026-10-13T11:47:51.3768055Z [36;1mecho "oracle_solver=$ORACLE_SOLVER" >> "$GITHUB_OUTPUT"[0m
+2026-10-13T11:47:51.3768417Z [36;1mFALLBACK_TYPE=$(jq -r '.fuzzer.oracle_fetch_fallback.type' "$MANIFEST")[0m
+2026-10-13T11:47:51.3768907Z [36;1mecho "Installing oracle $ORACLE_SOLVER via manifest-declared fallback ($FALLBACK_TYPE)"[0m
+2026-10-13T11:47:51.3769331Z [36;1mif [ "$FALLBACK_TYPE" = "pip" ]; then[0m
+2026-10-13T11:47:51.3769656Z [36;1m  PACKAGE=$(jq -r '.fuzzer.oracle_fetch_fallback.package' "$MANIFEST")[0m
+2026-10-13T11:47:51.3769964Z [36;1m  pip install "$PACKAGE"[0m
+2026-10-13T11:47:51.3770199Z [36;1melif [ "$FALLBACK_TYPE" = "script" ]; then[0m
+2026-10-13T11:47:51.3770514Z [36;1m  SCRIPT=$(jq -r '.fuzzer.oracle_fetch_fallback.path' "$MANIFEST")[0m
+2026-10-13T11:47:51.3770803Z [36;1m  pip install requests[0m
+2026-10-13T11:47:51.3771039Z [36;1m  mkdir -p "$GITHUB_WORKSPACE/oracle-bin"[0m
+2026-10-13T11:47:51.3771319Z [36;1m  python3 "$SCRIPT" "$GITHUB_WORKSPACE/oracle-bin"[0m
+2026-10-13T11:47:51.3771629Z [36;1m  echo "$GITHUB_WORKSPACE/oracle-bin" >> "$GITHUB_PATH"[0m
+2026-10-13T11:47:51.3771925Z [36;1melif [ "$FALLBACK_TYPE" = "github_release" ]; then[0m
+2026-10-13T11:47:51.3772233Z [36;1m  REPO=$(jq -r '.fuzzer.oracle_fetch_fallback.repo' "$MANIFEST")[0m
+2026-10-13T11:47:51.3772650Z [36;1m  ASSET_KEYWORDS=$(jq -r '.fuzzer.oracle_fetch_fallback.asset_keywords | join(",")' "$MANIFEST")[0m
+2026-10-13T11:47:51.3773130Z [36;1m  BINARY_NAME=$(jq -r '.fuzzer.oracle_fetch_fallback.binary_name' "$MANIFEST")[0m
+2026-10-13T11:47:51.3773441Z [36;1m  pip install requests[0m
+2026-10-13T11:47:51.3773663Z [36;1m  mkdir -p "$GITHUB_WORKSPACE/oracle-bin"[0m
+2026-10-13T11:47:51.3774005Z [36;1m  python3 "$GITHUB_WORKSPACE/src/util/download_github_release_binary.py" \[0m
+2026-10-13T11:47:51.3774464Z [36;1m    --repo "$REPO" --asset-keywords "$ASSET_KEYWORDS" --binary-name "$BINARY_NAME" \[0m
+2026-10-13T11:47:51.3774839Z [36;1m    "$GITHUB_WORKSPACE/oracle-bin"[0m
+2026-10-13T11:47:51.3775136Z [36;1m  echo "$GITHUB_WORKSPACE/oracle-bin" >> "$GITHUB_PATH"[0m
+2026-10-13T11:47:51.3775642Z [36;1melse[0m
+2026-10-13T11:47:51.3775942Z [36;1m  echo "::error::Unsupported fuzzer.oracle_fetch_fallback.type: $FALLBACK_TYPE"[0m
+2026-10-13T11:47:51.3776266Z [36;1m  exit 1[0m
+2026-10-13T11:47:51.3776434Z [36;1mfi[0m
+2026-10-13T11:47:51.3830874Z shell: /usr/bin/bash -e {0}
+2026-10-13T11:47:51.3831082Z env:
+2026-10-13T11:47:51.3831300Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:51.3831668Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:47:51.3832011Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:51.3832320Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:51.3832621Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:51.3832929Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:47:51.3835239Z   GITHUB_TOKEN: ***
+2026-10-13T11:47:51.3835768Z ##[endgroup]
+2026-10-13T11:47:51.3955660Z Installing oracle cvc5 via manifest-declared fallback (github_release)
+2026-10-13T11:47:52.2189125Z Collecting requests
+2026-10-13T11:47:52.3056774Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+2026-10-13T11:47:52.4668673Z Collecting charset_normalizer<4,>=2 (from requests)
+2026-10-13T11:47:52.4857073Z   Downloading charset_normalizer-3.5.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (46 kB)
+2026-10-13T11:47:52.5500094Z Collecting idna<4,>=2.5 (from requests)
+2026-10-13T11:47:52.5689059Z   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+2026-10-13T11:47:52.5999218Z Collecting urllib3<3,>=1.26 (from requests)
+2026-10-13T11:47:52.6183225Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+2026-10-13T11:47:52.6467223Z Collecting certifi>=2023.5.7 (from requests)
+2026-10-13T11:47:52.6652811Z   Downloading certifi-2026.7.22-py3-none-any.whl.metadata (2.5 kB)
+2026-10-13T11:47:52.6870429Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+2026-10-13T11:47:52.7133101Z Downloading charset_normalizer-3.5.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (257 kB)
+2026-10-13T11:47:52.7667886Z Downloading idna-3.20-py3-none-any.whl (69 kB)
+2026-10-13T11:47:52.8073970Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+2026-10-13T11:47:52.8295295Z Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
+2026-10-13T11:47:52.8746615Z Installing collected packages: urllib3, idna, charset_normalizer, certifi, requests
+2026-10-13T11:47:53.0767004Z 
+2026-10-13T11:47:53.0777086Z Successfully installed certifi-2026.7.22 charset_normalizer-3.5.2 idna-3.20 requests-2.34.2 urllib3-2.8.0
+2026-10-13T11:47:55.2715521Z 🔍 Finding latest release for cvc5/cvc5...
+2026-10-13T11:47:55.2716017Z 📦 Latest release: cvc5-1.4.2
+2026-10-13T11:47:55.2716679Z 📥 Downloading: https://github.com/cvc5/cvc5/releases/download/cvc5-1.4.2/cvc5-Linux-x86_64-libcxx-static.zip
+2026-10-13T11:47:55.2717363Z 📦 Extracting...
+2026-10-13T11:47:55.2717695Z ✅ Installed to: /home/runner/work/z3/z3/oracle-bin/cvc5
+2026-10-13T11:47:55.2718067Z cvc5 1.4.2 [git 282d5e0 on branch HEAD]
+2026-10-13T11:47:55.2718623Z compiled as a unrestricted build with GCC version Ubuntu Clang 18.1.3 (1ubuntu1) on Oct  8 2026 01:24:32
+2026-10-13T11:47:55.2719075Z 
+2026-10-13T11:47:55.2719254Z Copyright (c) 2009-2026 by the authors and their institutional
+2026-10-13T11:47:55.2719707Z affiliations listed at https://cvc5.github.io/people.html
+2026-10-13T11:47:55.2719987Z 
+2026-10-13T11:47:55.2720180Z cvc5 is open-source and is covered by the BSD license (modified).
+2026-10-13T11:47:55.2720464Z 
+2026-10-13T11:47:55.2720671Z THIS SOFTWARE IS PROVIDED AS-IS, WITHOUT ANY WARRANTIES.
+2026-10-13T11:47:55.2721008Z USE AT YOUR OWN RISK.
+2026-10-13T11:47:55.2721151Z 
+2026-10-13T11:47:55.2721361Z This version of cvc5 is linked against the following non-(L)GPL'ed
+2026-10-13T11:47:55.2721760Z third party libraries.
+2026-10-13T11:47:55.2721946Z 
+2026-10-13T11:47:55.2722095Z   CaDiCaL - Simplified Satisfiability Solver
+2026-10-13T11:47:55.2722579Z   See https://github.com/arminbiere/cadical for copyright information.
+2026-10-13T11:47:55.2722937Z 
+2026-10-13T11:47:55.2723084Z   SymFPU - The Symbolic Floating Point Unit
+2026-10-13T11:47:55.2723598Z   See https://github.com/martin-cs/symfpu/tree/main for copyright information.
+2026-10-13T11:47:55.2723979Z 
+2026-10-13T11:47:55.2724197Z This version of cvc5 is linked against the following third party
+2026-10-13T11:47:55.2724643Z libraries covered by the LGPLv3 license.
+2026-10-13T11:47:55.2725018Z See licenses/lgpl-3.0.txt for more information.
+2026-10-13T11:47:55.2725288Z 
+2026-10-13T11:47:55.2725626Z   GMP - Gnu Multi Precision Arithmetic Library
+2026-10-13T11:47:55.2726019Z   See http://gmplib.org for copyright information.
+2026-10-13T11:47:55.2726294Z 
+2026-10-13T11:47:55.2726414Z   LibPoly polynomial library
+2026-10-13T11:47:55.2726807Z   See https://github.com/SRI-CSL/libpoly for copyright and
+2026-10-13T11:47:55.2727510Z   licensing information.
+2026-10-13T11:47:55.2727684Z 
+2026-10-13T11:47:55.2727896Z cvc5 is statically linked against these libraries. To recompile
+2026-10-13T11:47:55.2728419Z this version of cvc5 with different versions of these libraries
+2026-10-13T11:47:55.2729181Z follow the instructions on https://github.com/cvc5/cvc5/blob/main/INSTALL.md
+2026-10-13T11:47:55.2729584Z 
+2026-10-13T11:47:55.2729783Z See the file COPYING (distributed with the source code, and with
+2026-10-13T11:47:55.2730321Z all binaries) for the full cvc5 copyright, licensing, and (lack of)
+2026-10-13T11:47:55.2730760Z warranty information.
+2026-10-13T11:47:55.2923387Z ##[group]Run pip install boto3 requests
+2026-10-13T11:47:55.2923667Z [36;1mpip install boto3 requests[0m
+2026-10-13T11:47:55.2977902Z shell: /usr/bin/bash -e {0}
+2026-10-13T11:47:55.2978112Z env:
+2026-10-13T11:47:55.2978339Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:55.2978695Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:47:55.2979052Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:55.2979349Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:55.2997619Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:55.2997964Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:47:55.2998229Z ##[endgroup]
+2026-10-13T11:47:55.9066332Z Collecting boto3
+2026-10-13T11:47:55.9892849Z   Downloading boto3-1.43.112-py3-none-any.whl.metadata (6.6 kB)
+2026-10-13T11:47:56.0083915Z Requirement already satisfied: requests in /opt/hostedtoolcache/Python/3.12.15/x64/lib/python3.12/site-packages (2.34.2)
+2026-10-13T11:47:56.2000087Z Collecting botocore<1.44.0,>=1.43.112 (from boto3)
+2026-10-13T11:47:56.2192722Z   Downloading botocore-1.43.112-py3-none-any.whl.metadata (5.6 kB)
+2026-10-13T11:47:56.2547421Z Collecting jmespath<2.0.0,>=0.7.1 (from boto3)
+2026-10-13T11:47:56.2732572Z   Downloading jmespath-1.1.0-py3-none-any.whl.metadata (7.6 kB)
+2026-10-13T11:47:56.3024612Z Collecting s3transfer<0.20.0,>=0.19.0 (from boto3)
+2026-10-13T11:47:56.3212827Z   Downloading s3transfer-0.19.2-py3-none-any.whl.metadata (1.7 kB)
+2026-10-13T11:47:56.3477417Z Collecting python-dateutil<3.0.0,>=2.1 (from botocore<1.44.0,>=1.43.112->boto3)
+2026-10-13T11:47:56.3669981Z   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+2026-10-13T11:47:56.3714835Z Requirement already satisfied: urllib3!=2.2.0,<3,>=1.25.4 in /opt/hostedtoolcache/Python/3.12.15/x64/lib/python3.12/site-packages (from botocore<1.44.0,>=1.43.112->boto3) (2.8.0)
+2026-10-13T11:47:56.3947911Z Collecting six>=1.5 (from python-dateutil<3.0.0,>=2.1->botocore<1.44.0,>=1.43.112->boto3)
+2026-10-13T11:47:56.4132946Z   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+2026-10-13T11:47:56.4300951Z Requirement already satisfied: charset_normalizer<4,>=2 in /opt/hostedtoolcache/Python/3.12.15/x64/lib/python3.12/site-packages (from requests) (3.5.2)
+2026-10-13T11:47:56.4304768Z Requirement already satisfied: idna<4,>=2.5 in /opt/hostedtoolcache/Python/3.12.15/x64/lib/python3.12/site-packages (from requests) (3.20)
+2026-10-13T11:47:56.4310066Z Requirement already satisfied: certifi>=2023.5.7 in /opt/hostedtoolcache/Python/3.12.15/x64/lib/python3.12/site-packages (from requests) (2026.7.22)
+2026-10-13T11:47:56.4522159Z Downloading boto3-1.43.112-py3-none-any.whl (140 kB)
+2026-10-13T11:47:56.5110462Z Downloading botocore-1.43.112-py3-none-any.whl (16.1 MB)
+2026-10-13T11:47:56.8074474Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.1/16.1 MB 57.9 MB/s  0:00:00
+2026-10-13T11:47:56.8262795Z Downloading jmespath-1.1.0-py3-none-any.whl (20 kB)
+2026-10-13T11:47:56.8468359Z Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+2026-10-13T11:47:56.8673635Z Downloading s3transfer-0.19.2-py3-none-any.whl (90 kB)
+2026-10-13T11:47:56.8875644Z Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+2026-10-13T11:47:56.9407615Z Installing collected packages: six, jmespath, python-dateutil, botocore, s3transfer, boto3
+2026-10-13T11:47:57.5706040Z 
+2026-10-13T11:47:57.5717568Z Successfully installed boto3-1.43.112 botocore-1.43.112 jmespath-1.1.0 python-dateutil-2.9.0.post0 s3transfer-0.19.2 six-1.17.0
+2026-10-13T11:47:57.6752216Z Prepare all required actions
+2026-10-13T11:47:57.6812780Z ##[group]Run ./.github/actions/configure-storage
+2026-10-13T11:47:57.6813032Z with:
+2026-10-13T11:47:57.6815156Z   secrets: {
+  "github_token": "***"
+}
+2026-10-13T11:47:57.6815708Z   r2_broker_function_url: https://e7gghvi6g5gw4gaszvu5wrou6i0annob.lambda-url.eu-north-1.on.aws/
+2026-10-13T11:47:57.6816235Z   r2_broker_role_arn: arn:aws:iam::615930035042:role/service-role/cast-r2-broker-role-ro68mail
+2026-10-13T11:47:57.6816590Z   r2_broker_region: eu-north-1
+2026-10-13T11:47:57.6816786Z env:
+2026-10-13T11:47:57.6817000Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.6817336Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:47:57.6817681Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.6817974Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.6818301Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.6818602Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:47:57.6818857Z ##[endgroup]
+2026-10-13T11:47:57.6863811Z ##[start-action display=Run for k in AWS_BUCKET_NAME AWS_ACCOUNT_ID AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY AWS_REGION%3B do;id=__self.__run]
+2026-10-13T11:47:57.7060366Z ##[group]Run for k in AWS_BUCKET_NAME AWS_ACCOUNT_ID AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY AWS_REGION; do
+2026-10-13T11:47:57.7060945Z [36;1mfor k in AWS_BUCKET_NAME AWS_ACCOUNT_ID AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY AWS_REGION; do[0m
+2026-10-13T11:47:57.7061381Z [36;1m  export "$k=$(jq -r --arg k "$k" '.[$k] // ""' <<<"$ALL_SECRETS")"[0m
+2026-10-13T11:47:57.7061669Z [36;1mdone[0m
+2026-10-13T11:47:57.7061899Z [36;1m./src/util/configure_storage.sh >> "$GITHUB_ENV"[0m
+2026-10-13T11:47:57.7119504Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-10-13T11:47:57.7119792Z env:
+2026-10-13T11:47:57.7120037Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.7120395Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:47:57.7120740Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.7121050Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.7121352Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.7121643Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:47:57.7123956Z   ALL_SECRETS: {
+  "github_token": "***"
+}
+2026-10-13T11:47:57.7124203Z   AWS_STORAGE_PROVIDER: 
+2026-10-13T11:47:57.7124585Z   R2_BROKER_FUNCTION_URL: https://e7gghvi6g5gw4gaszvu5wrou6i0annob.lambda-url.eu-north-1.on.aws/
+2026-10-13T11:47:57.7125105Z   R2_BROKER_ROLE_ARN: arn:aws:iam::615930035042:role/service-role/cast-r2-broker-role-ro68mail
+2026-10-13T11:47:57.7125631Z   R2_BROKER_REGION: eu-north-1
+2026-10-13T11:47:57.7125837Z ##[endgroup]
+2026-10-13T11:47:57.7423883Z ##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=55]
+2026-10-13T11:47:57.7647758Z ##[group]Run python3 <<'PYEOF'
+2026-10-13T11:47:57.7648198Z [36;1mpython3 <<'PYEOF'[0m
+2026-10-13T11:47:57.7648485Z [36;1mimport os, sys[0m
+2026-10-13T11:47:57.7648778Z [36;1msys.path.insert(0, "src")[0m
+2026-10-13T11:47:57.7649183Z [36;1mfrom scheduling.s3_state import get_state_manager[0m
+2026-10-13T11:47:57.7649571Z [36;1m[0m
+2026-10-13T11:47:57.7649818Z [36;1msolver = os.environ["SOLVER"][0m
+2026-10-13T11:47:57.7650177Z [36;1mnamespace = os.environ["NAMESPACE"][0m
+2026-10-13T11:47:57.7650610Z [36;1mgiven_archive = os.environ.get("GIVEN_ARCHIVE", "")[0m
+2026-10-13T11:47:57.7651081Z [36;1mgiven_commit = os.environ.get("GIVEN_COMMIT", "")[0m
+2026-10-13T11:47:57.7651629Z [36;1m[0m
+2026-10-13T11:47:57.7651963Z [36;1mmanager = get_state_manager(solver, namespace=namespace)[0m
+2026-10-13T11:47:57.7652381Z [36;1m[0m
+2026-10-13T11:47:57.7652701Z [36;1mbuild_prefix = manager.production_build_prefix()[0m
+2026-10-13T11:47:57.7653283Z [36;1mbuild_paginator = manager.s3_client.get_paginator("list_objects_v2")[0m
+2026-10-13T11:47:57.7653790Z [36;1mavailable_builds = set()[0m
+2026-10-13T11:47:57.7654316Z [36;1mfor page in build_paginator.paginate(Bucket=manager.bucket, Prefix=build_prefix):[0m
+2026-10-13T11:47:57.7654900Z [36;1m    for obj in page.get("Contents", []):[0m
+2026-10-13T11:47:57.7655284Z [36;1m        key = obj["Key"][0m
+2026-10-13T11:47:57.7655803Z [36;1m        if key.endswith(".tar.gz"):[0m
+2026-10-13T11:47:57.7656281Z [36;1m            available_builds.add(key[len(build_prefix):-len(".tar.gz")])[0m
+2026-10-13T11:47:57.7657098Z [36;1mprint(f"{len(available_builds)} production build(s) available for {solver} under {build_prefix}: {sorted(available_builds)}")[0m
+2026-10-13T11:47:57.7657537Z [36;1m[0m
+2026-10-13T11:47:57.7657700Z [36;1mif given_commit:[0m
+2026-10-13T11:47:57.7657910Z [36;1m    commit_hash = given_commit[0m
+2026-10-13T11:47:57.7658151Z [36;1m    if commit_hash not in available_builds:[0m
+2026-10-13T11:47:57.7658583Z [36;1m        print(f"::warning::no production build found for commit {commit_hash} - the fetch step below will 404")[0m
+2026-10-13T11:47:57.7658980Z [36;1melse:[0m
+2026-10-13T11:47:57.7659220Z [36;1m    commit_hash = manager.get_latest_available_build()[0m
+2026-10-13T11:47:57.7659625Z [36;1m    if not commit_hash:[0m
+2026-10-13T11:47:57.7659979Z [36;1m        print(f"::error::no production build found for {solver} under {namespace}")[0m
+2026-10-13T11:47:57.7660308Z [36;1m        sys.exit(1)[0m
+2026-10-13T11:47:57.7660544Z [36;1m    print(f"auto-discovered commit: {commit_hash}")[0m
+2026-10-13T11:47:57.7660788Z [36;1m[0m
+2026-10-13T11:47:57.7660991Z [36;1mprefix = f"{namespace}/solvers/{solver}/bugs/"[0m
+2026-10-13T11:47:57.7661319Z [36;1mpaginator = manager.s3_client.get_paginator("list_objects_v2")[0m
+2026-10-13T11:47:57.7661610Z [36;1mall_entries = [][0m
+2026-10-13T11:47:57.7661823Z [36;1mlatest_key, latest_time = None, None[0m
+2026-10-13T11:47:57.7662162Z [36;1mfor page in paginator.paginate(Bucket=manager.bucket, Prefix=prefix):[0m
+2026-10-13T11:47:57.7662510Z [36;1m    for obj in page.get("Contents", []):[0m
+2026-10-13T11:47:57.7662809Z [36;1m        all_entries.append((obj["LastModified"], obj["Key"]))[0m
+2026-10-13T11:47:57.7663144Z [36;1m        if latest_time is None or obj["LastModified"] > latest_time:[0m
+2026-10-13T11:47:57.7663495Z [36;1m            latest_time, latest_key = obj["LastModified"], obj["Key"][0m
+2026-10-13T11:47:57.7663776Z [36;1mif all_entries:[0m
+2026-10-13T11:47:57.7664139Z [36;1m    print(f"all {len(all_entries)} bug archive(s) available for {solver} under {prefix} (newest last):")[0m
+2026-10-13T11:47:57.7664534Z [36;1m    for t, k in sorted(all_entries):[0m
+2026-10-13T11:47:57.7664772Z [36;1m        print(f"  {t}  {k}")[0m
+2026-10-13T11:47:57.7664974Z [36;1melse:[0m
+2026-10-13T11:47:57.7665223Z [36;1m    print(f"no bug archives at all found for {solver} under {prefix}")[0m
+2026-10-13T11:47:57.7665738Z [36;1m[0m
+2026-10-13T11:47:57.7666093Z [36;1mif given_archive:[0m
+2026-10-13T11:47:57.7666361Z [36;1m    # given_archive may be either a full S3/R2 key under this[0m
+2026-10-13T11:47:57.7666716Z [36;1m    # namespace's bugs/ prefix (to target a specific historical[0m
+2026-10-13T11:47:57.7667059Z [36;1m    # archive, not just "latest") or a repo-relative local path[0m
+2026-10-13T11:47:57.7667400Z [36;1m    # (e.g. a committed fixture under src/triage/tests/fixtures/[0m
+2026-10-13T11:47:57.7667738Z [36;1m    # archives/) - try the S3 key first since a local path can[0m
+2026-10-13T11:47:57.7668120Z [36;1m    # never collide with a real key (namespace/... always contains[0m
+2026-10-13T11:47:57.7668657Z [36;1m    # "/"), falling back to treating it as a local path otherwise.[0m
+2026-10-13T11:47:57.7669238Z [36;1m    try:[0m
+2026-10-13T11:47:57.7669536Z [36;1m        resp = manager.s3_client.get_object(Bucket=manager.bucket, Key=given_archive)[0m
+2026-10-13T11:47:57.7669898Z [36;1m        with open("bugs.tar.gz", "wb") as f:[0m
+2026-10-13T11:47:57.7670150Z [36;1m            f.write(resp["Body"].read())[0m
+2026-10-13T11:47:57.7670392Z [36;1m        archive_path = "bugs.tar.gz"[0m
+2026-10-13T11:47:57.7670683Z [36;1m        print(f"fetched given archive from S3/R2: {given_archive}")[0m
+2026-10-13T11:47:57.7670972Z [36;1m    except Exception as e:[0m
+2026-10-13T11:47:57.7671305Z [36;1m        print(f"given_archive not found as an S3/R2 key ({e}); treating as a local path")[0m
+2026-10-13T11:47:57.7671651Z [36;1m        archive_path = given_archive[0m
+2026-10-13T11:47:57.7671866Z [36;1melse:[0m
+2026-10-13T11:47:57.7672035Z [36;1m    if not latest_key:[0m
+2026-10-13T11:47:57.7672294Z [36;1m        # Not an error: fuzzing finding zero bugs this cycle is the[0m
+2026-10-13T11:47:57.7672639Z [36;1m        # normal, common outcome, not a failure - nothing to triage,[0m
+2026-10-13T11:47:57.7672975Z [36;1m        # so skip the rest of the pipeline (see the archive_found[0m
+2026-10-13T11:47:57.7673311Z [36;1m        # guards below) rather than failing the whole cast.yml run.[0m
+2026-10-13T11:47:57.7673751Z [36;1m        print(f"ℹ️  no bug archive found for {solver} under {prefix} - nothing to triage this run")[0m
+2026-10-13T11:47:57.7674172Z [36;1m        with open(os.environ["GITHUB_OUTPUT"], "a") as f:[0m
+2026-10-13T11:47:57.7674453Z [36;1m            f.write("archive_found=false\n")[0m
+2026-10-13T11:47:57.7674681Z [36;1m        sys.exit(0)[0m
+2026-10-13T11:47:57.7674919Z [36;1m    print(f"auto-discovered archive: {latest_key}")[0m
+2026-10-13T11:47:57.7675272Z [36;1m    resp = manager.s3_client.get_object(Bucket=manager.bucket, Key=latest_key)[0m
+2026-10-13T11:47:57.7675803Z [36;1m    with open("bugs.tar.gz", "wb") as f:[0m
+2026-10-13T11:47:57.7676059Z [36;1m        f.write(resp["Body"].read())[0m
+2026-10-13T11:47:57.7676302Z [36;1m    archive_path = "bugs.tar.gz"[0m
+2026-10-13T11:47:57.7676511Z [36;1m[0m
+2026-10-13T11:47:57.7676716Z [36;1mwith open(os.environ["GITHUB_OUTPUT"], "a") as f:[0m
+2026-10-13T11:47:57.7676986Z [36;1m    f.write("archive_found=true\n")[0m
+2026-10-13T11:47:57.7677230Z [36;1m    f.write(f"archive={archive_path}\n")[0m
+2026-10-13T11:47:57.7677487Z [36;1m    f.write(f"commit_hash={commit_hash}\n")[0m
+2026-10-13T11:47:57.7677720Z [36;1mPYEOF[0m
+2026-10-13T11:47:57.7732472Z shell: /usr/bin/bash -e {0}
+2026-10-13T11:47:57.7732697Z env:
+2026-10-13T11:47:57.7732916Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.7733265Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:47:57.7733602Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.7733904Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.7734211Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:47:57.7734531Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:47:57.7734803Z   AWS_STORAGE_PROVIDER: r2-broker
+2026-10-13T11:47:57.7735501Z   R2_BROKER_FUNCTION_URL: https://e7gghvi6g5gw4gaszvu5wrou6i0annob.lambda-url.eu-north-1.on.aws/
+2026-10-13T11:47:57.7736036Z   R2_BROKER_ROLE_ARN: arn:aws:iam::615930035042:role/service-role/cast-r2-broker-role-ro68mail
+2026-10-13T11:47:57.7736380Z   R2_BROKER_REGION: eu-north-1
+2026-10-13T11:47:57.7736576Z   SOLVER: z3
+2026-10-13T11:47:57.7736800Z   NAMESPACE: manchester-fme/z3
+2026-10-13T11:47:57.7737089Z   GIVEN_ARCHIVE: 
+2026-10-13T11:47:57.7737327Z   GIVEN_COMMIT: 
+2026-10-13T11:47:57.7737558Z ##[endgroup]
+2026-10-13T11:47:58.4673435Z ℹ️  Using storage provider: r2-broker (bucket: r2-broker)
+2026-10-13T11:48:01.5320446Z ✅ Found 177 build(s) in S3, latest: 81545a9a
+2026-10-13T11:48:02.8281228Z 177 production build(s) available for z3 under manchester-fme/z3/solvers/z3/builds/v2/production/: ['006525881e9a161b6033da596a347975c4c6f0de', '0206d0e7f9ecca1d1a9dac51ba0b6089d57bab7f', '02613916862cc14ff8b5da6bb741e3b731413902', '0349c01e8a08cb6c9080d92c7dd83fbfc9cd6f82', '049ee122c825ced40ad1b291a443ead1539970aa', '05e8a4d3825c06d7aaa797d75326def194772e82', '06b4075a0e1b8a59638fb8784092e74975537473', '0709ae76ef2509b327689da528b7eef6bea3d481', '0763d886bba4e0dcb5447cb53337c91471282a49', '09ab50678a73e18cf2745a003b6ffc66fc426060', '09c5db7ae091a945454999b7001d2b09b230c83a', '0bd679a404bee551393fd94ca813ccc7eb034973', '0d0e28c37bd0f3a3b8ff015b00c8fd253ec8c7e7', '0ef870e06ca7834bb418a44b415476e90584cc94', '0f929d83986f4c7c1ac43e81d8a3559cc53fe5d0', '0f985010a6dd3d263a4c0fc82afeaf5ef12adbc7', '11f86ccf74b168df78ddfe24c9be324d07dc69e4', '148e396f0d6b5d8c1e98429f53653ba5f25ad35b', '16025a2982358662bf365060972028fa69cc5863', '16b36a2c4194df7b2e22384d6ae9c323416a8917', '16c81942611c139c734183af5617fdf4b736fc86', '17cb5863c61fd30bde8af3b4c6c8175d6041a644', '1c082e5b630cbbf0d06869b819f60e710b7a4b3e', '1c95c0da575c5d1255cbe098666f4a3f38a7c9a7', '1e5f8b276701f0a6fdce93f0a4c4c19ce34dd60c', '1f33c1a3e0812ff5ac9fdead9c8178b0e921239b', '200f059081fc15414ddc745a29194ab7cab11f23', '20b1e44852a882306fdc9226ccdbc719b2bb4e28', '22cba2457f4d1c4b7dade890e6e56ee37aa32029', '2381caddc558c94c114564b8269e679e2a8fabc4', '24853212a3ad3c47fb54b35653c6410f5d1a6779', '24b02fd7f516c3e78ff44c2f62fcbce2303251ba', '26bf44884b57c9694125d737286d806295d2caa0', '271d2fdc12090e935f22c1226b29a13ab51961c3', '28677124545a47d9d6ac3a86799f06c4400e46c2', '29239a9cc98aac521ff9707576e7fef9a91d2286', '2b272e598b8ababad8594d5caebdf93286d8d310', '2d08bfcad30cabb7b2819dd2f4c47b7bbf4c377f', '2d2fb04fe3f1ab2111b550645f7c49198a3165f6', '2d4f43c3bfa6b483a9ac81d767f4403f58c2ec09', '2de8d189eb8fe4af6ff94e4d8dbc5e3b28eec33b', '2f4a100b9a34ad4ffe076ded4b3534c76162f0ac', '331b59982676afdff61084eee01c508edef0da53', '354d8987fc9091925c9f1327894ea2121864f999', '36828e144e0802a1e936031b6efa2dbe89fde9a5', '3a4c5aa119d58614ae3fe1269f89b2b3b259582b', '3b0a86ea93a2c9fbdbed4d7292927c0fc6203e2a', '3b0b5b3c5594af461afa92a6c07271eafc59842a', '3c93c93c9852297f9746e7dd329c5127a9aea999', '3d0988a62b255179cc9ee1229129e90d2defb602', '4071b306bf49979cfd3bc1b1871348761d0567bd', '414189804519311450363b3858ed4a15501a4afe', '41b906ba11b538a5d2c9a2a1edafa048a2f9ad8e', '4222fd748df71605d6f7c14dc63c77ac5bf2841b', '43ce75ace790ce215fd4253af25f542d5ae25346', '45bf8b13a23a5bb9e368bac60922e20307a460cc', '46f1899967cdb575487c17a5707f5271eab57b77', '4842fa5aadd5d15974ea4e89cb40717d12c34fbd', '4b25aaae36abc9677264fee7dcb6776e2ed7fedf', '4dddbab8a3f3409266a1f4a8346305eccd9b47ee', '5353a8ead555533bb513467cb917bcaeae8901cd', '53621bed781b1f80d49d57b65e13b6ef814e563a', '54419907a66ddc21ab388b178bad7e98710edb80', '55eb9fa2483a90c97f7d115c99bb40358ce85d56', '561c61012b4e77fd243205ba9cf744f6f284c533', '5696688ecb14582e47177ecab4164ab92d45c821', '57e1b5f9347f9fc36c5c5e1abad5ec5a362d7fa0', '595e2a16fc976b83954db529c0e152b3bb19d921', '59764448072b5018c73b177263340d962f54461b', '5b01068df8fbce9772031a288a235e3f7090f01e', '5eee76a74713ff3c748924ac4f2a75cf4b55e35d', '5f37a766a96f36bc7b59da24affd86857bf54a9e', '629f0068b11b627c4273721a86a6092a9d3e5911', '637d39657b5db8c0c8e0b7240704ddce6ee94a30', '637db5f63c98ce03fe4faa0cfdc7580752db3423', '64b1fba5f9c678c854da2aebdc1303e2a494aa09', '6626f0f39a9d4520b6d84f519e092f608e710586', '66784ec96c5c9d49ad32105a4a0d08eeae5dd68a', '69a4be91b2ef6dbe1f0dd90de4dcbf9f32bfd8b9', '6a0bfd029ee2e344ec3e3c597dac6018351de826', '6aa9416d4a9e2031ebec1a56de3473fe3a6507a3', '6e585beeaebf9f7efd56b1105a72e5b5451796fc', '70143e8255d378a4cc12b772497bfbfcea91ac25', '71522ca0acf1911f634cdcae11009f82f41cebb7', '71ee4b3b663d4b5bd8edc28bcf7fa254acbb97e5', '730f0dc3057b1c0af15794d5a2db06c1dbf183c6', '74c0dd2a37959fa3b83012542c9fc4c6072c1aaf', '75b950603a3f0e303821ffac111dd61c52dc5084', '79108b36bb0db000a4230fe1afac0607eedace91', '7aa1113d2c4633626d711deeb208a45631c66494', '7b64e1a04edcbf26941eb807b74b3f0fc8c89eff', '811541399390b286685a89b6479237d00773906a', '81545a9a12b3390073e1ffebfba2fb946f55710e', '820e36196384a9ecf3115e46bd3443295e3db7be', '82e94bf78505fd150634bea623150ee616d1368d', '842b49d7e9c07eaf6203332f06e2e82bf41a2baf', '8494eeebdb624e75e17d3ec56fb2ae41115adec4', '856c26127c77fa30337eac043d10500d45d6e2fa', '8947f8c490f419031092893bfea34e208822e1ce', '8a6d409ee29728cabf9a6df152bb437d06bbe6fa', '8bbd0921e877e40c27af0575a821be70078fff26', '8d32b2b02ab31c5cd293362866fa32f6eab75e09', '8fd4b73ab5359395965311b0bb275fe78a2da9b0', '902f32f3da7d07ff288bd3e9f27c44084996b78c', '9167020d833576d52bc65552652b0c95f9f4f6a0', '9239e82adf8d88a527c8439feb763b1704c33b32', '93160375e580102eed47dfdd70d7a88da86d9352', '998a09e66d97805df6e5f5d717d47c8b137eb2ae', '9e1284ef98ec71658ce0ab0d741bcc5918195d3f', 'a1057847ea1c4b7115544f3602ea28efac53e57b', 'a34b5720c17b400a588ad65ffa3a91956ceb8ff5', 'a47a2436ea17071bf130033482d1e3e13bb312e8', 'a4f202a470eb76b52745143c71451544b6f2fa76', 'a513dbee2af92153de76cdec8942f76d99436bc8', 'a8f8e52c93892c74b2cd0744eeaee47321d16433', 'aaf2464b21facd4cb4eef3b3eec15c36213bd8bd', 'ad4ed9c523927d4da9c97507761bba5188b470c0', 'ad6eebe90fa80d4c6dd3b52ca727781a6992e563', 'aded9b63afd0c35cd878dbf809917944d713cf79', 'afdf0cb66453b56326553a0aafcf578326913efb', 'b1ab9d8f6cd6f610982b4018edc6c8751aa46143', 'b1b193f1b2bd5f227b073001f60462f089a07b45', 'b1b314a995a812ddb6247e0893c7a06b807f903a', 'b29fd17ffd17835c7e6c7b41a66fde1c3189d29b', 'b2e921cee8b387c2015a62338cc315aeb88d14ee', 'b7c36a21dcda3728ee4f62ff1ffd85c3d8ebe1dd', 'b7f2ccbc9277b72f9bc0ba2b1698c08cc4db9c33', 'b83dca781e457cf4af82501efe8f8fecb745d26e', 'b87eaa604a9d45caf60ccec646c00a8e1f89c3aa', 'c084e9ed236e73fd4d2f2c3b280b3014ff077b52', 'c1c2f9498c85a7eec45328cdfc1e8696f271440f', 'c2c198d553a6599abd6160b5a1fb9944d442a929', 'c330e94f76ed7b8693d31d60462012589906fb32', 'c77d40b899100a15729a56ca4b17732ec682c396', 'cb83665b3039c165869a30da2955dd4655502e2a', 'cf0cc245e4ccf7147e72e7afa511b36ee1128b34', 'cfe1999b9f111a7ecd2a6f78fafb3a0fd6876b41', 'd0d5497f3ea79364c9a3430e5821f59756c70e18', 'd11f905557dd42151292bcfc2b03307bb2553c14', 'd1f10234c50a49ee1cc7d08c87a680daf430017c', 'd230669d273bcb7f4cc9a6391066316e4f7c5032', 'd67e8ab416b03e55d4236ebe4132b76436c4a03f', 'd7777e2ddd5be9c55b376db4ebebbb33b39bf45f', 'd799f787d6fc9c16eb4a3ebbe63e6593e9b23a98', 'dabaa0b102302618ba70249286580f37e00cd7a7', 'ddb3fec6c89a7d560b6908976d7b1b67ee2a2386', 'ddf15d09502ba7bb36851609be5237db10483a3d', 'e229ef85a1fe510c149ce203ae08cd48415d098a', 'e3ccb3ba6814dcc7616f580a796ef9e1cc355934', 'e574f71c5a24877a159aa2d40f7ce0ccf5e5330e', 'e5a74d727e6dce001448d51a613ee313f64b9476', 'e69080f40211b1d82570dd9c5dbf43de153eca25', 'e6a4ce8e45566f042279d8823eb403a74d493e3b', 'e6a66c1281d33ea99b6dd55e199e2757f4b67f5e', 'e77a84911a3705c03df5b75cfc8dd78ee4a74a24', 'e950cd371c3ca16823079feded145bc6ce3feb95', 'eb5db4feb3de83975b76074c9c207ec35e97e2fb', 'ed8eaaf65428fcf7cbd96895c90fe99fe97f6534', 'ef619c68a05b7f9e42327d149c13df3d99fa27e4', 'ef99bb3705e9a14771983fb04d54258202b2b9f9', 'f056f6a6cdba92a60890484c8e9f139623ae92fc', 'f34baf1ff437dc6967b85be3e838964f34aabd61', 'f4a80458cdc2efdeb34135569752db529fadf4e0', 'f4ac7bf00bcaee6d7b7ad4d0e201555d93c4b773', 'f6acd3c5e61218a5a2814e86cfcbff89ade24e08', 'f6c6ea33dea6ebee8460b6243d68a461ce1982c8', 'f7b71f871958a04028fe0ff107aacba8b247a4b5', 'f7fa32852e9d9f26e7aca4459b4685833c14cd0c', 'f8b1bb88550cd3c9e1e009801d4106bca2905b98', 'f9875c876725f4b14f6364f00eb31a8970fdd647', 'f9998999868c26745422606ae37c84d5c02778a2', 'f9d13c1ef36748a61ea296907ecf9a102912ae1d', 'fa15d69024203d9184345986ad37631c46f1c10f', 'fc5984306b11382771eb411061b4570bc00ab0d5', 'fc8c34026ca8516286610363ab49721456d106a3', 'fccce195c8d735ae415c994b935955390b75ff6f', 'fec00750d987b898ae096780d43db134df92256d']
+2026-10-13T11:48:02.8302810Z auto-discovered commit: 81545a9a12b3390073e1ffebfba2fb946f55710e
+2026-10-13T11:48:02.8303235Z all 185 bug archive(s) available for z3 under manchester-fme/z3/solvers/z3/bugs/ (newest last):
+2026-10-13T11:48:02.8303712Z   2026-08-12 01:47:10.924000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-0bd679a-1786499226.tar.gz
+2026-10-13T11:48:02.8304291Z   2026-08-12 09:10:56.334000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-9167020-1786525852.tar.gz
+2026-10-13T11:48:02.8304718Z   2026-08-12 20:05:51.029000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-4842fa5-1786565148.tar.gz
+2026-10-13T11:48:02.8305137Z   2026-08-13 02:00:43.140000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-200f059-1786586439.tar.gz
+2026-10-13T11:48:02.8305628Z   2026-08-13 15:35:36.917000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-4842fa5-1786635332.tar.gz
+2026-10-13T11:48:02.8306054Z   2026-08-14 20:52:32.898000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-1e5f8b2-1786740747.tar.gz
+2026-10-13T11:48:02.8306480Z   2026-08-15 05:43:09.461000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f8b1bb8-1786772585.tar.gz
+2026-10-13T11:48:02.8306904Z   2026-08-16 23:32:36.254000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e44d86b-1786923150.tar.gz
+2026-10-13T11:48:02.8307327Z   2026-08-17 17:37:07.990000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-bc3bc5a-1786988224.tar.gz
+2026-10-13T11:48:02.8307749Z   2026-08-19 12:40:28.711000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-fc59843-1787143223.tar.gz
+2026-10-13T11:48:02.8308172Z   2026-08-20 05:44:31.658000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-3c93c93-1787204662.tar.gz
+2026-10-13T11:48:02.8308614Z   2026-08-20 11:36:44.167000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-b454d7f-1787225800.tar.gz
+2026-10-13T11:48:02.8309045Z   2026-08-20 17:32:31.349000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-4071b30-1787247148.tar.gz
+2026-10-13T11:48:02.8309474Z   2026-08-20 23:38:36.094000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-6e6e3c2-1787269109.tar.gz
+2026-10-13T11:48:02.8309894Z   2026-08-21 05:44:53.571000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-3b0a86e-1787291087.tar.gz
+2026-10-13T11:48:02.8310373Z   2026-08-21 11:40:42.620000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-3b0b5b3-1787312435.tar.gz
+2026-10-13T11:48:02.8310802Z   2026-08-21 17:33:44.842000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-9228029-1787333618.tar.gz
+2026-10-13T11:48:02.8311227Z   2026-08-22 17:11:30.420000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f9c99af-1787418687.tar.gz
+2026-10-13T11:48:02.8311649Z   2026-08-22 23:33:09.060000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-221b77f-1787441583.tar.gz
+2026-10-13T11:48:02.8312068Z   2026-08-23 05:42:21.128000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f9d13c1-1787463734.tar.gz
+2026-10-13T11:48:02.8312485Z   2026-08-23 11:32:49.720000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-22d83d9-1787484763.tar.gz
+2026-10-13T11:48:02.8312902Z   2026-08-24 11:45:29.622000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-589ff4b-1787571923.tar.gz
+2026-10-13T11:48:02.8313316Z   2026-08-24 23:28:55.363000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-a4f202a-1787614126.tar.gz
+2026-10-13T11:48:02.8313745Z   2026-08-25 23:16:00.685000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f4ac7bf-1787699757.tar.gz
+2026-10-13T11:48:02.8314180Z   2026-08-26 05:42:05.151000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-3a1fd9b-1787722918.tar.gz
+2026-10-13T11:48:02.8314616Z   2026-08-26 11:37:41.936000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-07b72af-1787744256.tar.gz
+2026-10-13T11:48:02.8315133Z   2026-08-27 14:38:59.888000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-0f929d8-1787841533.tar.gz
+2026-10-13T11:48:02.8315744Z   2026-08-28 02:45:14.768000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-c7cb7bc-1787885104.tar.gz
+2026-10-13T11:48:02.8316170Z   2026-08-28 08:25:47.235000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f7fa328-1787905540.tar.gz
+2026-10-13T11:48:02.8316591Z   2026-08-29 03:16:23.062000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-6ae0e40-1787973377.tar.gz
+2026-10-13T11:48:02.8317017Z   2026-08-29 08:23:09.635000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-c1c2f94-1787991785.tar.gz
+2026-10-13T11:48:02.8317436Z   2026-08-29 18:32:47.465000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-2d4f43c-1788028359.tar.gz
+2026-10-13T11:48:02.8317977Z   2026-08-29 23:38:32.436000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e950cd3-1788046705.tar.gz
+2026-10-13T11:48:02.8318401Z   2026-08-30 11:42:23.427000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-aaf2464-1788090137.tar.gz
+2026-10-13T11:48:02.8318838Z   2026-08-30 17:38:33.526000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e3ccb3b-1788111504.tar.gz
+2026-10-13T11:48:02.8319259Z   2026-08-31 06:11:40.376000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f81c0ef-1788156695.tar.gz
+2026-10-13T11:48:02.8319679Z   2026-08-31 11:55:25.915000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-8fd4b73-1788177320.tar.gz
+2026-10-13T11:48:02.8320102Z   2026-08-31 17:51:42.752000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-5fcd89b-1788198696.tar.gz
+2026-10-13T11:48:02.8320520Z   2026-08-31 23:47:55.754000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-a5e86b3-1788220069.tar.gz
+2026-10-13T11:48:02.8320935Z   2026-09-01 06:08:07.709000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-16c8194-1788242881.tar.gz
+2026-10-13T11:48:02.8321356Z   2026-09-01 11:53:31.025000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-bc8e6ab-1788263604.tar.gz
+2026-10-13T11:48:02.8321769Z   2026-09-01 17:49:19.734000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e13f913-1788284952.tar.gz
+2026-10-13T11:48:02.8322190Z   2026-09-01 23:22:01.032000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e69080f-1788304917.tar.gz
+2026-10-13T11:48:02.8322604Z   2026-09-02 06:08:35.208000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-85e8b4e-1788329309.tar.gz
+2026-10-13T11:48:02.8323025Z   2026-09-02 11:57:18.206000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-b1ab9d8-1788350232.tar.gz
+2026-10-13T11:48:02.8323443Z   2026-09-02 17:50:11.008000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-2f4a100-1788371403.tar.gz
+2026-10-13T11:48:02.8323857Z   2026-09-02 23:43:07.722000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-3a4c5aa-1788392581.tar.gz
+2026-10-13T11:48:02.8324272Z   2026-09-03 06:04:36.673000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-0065258-1788415469.tar.gz
+2026-10-13T11:48:02.8324688Z   2026-09-03 11:52:46.052000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-1c95c0d-1788436359.tar.gz
+2026-10-13T11:48:02.8325106Z   2026-09-03 17:47:14.822000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-4b25aaa-1788457627.tar.gz
+2026-10-13T11:48:02.8325614Z   2026-09-03 23:22:16.148000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-b29fd17-1788477733.tar.gz
+2026-10-13T11:48:02.8326043Z   2026-09-04 05:41:46.570000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-d335a53-1788500499.tar.gz
+2026-10-13T11:48:02.8326467Z   2026-09-04 11:28:17.002000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-cd23e06-1788521293.tar.gz
+2026-10-13T11:48:02.8326889Z   2026-09-04 17:49:28.033000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-08d311c-1788544160.tar.gz
+2026-10-13T11:48:02.8327312Z   2026-09-04 23:20:56.658000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-637d396-1788564052.tar.gz
+2026-10-13T11:48:02.8327734Z   2026-09-05 06:05:57.920000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e28573f-1788588350.tar.gz
+2026-10-13T11:48:02.8328160Z   2026-09-05 11:25:41.962000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-a34b572-1788607538.tar.gz
+2026-10-13T11:48:02.8328577Z   2026-09-05 17:21:45.079000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-70143e8-1788628900.tar.gz
+2026-10-13T11:48:02.8329099Z   2026-09-05 23:35:24.554000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-45bf8b1-1788651318.tar.gz
+2026-10-13T11:48:02.8329541Z   2026-09-06 05:48:19.250000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f7b71f8-1788673692.tar.gz
+2026-10-13T11:48:02.8329960Z   2026-09-06 11:43:42.703000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-c330e94-1788695016.tar.gz
+2026-10-13T11:48:02.8330377Z   2026-09-06 17:39:52.285000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-cfe1999-1788716386.tar.gz
+2026-10-13T11:48:02.8330793Z   2026-09-06 23:39:04.727000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f4a8045-1788737939.tar.gz
+2026-10-13T11:48:02.8331213Z   2026-09-07 17:26:21.284000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-43ce75a-1788801977.tar.gz
+2026-10-13T11:48:02.8331748Z   2026-09-07 23:20:44.235000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-ad4ed9c-1788823238.tar.gz
+2026-10-13T11:48:02.8332178Z   2026-09-08 05:43:31.820000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-75b9506-1788846209.tar.gz
+2026-10-13T11:48:02.8332596Z   2026-09-08 11:52:49.773000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-6aa9416-1788868363.tar.gz
+2026-10-13T11:48:02.8333012Z   2026-09-08 17:27:01.001000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-71522ca-1788888417.tar.gz
+2026-10-13T11:48:02.8333429Z   2026-09-08 23:22:12.358000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-fec0075-1788909729.tar.gz
+2026-10-13T11:48:02.8333841Z   2026-09-09 05:43:34.730000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-66784ec-1788932611.tar.gz
+2026-10-13T11:48:02.8334253Z   2026-09-09 11:53:55.601000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-6e11037-1788954828.tar.gz
+2026-10-13T11:48:02.8334674Z   2026-09-09 17:42:35.888000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-24b02fd-1788975749.tar.gz
+2026-10-13T11:48:02.8335102Z   2026-09-09 23:39:31.503000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-7b64e1a-1788997167.tar.gz
+2026-10-13T11:48:02.8335613Z   2026-09-10 06:05:46.311000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-d7777e2-1789020339.tar.gz
+2026-10-13T11:48:02.8336036Z   2026-09-10 11:44:04.487000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-1655779-1789040634.tar.gz
+2026-10-13T11:48:02.8336457Z   2026-09-10 17:25:17.564000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-8e4177e-1789061111.tar.gz
+2026-10-13T11:48:02.8336872Z   2026-09-10 23:20:31.317000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-20b1e44-1789082425.tar.gz
+2026-10-13T11:48:02.8337289Z   2026-09-11 06:07:00.228000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e6a66c1-1789106814.tar.gz
+2026-10-13T11:48:02.8337736Z   2026-09-11 11:27:59.262000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-2381cad-1789126071.tar.gz
+2026-10-13T11:48:02.8338167Z   2026-09-11 17:26:19.639000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-29239a9-1789147575.tar.gz
+2026-10-13T11:48:02.8338589Z   2026-09-11 23:20:46.025000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-aded9b6-1789168843.tar.gz
+2026-10-13T11:48:02.8339016Z   2026-09-12 17:22:58.005000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-a0b0aff-1789233773.tar.gz
+2026-10-13T11:48:02.8339436Z   2026-09-12 23:43:03.580000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-b2e921c-1789256577.tar.gz
+2026-10-13T11:48:02.8339848Z   2026-09-13 05:47:56.560000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-d1f1023-1789278470.tar.gz
+2026-10-13T11:48:02.8340268Z   2026-09-13 11:30:51.400000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-74a343a-1789299044.tar.gz
+2026-10-13T11:48:02.8340696Z   2026-09-13 17:22:23.024000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-22cba24-1789320139.tar.gz
+2026-10-13T11:48:02.8341115Z   2026-09-13 23:37:22.278000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-384d2d8-1789342635.tar.gz
+2026-10-13T11:48:02.8341530Z   2026-09-14 05:47:18.516000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-c2c198d-1789364833.tar.gz
+2026-10-13T11:48:02.8341950Z   2026-09-14 11:36:56.681000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-53621be-1789385812.tar.gz
+2026-10-13T11:48:02.8342500Z   2026-09-14 17:26:26.064000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-ac129c4-1789406780.tar.gz
+2026-10-13T11:48:02.8342946Z   2026-09-14 23:20:26.562000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-c084e9e-1789428022.tar.gz
+2026-10-13T11:48:02.8343368Z   2026-09-15 06:02:27.319000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-16b36a2-1789452140.tar.gz
+2026-10-13T11:48:02.8343791Z   2026-09-15 17:24:41.996000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-595e2a1-1789493077.tar.gz
+2026-10-13T11:48:02.8344216Z   2026-09-15 23:19:34.956000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-271d2fd-1789514370.tar.gz
+2026-10-13T11:48:02.8344641Z   2026-09-16 05:42:50.593000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-501ed3c-1789537363.tar.gz
+2026-10-13T11:48:02.8345165Z   2026-09-16 11:45:44.228000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-71ee4b3-1789559134.tar.gz
+2026-10-13T11:48:02.8345667Z   2026-09-16 17:26:10.613000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-561c610-1789579567.tar.gz
+2026-10-13T11:48:02.8346094Z   2026-09-16 23:21:48.231000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-8a6d409-1789600902.tar.gz
+2026-10-13T11:48:02.8346519Z   2026-09-17 05:42:24.185000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-5eee76a-1789623740.tar.gz
+2026-10-13T11:48:02.8346944Z   2026-09-17 11:29:23.010000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f056f6a-1789644556.tar.gz
+2026-10-13T11:48:02.8347364Z   2026-09-17 17:34:15.164000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-2d2fb04-1789666445.tar.gz
+2026-10-13T11:48:02.8347781Z   2026-09-17 23:46:09.829000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-b1b314a-1789688763.tar.gz
+2026-10-13T11:48:02.8348199Z   2026-09-18 11:51:54.445000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-920d317-1789732305.tar.gz
+2026-10-13T11:48:02.8348616Z   2026-09-18 17:40:52.501000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-45b0f86-1789753246.tar.gz
+2026-10-13T11:48:02.8349033Z   2026-09-18 23:45:47.218000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-d064600-1789775140.tar.gz
+2026-10-13T11:48:02.8349452Z   2026-09-19 06:06:00.525000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-8d6bfc4-1789797957.tar.gz
+2026-10-13T11:48:02.8349878Z   2026-09-19 11:25:58.728000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-b87eaa6-1789817153.tar.gz
+2026-10-13T11:48:02.8350300Z   2026-09-19 17:41:33.881000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-1c082e5-1789839688.tar.gz
+2026-10-13T11:48:02.8350720Z   2026-09-19 23:18:18.595000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e229ef8-1789859895.tar.gz
+2026-10-13T11:48:02.8351137Z   2026-09-20 05:48:56.372000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-4df01e1-1789883329.tar.gz
+2026-10-13T11:48:02.8351551Z   2026-09-20 11:25:55.270000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f51f1bf-1789903552.tar.gz
+2026-10-13T11:48:02.8351968Z   2026-09-20 17:40:12.422000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-1f33c1a-1789926005.tar.gz
+2026-10-13T11:48:02.8352384Z   2026-09-20 23:20:16.462000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f999899-1789946413.tar.gz
+2026-10-13T11:48:02.8352804Z   2026-09-21 05:47:05.057000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-d230669-1789969620.tar.gz
+2026-10-13T11:48:02.8353217Z   2026-09-21 11:37:10.070000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-c8f2643-1789990626.tar.gz
+2026-10-13T11:48:02.8353630Z   2026-09-21 17:40:52.081000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-3e5c541-1790012445.tar.gz
+2026-10-13T11:48:02.8354048Z   2026-09-21 23:20:57.679000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-6a0bfd0-1790032854.tar.gz
+2026-10-13T11:48:02.8354465Z   2026-09-22 06:07:32.107000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-a513dbe-1790057245.tar.gz
+2026-10-13T11:48:02.8354882Z   2026-09-22 11:53:53.563000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-842b49d-1790078027.tar.gz
+2026-10-13T11:48:02.8355299Z   2026-09-22 17:25:22.086000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-cb83665-1790097916.tar.gz
+2026-10-13T11:48:02.8355933Z   2026-09-22 23:22:59.694000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-6a0bfd0-1790119373.tar.gz
+2026-10-13T11:48:02.8356483Z   2026-09-23 06:05:08.366000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-ad6eebe-1790143502.tar.gz
+2026-10-13T11:48:02.8356935Z   2026-09-23 11:30:10.010000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-faf2aa6-1790163003.tar.gz
+2026-10-13T11:48:02.8357361Z   2026-09-23 23:41:10.469000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-3d0988a-1790206863.tar.gz
+2026-10-13T11:48:02.8357783Z   2026-09-24 06:00:51.489000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e98b631-1790229645.tar.gz
+2026-10-13T11:48:02.8358201Z   2026-09-24 11:53:40.641000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-4222fd7-1790250813.tar.gz
+2026-10-13T11:48:02.8358658Z   2026-09-24 23:43:45.427000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-a8f096f-1790293416.tar.gz
+2026-10-13T11:48:02.8359183Z   2026-09-25 06:08:19.650000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-8947f8c-1790316493.tar.gz
+2026-10-13T11:48:02.8359598Z   2026-09-25 11:47:43.283000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-82e94bf-1790336858.tar.gz
+2026-10-13T11:48:02.8360029Z   2026-09-25 17:50:08.721000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-fccce19-1790358601.tar.gz
+2026-10-13T11:48:02.8360454Z   2026-09-26 06:27:27.704000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-8318369-1790404044.tar.gz
+2026-10-13T11:48:02.8360875Z   2026-09-26 11:57:54.594000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-8bbd092-1790423867.tar.gz
+2026-10-13T11:48:02.8361291Z   2026-09-26 17:47:27.319000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-054c0d8-1790444841.tar.gz
+2026-10-13T11:48:02.8361709Z   2026-09-27 11:45:30.433000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e6a4ce8-1790509523.tar.gz
+2026-10-13T11:48:02.8362132Z   2026-09-27 17:42:32.584000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-5061fba-1790530946.tar.gz
+2026-10-13T11:48:02.8362561Z   2026-09-27 23:34:07.849000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-b7f2ccb-1790552041.tar.gz
+2026-10-13T11:48:02.8362978Z   2026-09-28 05:49:34.756000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e77a849-1790574570.tar.gz
+2026-10-13T11:48:02.8363402Z   2026-09-28 12:04:16.374000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-b1b193f-1790597050.tar.gz
+2026-10-13T11:48:02.8363815Z   2026-09-28 23:47:16.673000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-b83dca7-1790639230.tar.gz
+2026-10-13T11:48:02.8364233Z   2026-09-29 06:10:47.706000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-c34a06e-1790662242.tar.gz
+2026-10-13T11:48:02.8364663Z   2026-09-29 11:45:51.464000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-ddf15d0-1790682347.tar.gz
+2026-10-13T11:48:02.8365076Z   2026-09-29 17:48:04.150000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-5f37a76-1790704077.tar.gz
+2026-10-13T11:48:02.8365589Z   2026-09-30 06:11:53.603000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-79108b3-1790748707.tar.gz
+2026-10-13T11:48:02.8366018Z   2026-09-30 17:54:45.787000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-d799f78-1790790879.tar.gz
+2026-10-13T11:48:02.8366443Z   2026-09-30 23:46:16.497000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-09ab506-1790811969.tar.gz
+2026-10-13T11:48:02.8366864Z   2026-10-01 06:16:46.972000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-a105784-1790835400.tar.gz
+2026-10-13T11:48:02.8367281Z   2026-10-01 11:54:11.772000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-7694e5c-1790855645.tar.gz
+2026-10-13T11:48:02.8367697Z   2026-10-01 17:46:42.051000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-c0d9082-1790876792.tar.gz
+2026-10-13T11:48:02.8368116Z   2026-10-01 23:43:08.704000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-ddb3fec-1790898182.tar.gz
+2026-10-13T11:48:02.8368531Z   2026-10-02 05:46:23.792000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-65dc542-1790919980.tar.gz
+2026-10-13T11:48:02.8368951Z   2026-10-02 23:48:59.995000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f1fab51-1790984931.tar.gz
+2026-10-13T11:48:02.8369381Z   2026-10-03 06:08:34.938000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-839d215-1791007710.tar.gz
+2026-10-13T11:48:02.8369906Z   2026-10-03 11:53:30.297000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-eb0a20b-1791028404.tar.gz
+2026-10-13T11:48:02.8370339Z   2026-10-03 19:14:37.304000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-6665652-1791054869.tar.gz
+2026-10-13T11:48:02.8370754Z   2026-10-04 00:37:49.307000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-50cc185-1791074263.tar.gz
+2026-10-13T11:48:02.8371169Z   2026-10-04 06:33:21.655000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-856c261-1791095595.tar.gz
+2026-10-13T11:48:02.8371584Z   2026-10-04 19:02:59.856000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-e081b1b-1791140569.tar.gz
+2026-10-13T11:48:02.8372010Z   2026-10-05 00:09:26.705000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-71ec170-1791158963.tar.gz
+2026-10-13T11:48:02.8372425Z   2026-10-05 05:49:58.860000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-7120e8d-1791179396.tar.gz
+2026-10-13T11:48:02.8372966Z   2026-10-05 11:49:32.390000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-513fd73-1791200966.tar.gz
+2026-10-13T11:48:02.8373393Z   2026-10-06 05:47:29.217000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-36828e1-1791265642.tar.gz
+2026-10-13T11:48:02.8373817Z   2026-10-06 11:54:44.833000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-74c0dd2-1791287679.tar.gz
+2026-10-13T11:48:02.8374237Z   2026-10-06 17:39:08.991000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-afdf0cb-1791308341.tar.gz
+2026-10-13T11:48:02.8374663Z   2026-10-06 23:43:01.279000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-ec60acf-1791330174.tar.gz
+2026-10-13T11:48:02.8375084Z   2026-10-07 06:12:19.430000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-06b4075-1791353532.tar.gz
+2026-10-13T11:48:03.8586662Z   2026-10-07 11:53:40.009000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-2867712-1791374014.tar.gz
+2026-10-13T11:48:03.8587234Z   2026-10-07 17:45:01.544000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-55eb9fa-1791395091.tar.gz
+2026-10-13T11:48:03.8587698Z   2026-10-08 06:15:19.908000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-d35dc08-1791440112.tar.gz
+2026-10-13T11:48:03.8588144Z   2026-10-08 12:56:56.946000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-ed8eaaf-1791464208.tar.gz
+2026-10-13T11:48:03.8588589Z   2026-10-08 18:02:31.890000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-0f98501-1791482542.tar.gz
+2026-10-13T11:48:03.8589049Z   2026-10-08 23:38:56.938000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-dabaa0b-1791502730.tar.gz
+2026-10-13T11:48:03.8589636Z   2026-10-09 06:06:30.866000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-0a5831e-1791525986.tar.gz
+2026-10-13T11:48:03.8590176Z   2026-10-09 17:50:32.618000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-6d3a26c-1791568226.tar.gz
+2026-10-13T11:48:03.8590708Z   2026-10-10 06:00:31.276000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-266821a-1791612025.tar.gz
+2026-10-13T11:48:03.8591452Z   2026-10-10 11:54:10.352000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-04ad1ed-1791633243.tar.gz
+2026-10-13T11:48:03.8591998Z   2026-10-10 17:41:56.801000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-7d41e8d-1791654105.tar.gz
+2026-10-13T11:48:03.8592611Z   2026-10-11 06:15:57.980000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f3dc9e8-1791699351.tar.gz
+2026-10-13T11:48:03.8593164Z   2026-10-11 11:53:57.868000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-2b272e5-1791719631.tar.gz
+2026-10-13T11:48:03.8593693Z   2026-10-11 17:50:16.251000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-d0d5497-1791741009.tar.gz
+2026-10-13T11:48:03.8594264Z   2026-10-11 23:46:09.529000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-331b599-1791762363.tar.gz
+2026-10-13T11:48:03.8594830Z   2026-10-12 06:12:05.749000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-a3f87a4-1791785519.tar.gz
+2026-10-13T11:48:03.8607011Z   2026-10-12 12:01:02.613000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-837940d-1791806456.tar.gz
+2026-10-13T11:48:03.8607711Z   2026-10-12 18:01:28.059000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-c280028-1791828078.tar.gz
+2026-10-13T11:48:03.8608362Z   2026-10-12 23:43:42.492000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-00e541f-1791848616.tar.gz
+2026-10-13T11:48:03.8609240Z   2026-10-13 11:47:15.180000+00:00  manchester-fme/z3/solvers/z3/bugs/bugs-f29ef42-1791892029.tar.gz
+2026-10-13T11:48:03.8609946Z auto-discovered archive: manchester-fme/z3/solvers/z3/bugs/bugs-f29ef42-1791892029.tar.gz
+2026-10-13T11:48:03.9037359Z ##[group]Run SOLVER="z3"
+2026-10-13T11:48:03.9037617Z [36;1mSOLVER="z3"[0m
+2026-10-13T11:48:03.9037824Z [36;1mNAMESPACE="manchester-fme/$SOLVER"[0m
+2026-10-13T11:48:03.9038264Z [36;1mKEY="$NAMESPACE/solvers/$SOLVER/builds/v2/production/81545a9a12b3390073e1ffebfba2fb946f55710e.tar.gz"[0m
+2026-10-13T11:48:03.9038674Z [36;1mecho "Fetching $KEY"[0m
+2026-10-13T11:48:03.9038927Z [36;1mif [ "${AWS_STORAGE_PROVIDER:-}" = "r2-broker" ]; then[0m
+2026-10-13T11:48:03.9039424Z [36;1m  src/util/r2_broker_cli.sh get "$NAMESPACE" "$KEY" artifacts.tar.gz[0m
+2026-10-13T11:48:03.9039722Z [36;1melse[0m
+2026-10-13T11:48:03.9040017Z [36;1m  aws s3api get-object --bucket "$AWS_BUCKET_NAME" --key "$KEY" artifacts.tar.gz[0m
+2026-10-13T11:48:03.9040341Z [36;1mfi[0m
+2026-10-13T11:48:03.9040599Z [36;1m# collect_build_artifacts.sh always packs the binary at bin/<solver>[0m
+2026-10-13T11:48:03.9040984Z [36;1m# inside the archive, regardless of solver -- see that script.[0m
+2026-10-13T11:48:03.9041377Z [36;1m# Extract the whole archive rather than naming "bin/$SOLVER" as the[0m
+2026-10-13T11:48:03.9041754Z [36;1m# member to extract: build.yml's "Compress collected artifacts"[0m
+2026-10-13T11:48:03.9042114Z [36;1m# step runs `tar -czf ... .` from inside .artifacts/, which GNU tar[0m
+2026-10-13T11:48:03.9042476Z [36;1m# stores with a leading "./" on every member (e.g. "./bin/cvc5") --[0m
+2026-10-13T11:48:03.9042848Z [36;1m# asking tar to extract the exact name "bin/$SOLVER" never matches[0m
+2026-10-13T11:48:03.9043232Z [36;1m# that and always fails with "Not found in archive", regardless of[0m
+2026-10-13T11:48:03.9043600Z [36;1m# commit. A full extraction sidesteps the leading-"./" mismatch[0m
+2026-10-13T11:48:03.9043965Z [36;1m# entirely (verified locally: reproduces the exact failure with a[0m
+2026-10-13T11:48:03.9044296Z [36;1m# named member, succeeds with a full extract).[0m
+2026-10-13T11:48:03.9044568Z [36;1mmkdir -p "$RUNNER_TEMP/target-bin"[0m
+2026-10-13T11:48:03.9044866Z [36;1mtar -xzf artifacts.tar.gz -C "$RUNNER_TEMP/target-bin"[0m
+2026-10-13T11:48:03.9045238Z [36;1mmv "$RUNNER_TEMP/target-bin/bin/$SOLVER" "$RUNNER_TEMP/target-bin/$SOLVER"[0m
+2026-10-13T11:48:03.9045828Z [36;1mchmod +x "$RUNNER_TEMP/target-bin/$SOLVER"[0m
+2026-10-13T11:48:03.9046121Z [36;1mecho "$RUNNER_TEMP/target-bin" >> "$GITHUB_PATH"[0m
+2026-10-13T11:48:03.9100799Z shell: /usr/bin/bash -e {0}
+2026-10-13T11:48:03.9101009Z env:
+2026-10-13T11:48:03.9101228Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:03.9101590Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:48:03.9101932Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:03.9102232Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:03.9102544Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:03.9102849Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:48:03.9103129Z   AWS_STORAGE_PROVIDER: r2-broker
+2026-10-13T11:48:03.9103527Z   R2_BROKER_FUNCTION_URL: https://e7gghvi6g5gw4gaszvu5wrou6i0annob.lambda-url.eu-north-1.on.aws/
+2026-10-13T11:48:03.9104040Z   R2_BROKER_ROLE_ARN: arn:aws:iam::615930035042:role/service-role/cast-r2-broker-role-ro68mail
+2026-10-13T11:48:03.9104374Z   R2_BROKER_REGION: eu-north-1
+2026-10-13T11:48:03.9104566Z ##[endgroup]
+2026-10-13T11:48:03.9173425Z Fetching manchester-fme/z3/solvers/z3/builds/v2/production/81545a9a12b3390073e1ffebfba2fb946f55710e.tar.gz
+2026-10-13T11:48:06.0053653Z ##[group]Run "z3" --version
+2026-10-13T11:48:06.0053901Z [36;1m"z3" --version[0m
+2026-10-13T11:48:06.0054089Z [36;1m"cvc5" --version[0m
+2026-10-13T11:48:06.0108935Z shell: /usr/bin/bash -e {0}
+2026-10-13T11:48:06.0109141Z env:
+2026-10-13T11:48:06.0109365Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:06.0109723Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:48:06.0110060Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:06.0110369Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:06.0110658Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:06.0110949Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:48:06.0111212Z   AWS_STORAGE_PROVIDER: r2-broker
+2026-10-13T11:48:06.0111594Z   R2_BROKER_FUNCTION_URL: https://e7gghvi6g5gw4gaszvu5wrou6i0annob.lambda-url.eu-north-1.on.aws/
+2026-10-13T11:48:06.0112301Z   R2_BROKER_ROLE_ARN: arn:aws:iam::615930035042:role/service-role/cast-r2-broker-role-ro68mail
+2026-10-13T11:48:06.0112653Z   R2_BROKER_REGION: eu-north-1
+2026-10-13T11:48:06.0112845Z ##[endgroup]
+2026-10-13T11:48:06.0199700Z Z3 version 5.1.0 - 64 bit - build hashcode 81545a9a12b3390073e1ffebfba2fb946f55710e
+2026-10-13T11:48:06.0217622Z cvc5 1.4.2 [git 282d5e0 on branch HEAD]
+2026-10-13T11:48:06.0218256Z compiled as a unrestricted build with GCC version Ubuntu Clang 18.1.3 (1ubuntu1) on Oct  8 2026 01:24:32
+2026-10-13T11:48:06.0218755Z 
+2026-10-13T11:48:06.0218966Z Copyright (c) 2009-2026 by the authors and their institutional
+2026-10-13T11:48:06.0219510Z affiliations listed at https://cvc5.github.io/people.html
+2026-10-13T11:48:06.0219834Z 
+2026-10-13T11:48:06.0220056Z cvc5 is open-source and is covered by the BSD license (modified).
+2026-10-13T11:48:06.0220381Z 
+2026-10-13T11:48:06.0220568Z THIS SOFTWARE IS PROVIDED AS-IS, WITHOUT ANY WARRANTIES.
+2026-10-13T11:48:06.0221123Z USE AT YOUR OWN RISK.
+2026-10-13T11:48:06.0221307Z 
+2026-10-13T11:48:06.0221504Z This version of cvc5 is linked against the following non-(L)GPL'ed
+2026-10-13T11:48:06.0221807Z third party libraries.
+2026-10-13T11:48:06.0221928Z 
+2026-10-13T11:48:06.0222038Z   CaDiCaL - Simplified Satisfiability Solver
+2026-10-13T11:48:06.0222365Z   See https://github.com/arminbiere/cadical for copyright information.
+2026-10-13T11:48:06.0222594Z 
+2026-10-13T11:48:06.0222690Z   SymFPU - The Symbolic Floating Point Unit
+2026-10-13T11:48:06.0223010Z   See https://github.com/martin-cs/symfpu/tree/main for copyright information.
+2026-10-13T11:48:06.0223243Z 
+2026-10-13T11:48:06.0223384Z This version of cvc5 is linked against the following third party
+2026-10-13T11:48:06.0223670Z libraries covered by the LGPLv3 license.
+2026-10-13T11:48:06.0223914Z See licenses/lgpl-3.0.txt for more information.
+2026-10-13T11:48:06.0224077Z 
+2026-10-13T11:48:06.0224171Z   GMP - Gnu Multi Precision Arithmetic Library
+2026-10-13T11:48:06.0224431Z   See http://gmplib.org for copyright information.
+2026-10-13T11:48:06.0224611Z 
+2026-10-13T11:48:06.0224692Z   LibPoly polynomial library
+2026-10-13T11:48:06.0224941Z   See https://github.com/SRI-CSL/libpoly for copyright and
+2026-10-13T11:48:06.0225206Z   licensing information.
+2026-10-13T11:48:06.0225459Z 
+2026-10-13T11:48:06.0225646Z cvc5 is statically linked against these libraries. To recompile
+2026-10-13T11:48:06.0225978Z this version of cvc5 with different versions of these libraries
+2026-10-13T11:48:06.0226343Z follow the instructions on https://github.com/cvc5/cvc5/blob/main/INSTALL.md
+2026-10-13T11:48:06.0226585Z 
+2026-10-13T11:48:06.0226717Z See the file COPYING (distributed with the source code, and with
+2026-10-13T11:48:06.0227064Z all binaries) for the full cvc5 copyright, licensing, and (lack of)
+2026-10-13T11:48:06.0227349Z warranty information.
+2026-10-13T11:48:06.0227456Z 
+2026-10-13T11:48:06.0255855Z ##[group]Run python3 src/triage/triage.py "bugs.tar.gz" \
+2026-10-13T11:48:06.0256242Z [36;1mpython3 src/triage/triage.py "bugs.tar.gz" \[0m
+2026-10-13T11:48:06.0256620Z [36;1m  --target-cmd "z3 smt.threads=1 memory_max_size=2048 model_validate=true" \[0m
+2026-10-13T11:48:06.0257039Z [36;1m  --oracle-cmd "cvc5 --check-models --check-proofs --strings-exp -q" \[0m
+2026-10-13T11:48:06.0257345Z [36;1m  --out-dir triage_out \[0m
+2026-10-13T11:48:06.0257567Z [36;1m  --repo "manchester-fme/z3" \[0m
+2026-10-13T11:48:06.0257854Z [36;1m  --commit-hash "81545a9a12b3390073e1ffebfba2fb946f55710e" \[0m
+2026-10-13T11:48:06.0258126Z [36;1m  --post[0m
+2026-10-13T11:48:06.0309515Z shell: /usr/bin/bash -e {0}
+2026-10-13T11:48:06.0309726Z env:
+2026-10-13T11:48:06.0309943Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:06.0310299Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T11:48:06.0310664Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:06.0310965Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:06.0311423Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T11:48:06.0311740Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T11:48:06.0312009Z   AWS_STORAGE_PROVIDER: r2-broker
+2026-10-13T11:48:06.0312398Z   R2_BROKER_FUNCTION_URL: https://e7gghvi6g5gw4gaszvu5wrou6i0annob.lambda-url.eu-north-1.on.aws/
+2026-10-13T11:48:06.0312916Z   R2_BROKER_ROLE_ARN: arn:aws:iam::615930035042:role/service-role/cast-r2-broker-role-ro68mail
+2026-10-13T11:48:06.0313258Z   R2_BROKER_REGION: eu-north-1
+2026-10-13T11:48:06.0315534Z   GH_TOKEN: ***
+2026-10-13T11:48:06.0315721Z   CAST_TRIAGE_DEBUG: 1
+2026-10-13T11:48:06.0315907Z ##[endgroup]
+2026-10-13T11:48:06.2351762Z [1/4] dedup: 2 unique bugs out of 2 triggers
+2026-10-13T11:48:06.2358822Z [2/4] reduce: crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:48:06.3607823Z confirmed crash bug (ASSERTION) on crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2, reducing...
+2026-10-13T11:48:06.8026695Z ===< 2772 >===
+2026-10-13T11:48:06.8027095Z running 2 interestingness tests in parallel
+2026-10-13T11:48:06.8029870Z ===< pass_unifdef :: 0 >===
+2026-10-13T11:48:06.8073618Z ===< pass_comments :: 0 >===
+2026-10-13T11:48:06.8081735Z ===< pass_ifs :: 0 >===
+2026-10-13T11:48:06.8086465Z ===< pass_includes :: 0 >===
+2026-10-13T11:48:06.8091178Z ===< pass_line_markers :: 0 >===
+2026-10-13T11:48:06.8095165Z ===< pass_blank :: 0 >===
+2026-10-13T11:48:06.8101006Z ===< pass_clang_binsrch :: replace-function-def-with-decl >===
+2026-10-13T11:48:06.8176095Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:06.8177222Z Use of uninitialized value $line in pattern match (m//) at /usr/share/creduce/perl/pass_clang_binsrch.pm line 36.
+2026-10-13T11:48:06.8181159Z ===< pass_clang_binsrch :: remove-unused-function >===
+2026-10-13T11:48:06.8196988Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:06.8198122Z Use of uninitialized value $line in pattern match (m//) at /usr/share/creduce/perl/pass_clang_binsrch.pm line 36.
+2026-10-13T11:48:06.8201639Z ===< pass_lines :: 0 >===
+2026-10-13T11:48:06.9874598Z (0.0 %, 5006 bytes)
+2026-10-13T11:48:07.0291440Z ===< pass_lines :: 1 >===
+2026-10-13T11:48:07.1875873Z (-0.0 %, 5007 bytes)
+2026-10-13T11:48:07.2292216Z ===< pass_lines :: 2 >===
+2026-10-13T11:48:07.3880938Z (-0.0 %, 5007 bytes)
+2026-10-13T11:48:07.4288587Z ===< pass_lines :: 3 >===
+2026-10-13T11:48:07.5863384Z (-0.0 %, 5008 bytes)
+2026-10-13T11:48:07.6271580Z ===< pass_lines :: 4 >===
+2026-10-13T11:48:07.7859766Z (-0.0 %, 5008 bytes)
+2026-10-13T11:48:07.8268106Z ===< pass_lines :: 6 >===
+2026-10-13T11:48:07.9857805Z (-0.1 %, 5009 bytes)
+2026-10-13T11:48:08.0268943Z ===< pass_lines :: 8 >===
+2026-10-13T11:48:08.1851735Z (-0.1 %, 5009 bytes)
+2026-10-13T11:48:08.2289302Z ===< pass_lines :: 10 >===
+2026-10-13T11:48:08.5356133Z (-0.1 %, 5010 bytes)
+2026-10-13T11:48:08.5795932Z ===< pass_clang_binsrch :: replace-function-def-with-decl >===
+2026-10-13T11:48:08.5815640Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:08.5817850Z Use of uninitialized value $line in pattern match (m//) at /usr/share/creduce/perl/pass_clang_binsrch.pm line 36.
+2026-10-13T11:48:08.5821446Z ===< pass_clang_binsrch :: remove-unused-function >===
+2026-10-13T11:48:08.5838332Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:08.5839541Z Use of uninitialized value $line in pattern match (m//) at /usr/share/creduce/perl/pass_clang_binsrch.pm line 36.
+2026-10-13T11:48:08.5842896Z ===< pass_clang :: remove-unused-function >===
+2026-10-13T11:48:08.5859052Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:08.5862875Z 
+2026-10-13T11:48:08.5863015Z ***************************************************
+2026-10-13T11:48:08.5863260Z 
+2026-10-13T11:48:08.5863552Z pass_clang::remove-unused-function has encountered a bug:
+2026-10-13T11:48:08.5864654Z crashed: "/usr/libexec/clang_delta" --transformation=remove-unused-function --counter=1 /tmp/creduce-x4Fdod/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:48:08.5865880Z 
+2026-10-13T11:48:08.5866198Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_000
+2026-10-13T11:48:08.5866855Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:48:08.5867284Z the bug.
+2026-10-13T11:48:08.5867413Z 
+2026-10-13T11:48:08.5867636Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:48:08.5867926Z 
+2026-10-13T11:48:08.5868050Z ***************************************************
+2026-10-13T11:48:08.5868263Z 
+2026-10-13T11:48:08.5868359Z ===< pass_balanced :: curly >===
+2026-10-13T11:48:08.6388237Z ===< pass_balanced :: curly2 >===
+2026-10-13T11:48:08.6928750Z ===< pass_balanced :: curly3 >===
+2026-10-13T11:48:08.7434387Z ===< pass_balanced :: parens-to-zero >===
+2026-10-13T11:48:08.9058763Z (0.6 %, 4978 bytes)
+2026-10-13T11:48:09.0659996Z (1.0 %, 4955 bytes)
+2026-10-13T11:48:14.3744925Z (1.5 %, 4933 bytes)
+2026-10-13T11:48:14.5366207Z (1.9 %, 4911 bytes)
+2026-10-13T11:48:14.8435023Z (2.4 %, 4888 bytes)
+2026-10-13T11:48:15.0081355Z (2.8 %, 4865 bytes)
+2026-10-13T11:48:15.2714641Z (3.3 %, 4842 bytes)
+2026-10-13T11:48:15.4335186Z (3.7 %, 4819 bytes)
+2026-10-13T11:48:16.3261775Z (4.3 %, 4790 bytes)
+2026-10-13T11:48:16.7817870Z (4.8 %, 4768 bytes)
+2026-10-13T11:48:16.9404179Z (5.2 %, 4745 bytes)
+2026-10-13T11:48:17.0978531Z (5.7 %, 4722 bytes)
+2026-10-13T11:48:17.2622849Z (6.1 %, 4699 bytes)
+2026-10-13T11:48:28.1411063Z (21.0 %, 3954 bytes)
+2026-10-13T11:48:28.3003087Z (26.0 %, 3704 bytes)
+2026-10-13T11:48:38.4064949Z (38.6 %, 3076 bytes)
+2026-10-13T11:48:38.6260803Z (53.6 %, 2321 bytes)
+2026-10-13T11:48:38.7840861Z (60.9 %, 1959 bytes)
+2026-10-13T11:48:41.0279427Z (61.6 %, 1921 bytes)
+2026-10-13T11:48:50.5741089Z (62.4 %, 1883 bytes)
+2026-10-13T11:48:50.7381885Z (67.0 %, 1651 bytes)
+2026-10-13T11:48:50.7863539Z ===< pass_clang :: callexpr-to-value >===
+2026-10-13T11:48:50.7882355Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:50.7886335Z 
+2026-10-13T11:48:50.7886464Z ***************************************************
+2026-10-13T11:48:50.7886696Z 
+2026-10-13T11:48:50.7886887Z pass_clang::callexpr-to-value has encountered a bug:
+2026-10-13T11:48:50.7888036Z crashed: "/usr/libexec/clang_delta" --transformation=callexpr-to-value --counter=1 /tmp/creduce-K5k5Ck/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:48:50.7888811Z 
+2026-10-13T11:48:50.7889136Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_001
+2026-10-13T11:48:50.7889817Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:48:50.7890247Z the bug.
+2026-10-13T11:48:50.7890381Z 
+2026-10-13T11:48:50.7890559Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:48:50.7890854Z 
+2026-10-13T11:48:50.7890975Z ***************************************************
+2026-10-13T11:48:50.7891205Z 
+2026-10-13T11:48:50.7894687Z ===< pass_clang :: replace-callexpr >===
+2026-10-13T11:48:50.7906145Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:50.7910046Z 
+2026-10-13T11:48:50.7910187Z ***************************************************
+2026-10-13T11:48:50.7910441Z 
+2026-10-13T11:48:50.7910670Z pass_clang::replace-callexpr has encountered a bug:
+2026-10-13T11:48:50.7911680Z crashed: "/usr/libexec/clang_delta" --transformation=replace-callexpr --counter=1 /tmp/creduce-14enaB/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:48:50.7912731Z 
+2026-10-13T11:48:50.7913044Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_002
+2026-10-13T11:48:50.7913709Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:48:50.7914130Z the bug.
+2026-10-13T11:48:50.7914253Z 
+2026-10-13T11:48:50.7914445Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:48:50.7914737Z 
+2026-10-13T11:48:50.7914854Z ***************************************************
+2026-10-13T11:48:50.7915037Z 
+2026-10-13T11:48:50.7915129Z ===< pass_clang :: simplify-callexpr >===
+2026-10-13T11:48:50.7928356Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:50.7932206Z 
+2026-10-13T11:48:50.7932343Z ***************************************************
+2026-10-13T11:48:50.7932596Z 
+2026-10-13T11:48:50.7932851Z pass_clang::simplify-callexpr has encountered a bug:
+2026-10-13T11:48:50.7933888Z crashed: "/usr/libexec/clang_delta" --transformation=simplify-callexpr --counter=1 /tmp/creduce-d49ViS/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:48:50.7934729Z 
+2026-10-13T11:48:50.7935034Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_003
+2026-10-13T11:48:50.7935809Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:48:50.7936241Z the bug.
+2026-10-13T11:48:50.7936372Z 
+2026-10-13T11:48:50.7936555Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:48:50.7936839Z 
+2026-10-13T11:48:50.7936961Z ***************************************************
+2026-10-13T11:48:50.7937191Z 
+2026-10-13T11:48:50.7937365Z ===< pass_clang :: remove-unused-enum-member >===
+2026-10-13T11:48:50.7950458Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:50.7954445Z 
+2026-10-13T11:48:50.7954568Z ***************************************************
+2026-10-13T11:48:50.7954813Z 
+2026-10-13T11:48:50.7955038Z pass_clang::remove-unused-enum-member has encountered a bug:
+2026-10-13T11:48:50.7956187Z crashed: "/usr/libexec/clang_delta" --transformation=remove-unused-enum-member --counter=1 /tmp/creduce-geV5qZ/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:48:50.7956747Z 
+2026-10-13T11:48:50.7957036Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_004
+2026-10-13T11:48:50.7957688Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:48:50.7957969Z the bug.
+2026-10-13T11:48:50.7958060Z 
+2026-10-13T11:48:50.7958327Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:48:50.7958518Z 
+2026-10-13T11:48:50.7958597Z ***************************************************
+2026-10-13T11:48:50.7958753Z 
+2026-10-13T11:48:50.7958873Z ===< pass_clang :: remove-enum-member-value >===
+2026-10-13T11:48:50.7972875Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:50.7976932Z 
+2026-10-13T11:48:50.7977070Z ***************************************************
+2026-10-13T11:48:50.7977314Z 
+2026-10-13T11:48:50.7977528Z pass_clang::remove-enum-member-value has encountered a bug:
+2026-10-13T11:48:50.7978297Z crashed: "/usr/libexec/clang_delta" --transformation=remove-enum-member-value --counter=1 /tmp/creduce-aSllD7/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:48:50.7978809Z 
+2026-10-13T11:48:50.7979052Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_005
+2026-10-13T11:48:50.7979709Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:48:50.7980025Z the bug.
+2026-10-13T11:48:50.7980258Z 
+2026-10-13T11:48:50.7980382Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:48:50.7980564Z 
+2026-10-13T11:48:50.7980643Z ***************************************************
+2026-10-13T11:48:50.7980791Z 
+2026-10-13T11:48:50.7980899Z ===< pass_clang_binsrch :: remove-unused-var >===
+2026-10-13T11:48:50.7994480Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:48:50.7996202Z Use of uninitialized value $line in pattern match (m//) at /usr/share/creduce/perl/pass_clang_binsrch.pm line 36.
+2026-10-13T11:48:50.7999666Z ===< pass_special :: a >===
+2026-10-13T11:48:50.8003463Z ===< pass_special :: b >===
+2026-10-13T11:48:50.8006721Z ===< pass_special :: c >===
+2026-10-13T11:48:50.8014449Z ===< pass_include_includes :: 0 >===
+2026-10-13T11:48:50.8018639Z ===< pass_ternary :: b >===
+2026-10-13T11:48:50.8022876Z ===< pass_ternary :: c >===
+2026-10-13T11:48:50.8026868Z ===< pass_balanced :: curly >===
+2026-10-13T11:48:50.8190343Z ===< pass_balanced :: curly2 >===
+2026-10-13T11:48:50.8351848Z ===< pass_balanced :: curly3 >===
+2026-10-13T11:48:50.8512887Z ===< pass_balanced :: parens >===
+2026-10-13T11:48:56.1570963Z (67.2 %, 1642 bytes)
+2026-10-13T11:48:56.3204277Z (67.4 %, 1633 bytes)
+2026-10-13T11:48:56.4822807Z (67.6 %, 1624 bytes)
+2026-10-13T11:49:23.7563796Z (68.2 %, 1592 bytes)
+2026-10-13T11:49:30.3074940Z (68.6 %, 1572 bytes)
+2026-10-13T11:49:43.5214931Z ===< pass_balanced :: angles >===
+2026-10-13T11:49:43.5821007Z ===< pass_balanced :: square >===
+2026-10-13T11:49:43.5974763Z ===< pass_balanced :: curly-inside >===
+2026-10-13T11:49:43.6126755Z ===< pass_balanced :: parens-inside >===
+2026-10-13T11:49:48.9238886Z (68.7 %, 1565 bytes)
+2026-10-13T11:50:13.8654779Z ===< pass_balanced :: angles-inside >===
+2026-10-13T11:50:13.9265125Z ===< pass_balanced :: square-inside >===
+2026-10-13T11:50:13.9417794Z ===< pass_balanced :: curly-only >===
+2026-10-13T11:50:13.9573072Z ===< pass_balanced :: angles-only >===
+2026-10-13T11:50:14.0608728Z ===< pass_balanced :: square-only >===
+2026-10-13T11:50:14.0765748Z ===< pass_clang :: remove-namespace >===
+2026-10-13T11:50:14.0784815Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0788911Z 
+2026-10-13T11:50:14.0789053Z ***************************************************
+2026-10-13T11:50:14.0789285Z 
+2026-10-13T11:50:14.0789445Z pass_clang::remove-namespace has encountered a bug:
+2026-10-13T11:50:14.0790303Z crashed: "/usr/libexec/clang_delta" --transformation=remove-namespace --counter=1 /tmp/creduce-mhGjBn/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:50:14.0791081Z 
+2026-10-13T11:50:14.0791656Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_006
+2026-10-13T11:50:14.0792305Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:50:14.0792737Z the bug.
+2026-10-13T11:50:14.0792859Z 
+2026-10-13T11:50:14.0793038Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:50:14.0793327Z 
+2026-10-13T11:50:14.0793438Z ***************************************************
+2026-10-13T11:50:14.0793667Z 
+2026-10-13T11:50:14.0793806Z ===< pass_clang :: aggregate-to-scalar >===
+2026-10-13T11:50:14.0808629Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0812417Z 
+2026-10-13T11:50:14.0812558Z ***************************************************
+2026-10-13T11:50:14.0812809Z 
+2026-10-13T11:50:14.0812993Z pass_clang::aggregate-to-scalar has encountered a bug:
+2026-10-13T11:50:14.0814036Z crashed: "/usr/libexec/clang_delta" --transformation=aggregate-to-scalar --counter=1 /tmp/creduce-6lmgH7/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:50:14.0814878Z 
+2026-10-13T11:50:14.0815189Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_007
+2026-10-13T11:50:14.0816211Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:50:14.0816627Z the bug.
+2026-10-13T11:50:14.0816753Z 
+2026-10-13T11:50:14.0816927Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:50:14.0817214Z 
+2026-10-13T11:50:14.0817325Z ***************************************************
+2026-10-13T11:50:14.0817554Z 
+2026-10-13T11:50:14.0817653Z ===< pass_clang :: param-to-global >===
+2026-10-13T11:50:14.0831250Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0835032Z 
+2026-10-13T11:50:14.0835161Z ***************************************************
+2026-10-13T11:50:14.0835521Z 
+2026-10-13T11:50:14.0835811Z pass_clang::param-to-global has encountered a bug:
+2026-10-13T11:50:14.0836815Z crashed: "/usr/libexec/clang_delta" --transformation=param-to-global --counter=1 /tmp/creduce-fk1xwq/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:50:14.0837649Z 
+2026-10-13T11:50:14.0837957Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_008
+2026-10-13T11:50:14.0838602Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:50:14.0839019Z the bug.
+2026-10-13T11:50:14.0839138Z 
+2026-10-13T11:50:14.0839318Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:50:14.0839605Z 
+2026-10-13T11:50:14.0839723Z ***************************************************
+2026-10-13T11:50:14.0839949Z 
+2026-10-13T11:50:14.0840079Z ===< pass_clang :: param-to-local >===
+2026-10-13T11:50:14.0853476Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0857474Z 
+2026-10-13T11:50:14.0857606Z ***************************************************
+2026-10-13T11:50:14.0857842Z 
+2026-10-13T11:50:14.0858029Z pass_clang::param-to-local has encountered a bug:
+2026-10-13T11:50:14.0859015Z crashed: "/usr/libexec/clang_delta" --transformation=param-to-local --counter=1 /tmp/creduce-Jq8Jhp/crash-z3smtthreads1memory_max_size2048model_validatetrue-3267-wy8OY.smt2
+2026-10-13T11:50:14.0859827Z 
+2026-10-13T11:50:14.0860129Z Please consider tarring up /home/runner/work/z3/z3/triage_out/reduced_out/creduce_bug_009
+2026-10-13T11:50:14.0860763Z and mailing it to creduce-bugs@flux.utah.edu and we will try to fix
+2026-10-13T11:50:14.0861177Z the bug.
+2026-10-13T11:50:14.0861302Z 
+2026-10-13T11:50:14.0861480Z This bug is not fatal, C-Reduce will continue to execute.
+2026-10-13T11:50:14.0861798Z 
+2026-10-13T11:50:14.0861909Z ***************************************************
+2026-10-13T11:50:14.0862142Z 
+2026-10-13T11:50:14.0862291Z ===< pass_clang :: remove-nested-function >===
+2026-10-13T11:50:14.0876171Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0880406Z ===< pass_clang :: union-to-struct >===
+2026-10-13T11:50:14.0896581Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0901567Z ===< pass_clang :: return-void >===
+2026-10-13T11:50:14.0917631Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0922558Z ===< pass_clang :: simple-inliner >===
+2026-10-13T11:50:14.0938593Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0943381Z ===< pass_clang :: reduce-pointer-level >===
+2026-10-13T11:50:14.0959265Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0964666Z ===< pass_clang :: lift-assignment-expr >===
+2026-10-13T11:50:14.0982868Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.0987502Z ===< pass_clang :: copy-propagation >===
+2026-10-13T11:50:14.1003721Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1008622Z ===< pass_clang :: callexpr-to-value >===
+2026-10-13T11:50:14.1024636Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1029824Z ===< pass_clang :: replace-callexpr >===
+2026-10-13T11:50:14.1047409Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1052346Z ===< pass_clang :: simplify-callexpr >===
+2026-10-13T11:50:14.1068428Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1073365Z ===< pass_clang :: remove-unused-function >===
+2026-10-13T11:50:14.1089268Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1094285Z ===< pass_clang :: remove-unused-enum-member >===
+2026-10-13T11:50:14.1110276Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1115146Z ===< pass_clang :: remove-enum-member-value >===
+2026-10-13T11:50:14.1131509Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1136839Z ===< pass_clang_binsrch :: remove-unused-var >===
+2026-10-13T11:50:14.1152197Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1153699Z Use of uninitialized value $line in pattern match (m//) at /usr/share/creduce/perl/pass_clang_binsrch.pm line 36.
+2026-10-13T11:50:14.1157783Z ===< pass_clang :: simplify-if >===
+2026-10-13T11:50:14.1173659Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1178841Z ===< pass_clang :: reduce-array-dim >===
+2026-10-13T11:50:14.1195263Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1200705Z ===< pass_clang :: reduce-array-size >===
+2026-10-13T11:50:14.1217254Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1222057Z ===< pass_clang :: move-function-body >===
+2026-10-13T11:50:14.1238238Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1242644Z ===< pass_clang :: simplify-comma-expr >===
+2026-10-13T11:50:14.1258635Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1263074Z ===< pass_clang :: simplify-dependent-typedef >===
+2026-10-13T11:50:14.1279044Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1283369Z ===< pass_clang :: replace-simple-typedef >===
+2026-10-13T11:50:14.1299451Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1303822Z ===< pass_clang :: replace-dependent-typedef >===
+2026-10-13T11:50:14.1320011Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1324628Z ===< pass_clang :: replace-one-level-typedef-type >===
+2026-10-13T11:50:14.1340665Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1345577Z ===< pass_clang :: remove-unused-field >===
+2026-10-13T11:50:14.1361111Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1365935Z ===< pass_clang :: instantiate-template-type-param-to-int >===
+2026-10-13T11:50:14.1381664Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1386481Z ===< pass_clang :: instantiate-template-param >===
+2026-10-13T11:50:14.1402151Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1407199Z ===< pass_clang :: template-arg-to-int >===
+2026-10-13T11:50:14.1422903Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1427804Z ===< pass_clang :: template-non-type-arg-to-int >===
+2026-10-13T11:50:14.1443585Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1448528Z ===< pass_clang :: reduce-class-template-param >===
+2026-10-13T11:50:14.1464587Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1469333Z ===< pass_clang :: remove-trivial-base-template >===
+2026-10-13T11:50:14.1485065Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1489807Z ===< pass_clang :: class-template-to-class >===
+2026-10-13T11:50:14.1505669Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1510442Z ===< pass_clang :: remove-base-class >===
+2026-10-13T11:50:14.1526221Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1530621Z ===< pass_clang :: replace-derived-class >===
+2026-10-13T11:50:14.1547321Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1552095Z ===< pass_clang :: remove-unresolved-base >===
+2026-10-13T11:50:14.1568288Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1573068Z ===< pass_clang :: remove-ctor-initializer >===
+2026-10-13T11:50:14.1589303Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1594296Z ===< pass_clang :: replace-class-with-base-template-spec >===
+2026-10-13T11:50:14.1610350Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1615195Z ===< pass_clang :: simplify-nested-class >===
+2026-10-13T11:50:14.1631227Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1636212Z ===< pass_clang :: remove-unused-outer-class >===
+2026-10-13T11:50:14.1652289Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1657321Z ===< pass_clang :: empty-struct-to-int >===
+2026-10-13T11:50:14.1673880Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1678972Z ===< pass_clang :: remove-pointer >===
+2026-10-13T11:50:14.1695107Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1700124Z ===< pass_clang :: reduce-pointer-pairs >===
+2026-10-13T11:50:14.1716079Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1720919Z ===< pass_clang :: remove-array >===
+2026-10-13T11:50:14.1736625Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1741474Z ===< pass_clang :: remove-addr-taken >===
+2026-10-13T11:50:14.1757313Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1762188Z ===< pass_clang :: simplify-struct >===
+2026-10-13T11:50:14.1778038Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1782817Z ===< pass_clang :: replace-undefined-function >===
+2026-10-13T11:50:14.1798540Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1803463Z ===< pass_clang :: replace-array-index-var >===
+2026-10-13T11:50:14.1819270Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1824176Z ===< pass_clang :: replace-array-access-with-index >===
+2026-10-13T11:50:14.1839832Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1844632Z ===< pass_clang :: replace-dependent-name >===
+2026-10-13T11:50:14.1860656Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1865724Z ===< pass_clang :: simplify-recursive-template-instantiation >===
+2026-10-13T11:50:14.1881424Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1886903Z ===< pass_clang :: vector-to-array >===
+2026-10-13T11:50:14.1902632Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T11:50:14.1907909Z ===< pass_lines :: 0 >===
+2026-10-13T11:50:14.3524735Z (68.7 %, 1565 bytes)
+2026-10-13T11:50:14.3939194Z ===< pass_lines :: 1 >===
+2026-10-13T11:50:14.5528005Z (68.7 %, 1566 bytes)
+2026-10-13T11:50:14.5941256Z ===< pass_lines :: 2 >===
+2026-10-13T11:50:14.7519430Z (68.7 %, 1566 bytes)
+2026-10-13T11:50:14.7920872Z ===< pass_lines :: 3 >===
+2026-10-13T11:50:14.9503079Z (68.7 %, 1567 bytes)
+2026-10-13T11:50:14.9924775Z ===< pass_lines :: 4 >===
+2026-10-13T11:50:15.1513453Z (68.7 %, 1567 bytes)
+2026-10-13T11:50:15.1927867Z ===< pass_lines :: 6 >===
+2026-10-13T11:50:15.3514838Z (68.7 %, 1568 bytes)
+2026-10-13T11:50:15.3941086Z ===< pass_lines :: 8 >===
+2026-10-13T11:50:15.5516637Z (68.7 %, 1568 bytes)
+2026-10-13T11:50:15.5933488Z ===< pass_lines :: 10 >===
+2026-10-13T11:50:15.7535611Z (68.7 %, 1569 bytes)
+2026-10-13T11:50:15.7953136Z ===< pass_unifdef :: 0 >===
+2026-10-13T11:50:15.7992178Z ===< pass_comments :: 0 >===
+2026-10-13T11:50:15.7998964Z ===< pass_ifs :: 0 >===
+2026-10-13T11:50:15.8005856Z ===< pass_special :: b >===
+2026-10-13T11:50:15.8009264Z ===< pass_special :: c >===
+2026-10-13T11:50:15.8012524Z ===< pass_indent :: regular >===
+2026-10-13T11:50:17.2447769Z ===< pass_balanced :: parens-to-zero >===
+2026-10-13T11:50:22.5502239Z (68.7 %, 1568 bytes)
+2026-10-13T11:50:56.7889872Z ===< pass_clex :: rm-toks-1 >===
+2026-10-13T11:50:56.9494252Z (68.7 %, 1566 bytes)
+2026-10-13T11:50:57.1126040Z (68.8 %, 1564 bytes)
+2026-10-13T11:51:22.9296210Z (68.8 %, 1562 bytes)
+2026-10-13T11:51:23.2534310Z (68.8 %, 1560 bytes)
+2026-10-13T11:51:29.2483771Z (68.9 %, 1558 bytes)
+2026-10-13T11:51:29.4150348Z (68.9 %, 1556 bytes)
+2026-10-13T11:51:30.2783697Z (69.0 %, 1554 bytes)
+2026-10-13T11:51:30.4411286Z (69.0 %, 1552 bytes)
+2026-10-13T11:52:04.0693578Z (69.0 %, 1550 bytes)
+2026-10-13T11:52:04.2454350Z (69.1 %, 1548 bytes)
+2026-10-13T11:52:04.4061433Z (69.1 %, 1546 bytes)
+2026-10-13T11:52:04.5711092Z (69.2 %, 1544 bytes)
+2026-10-13T11:52:17.4501440Z (69.2 %, 1542 bytes)
+2026-10-13T11:52:17.6233430Z (69.2 %, 1540 bytes)
+2026-10-13T11:52:18.0170324Z (69.3 %, 1537 bytes)
+2026-10-13T11:52:20.5359858Z (69.4 %, 1534 bytes)
+2026-10-13T11:52:20.6996103Z (69.4 %, 1531 bytes)
+2026-10-13T11:52:20.9861270Z (69.5 %, 1529 bytes)
+2026-10-13T11:52:26.0557895Z (69.5 %, 1527 bytes)
+2026-10-13T11:52:26.3330755Z (69.6 %, 1523 bytes)
+2026-10-13T11:52:31.3979263Z (69.6 %, 1521 bytes)
+2026-10-13T11:52:31.5627642Z (69.7 %, 1519 bytes)
+2026-10-13T11:52:31.9459939Z (69.7 %, 1516 bytes)
+2026-10-13T11:52:32.9524514Z (69.8 %, 1513 bytes)
+2026-10-13T11:52:33.1141489Z (69.8 %, 1512 bytes)
+2026-10-13T11:52:33.2748166Z (69.9 %, 1509 bytes)
+2026-10-13T11:52:33.4423785Z (69.9 %, 1508 bytes)
+2026-10-13T11:52:33.6062776Z (69.9 %, 1505 bytes)
+2026-10-13T11:52:33.8362703Z (70.0 %, 1503 bytes)
+2026-10-13T11:52:34.1251773Z (70.0 %, 1500 bytes)
+2026-10-13T11:52:34.5158456Z (70.1 %, 1496 bytes)
+2026-10-13T11:52:34.6748032Z (70.2 %, 1493 bytes)
+2026-10-13T11:52:34.8403222Z (70.2 %, 1492 bytes)
+2026-10-13T11:52:34.9980120Z (70.2 %, 1490 bytes)
+2026-10-13T11:52:36.5668536Z (70.3 %, 1487 bytes)
+2026-10-13T11:52:38.9495722Z (70.4 %, 1484 bytes)
+2026-10-13T11:52:39.3384644Z (70.6 %, 1472 bytes)
+2026-10-13T11:52:39.5444545Z (70.7 %, 1466 bytes)
+2026-10-13T11:52:40.3045831Z (70.8 %, 1463 bytes)
+2026-10-13T11:52:48.2258457Z (70.8 %, 1462 bytes)
+2026-10-13T11:52:48.3862231Z (70.9 %, 1459 bytes)
+2026-10-13T11:52:52.1680445Z (70.9 %, 1457 bytes)
+2026-10-13T11:52:52.3255555Z (70.9 %, 1456 bytes)
+2026-10-13T11:52:52.8396914Z (71.0 %, 1454 bytes)
+2026-10-13T11:52:53.0047769Z (71.0 %, 1452 bytes)
+2026-10-13T11:52:53.1563008Z ===< pass_clex :: rm-toks-2 >===
+2026-10-13T11:53:47.9077202Z ===< pass_clex :: rm-toks-3 >===
+2026-10-13T11:54:30.2757842Z ===< pass_clex :: rm-toks-4 >===
+2026-10-13T11:55:16.4109470Z ===< pass_clex :: rm-toks-5 >===
+2026-10-13T11:56:12.9007673Z ===< pass_clex :: rm-toks-6 >===
+2026-10-13T11:56:59.2789294Z ===< pass_clex :: rm-toks-7 >===
+2026-10-13T11:57:44.6129344Z ===< pass_clex :: rm-toks-8 >===
+2026-10-13T11:58:34.8588174Z ===< pass_clex :: rm-toks-9 >===
+2026-10-13T11:59:12.3581223Z ===< pass_clex :: rm-toks-10 >===
+2026-10-13T11:59:39.3984458Z (71.4 %, 1433 bytes)
+2026-10-13T12:00:30.7509557Z ===< pass_clex :: rm-toks-11 >===
+2026-10-13T12:01:26.1431929Z ===< pass_clex :: rm-toks-12 >===
+2026-10-13T12:02:21.6218336Z ===< pass_clex :: rm-toks-13 >===
+2026-10-13T12:03:17.3447558Z ===< pass_clex :: rm-toks-14 >===
+2026-10-13T12:04:17.5027587Z ===< pass_clex :: rm-toks-15 >===
+2026-10-13T12:05:22.0520764Z ===< pass_clex :: rm-toks-16 >===
+2026-10-13T12:06:33.7147235Z ===< pass_clex :: rm-tok-pattern-4 >===
+2026-10-13T12:07:54.8531866Z (71.4 %, 1430 bytes)
+2026-10-13T12:08:12.0676397Z (71.5 %, 1427 bytes)
+2026-10-13T12:13:53.7980388Z (71.6 %, 1424 bytes)
+2026-10-13T12:18:45.0617353Z (71.6 %, 1421 bytes)
+2026-10-13T12:18:53.8923133Z (71.7 %, 1419 bytes)
+2026-10-13T12:18:57.0272971Z (71.7 %, 1416 bytes)
+2026-10-13T12:19:03.9793072Z (71.8 %, 1412 bytes)
+2026-10-13T12:19:14.7891884Z ===< pass_clang :: local-to-global >===
+2026-10-13T12:19:14.7913527Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:19:14.7918439Z ===< pass_peep :: a >===
+2026-10-13T12:19:29.6553690Z ===< pass_peep :: c >===
+2026-10-13T12:19:29.6830343Z ===< pass_ints :: a >===
+2026-10-13T12:19:29.6836196Z ===< pass_ints :: b >===
+2026-10-13T12:19:29.6842018Z ===< pass_ints :: c >===
+2026-10-13T12:19:29.6847853Z ===< pass_ints :: d >===
+2026-10-13T12:19:29.6851614Z ===< pass_ints :: e >===
+2026-10-13T12:19:29.6856947Z ===< pass_balanced :: parens-only >===
+2026-10-13T12:19:34.2910711Z ===< pass_clex :: rename-toks >===
+2026-10-13T12:19:34.8191561Z (71.8 %, 1410 bytes)
+2026-10-13T12:19:34.9756002Z (71.9 %, 1407 bytes)
+2026-10-13T12:19:35.1263683Z (71.9 %, 1405 bytes)
+2026-10-13T12:19:35.2764418Z (72.0 %, 1402 bytes)
+2026-10-13T12:19:35.6391367Z (72.1 %, 1399 bytes)
+2026-10-13T12:19:35.7893987Z (72.1 %, 1397 bytes)
+2026-10-13T12:19:35.9445992Z (72.1 %, 1395 bytes)
+2026-10-13T12:19:36.1487147Z (72.6 %, 1374 bytes)
+2026-10-13T12:19:36.5084145Z (72.6 %, 1370 bytes)
+2026-10-13T12:19:36.6648336Z (72.7 %, 1367 bytes)
+2026-10-13T12:19:36.8142709Z (72.9 %, 1357 bytes)
+2026-10-13T12:19:36.9637920Z (73.0 %, 1351 bytes)
+2026-10-13T12:19:37.1797878Z (73.2 %, 1343 bytes)
+2026-10-13T12:19:42.2347279Z ===< pass_clex :: delete-string >===
+2026-10-13T12:19:42.2371962Z ===< pass_clex :: define >===
+2026-10-13T12:19:42.2395152Z Termination check: size was 5006; now 1343
+2026-10-13T12:19:42.2400361Z ===< pass_include_includes :: 0 >===
+2026-10-13T12:19:42.2405919Z ===< pass_ternary :: b >===
+2026-10-13T12:19:42.2409511Z ===< pass_ternary :: c >===
+2026-10-13T12:19:42.2413136Z ===< pass_balanced :: curly >===
+2026-10-13T12:19:42.2547199Z ===< pass_balanced :: curly2 >===
+2026-10-13T12:19:42.2678077Z ===< pass_balanced :: curly3 >===
+2026-10-13T12:19:42.2810454Z ===< pass_balanced :: parens >===
+2026-10-13T12:19:55.7741933Z ===< pass_balanced :: angles >===
+2026-10-13T12:19:55.8348294Z ===< pass_balanced :: square >===
+2026-10-13T12:19:55.8479616Z ===< pass_balanced :: curly-inside >===
+2026-10-13T12:19:55.8608791Z ===< pass_balanced :: parens-inside >===
+2026-10-13T12:20:00.7294699Z ===< pass_balanced :: angles-inside >===
+2026-10-13T12:20:00.7899025Z ===< pass_balanced :: square-inside >===
+2026-10-13T12:20:00.8028435Z ===< pass_balanced :: curly-only >===
+2026-10-13T12:20:00.8159313Z ===< pass_balanced :: angles-only >===
+2026-10-13T12:20:00.8938077Z ===< pass_balanced :: square-only >===
+2026-10-13T12:20:00.9071848Z ===< pass_clang :: remove-namespace >===
+2026-10-13T12:20:00.9091111Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9096166Z ===< pass_clang :: aggregate-to-scalar >===
+2026-10-13T12:20:00.9113111Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9118107Z ===< pass_clang :: param-to-global >===
+2026-10-13T12:20:00.9135282Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9139993Z ===< pass_clang :: param-to-local >===
+2026-10-13T12:20:00.9156764Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9161782Z ===< pass_clang :: remove-nested-function >===
+2026-10-13T12:20:00.9178640Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9183528Z ===< pass_clang :: union-to-struct >===
+2026-10-13T12:20:00.9200382Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9205592Z ===< pass_clang :: return-void >===
+2026-10-13T12:20:00.9222388Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9227593Z ===< pass_clang :: simple-inliner >===
+2026-10-13T12:20:00.9244226Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9249480Z ===< pass_clang :: reduce-pointer-level >===
+2026-10-13T12:20:00.9266153Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9271887Z ===< pass_clang :: lift-assignment-expr >===
+2026-10-13T12:20:00.9288541Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9294050Z ===< pass_clang :: copy-propagation >===
+2026-10-13T12:20:00.9311125Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9316844Z ===< pass_clang :: callexpr-to-value >===
+2026-10-13T12:20:00.9333349Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9338953Z ===< pass_clang :: replace-callexpr >===
+2026-10-13T12:20:00.9355733Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9361021Z ===< pass_clang :: simplify-callexpr >===
+2026-10-13T12:20:00.9377627Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9383176Z ===< pass_clang :: remove-unused-function >===
+2026-10-13T12:20:00.9400143Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9405969Z ===< pass_clang :: remove-unused-enum-member >===
+2026-10-13T12:20:00.9422559Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9428359Z ===< pass_clang :: remove-enum-member-value >===
+2026-10-13T12:20:00.9444831Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9450521Z ===< pass_clang_binsrch :: remove-unused-var >===
+2026-10-13T12:20:00.9466851Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9468372Z Use of uninitialized value $line in pattern match (m//) at /usr/share/creduce/perl/pass_clang_binsrch.pm line 36.
+2026-10-13T12:20:00.9472453Z ===< pass_clang :: simplify-if >===
+2026-10-13T12:20:00.9489356Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9494968Z ===< pass_clang :: reduce-array-dim >===
+2026-10-13T12:20:00.9511886Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9517767Z ===< pass_clang :: reduce-array-size >===
+2026-10-13T12:20:00.9534263Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9539929Z ===< pass_clang :: move-function-body >===
+2026-10-13T12:20:00.9556717Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9562401Z ===< pass_clang :: simplify-comma-expr >===
+2026-10-13T12:20:00.9579077Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9584705Z ===< pass_clang :: simplify-dependent-typedef >===
+2026-10-13T12:20:00.9601494Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9607309Z ===< pass_clang :: replace-simple-typedef >===
+2026-10-13T12:20:00.9623813Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9629777Z ===< pass_clang :: replace-dependent-typedef >===
+2026-10-13T12:20:00.9646303Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9652146Z ===< pass_clang :: replace-one-level-typedef-type >===
+2026-10-13T12:20:00.9668901Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9674468Z ===< pass_clang :: remove-unused-field >===
+2026-10-13T12:20:00.9691404Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9697189Z ===< pass_clang :: instantiate-template-type-param-to-int >===
+2026-10-13T12:20:00.9714201Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9719917Z ===< pass_clang :: instantiate-template-param >===
+2026-10-13T12:20:00.9736502Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9742014Z ===< pass_clang :: template-arg-to-int >===
+2026-10-13T12:20:00.9759173Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9764758Z ===< pass_clang :: template-non-type-arg-to-int >===
+2026-10-13T12:20:00.9781629Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9787442Z ===< pass_clang :: reduce-class-template-param >===
+2026-10-13T12:20:00.9804243Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9810114Z ===< pass_clang :: remove-trivial-base-template >===
+2026-10-13T12:20:00.9827676Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9833256Z ===< pass_clang :: class-template-to-class >===
+2026-10-13T12:20:00.9850057Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9855842Z ===< pass_clang :: remove-base-class >===
+2026-10-13T12:20:00.9872873Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9878750Z ===< pass_clang :: replace-derived-class >===
+2026-10-13T12:20:00.9895885Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9901498Z ===< pass_clang :: remove-unresolved-base >===
+2026-10-13T12:20:00.9918284Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9923904Z ===< pass_clang :: remove-ctor-initializer >===
+2026-10-13T12:20:00.9940801Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9946637Z ===< pass_clang :: replace-class-with-base-template-spec >===
+2026-10-13T12:20:00.9963582Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9969397Z ===< pass_clang :: simplify-nested-class >===
+2026-10-13T12:20:00.9986321Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:00.9991973Z ===< pass_clang :: remove-unused-outer-class >===
+2026-10-13T12:20:01.0008748Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0014285Z ===< pass_clang :: empty-struct-to-int >===
+2026-10-13T12:20:01.0031433Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0037295Z ===< pass_clang :: remove-pointer >===
+2026-10-13T12:20:01.0054290Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0060072Z ===< pass_clang :: reduce-pointer-pairs >===
+2026-10-13T12:20:01.0076846Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0082576Z ===< pass_clang :: remove-array >===
+2026-10-13T12:20:01.0099292Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0105017Z ===< pass_clang :: remove-addr-taken >===
+2026-10-13T12:20:01.0121953Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0127702Z ===< pass_clang :: simplify-struct >===
+2026-10-13T12:20:01.0144448Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0150368Z ===< pass_clang :: replace-undefined-function >===
+2026-10-13T12:20:01.0167030Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0172660Z ===< pass_clang :: replace-array-index-var >===
+2026-10-13T12:20:01.0189388Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0195228Z ===< pass_clang :: replace-array-access-with-index >===
+2026-10-13T12:20:01.0212254Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0218328Z ===< pass_clang :: replace-dependent-name >===
+2026-10-13T12:20:01.0234795Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0240434Z ===< pass_clang :: simplify-recursive-template-instantiation >===
+2026-10-13T12:20:01.0257250Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0262993Z ===< pass_clang :: vector-to-array >===
+2026-10-13T12:20:01.0280164Z /usr/libexec/clang_delta: error while loading shared libraries: libLLVM-18.so.1: cannot open shared object file: No such file or directory
+2026-10-13T12:20:01.0285874Z ===< pass_lines :: 0 >===
+2026-10-13T12:20:01.1784094Z (73.2 %, 1343 bytes)
+2026-10-13T12:20:01.2207640Z ===< pass_lines :: 1 >===
+2026-10-13T12:20:01.3692952Z (73.2 %, 1344 bytes)
+2026-10-13T12:20:01.4115929Z ===< pass_lines :: 2 >===
+2026-10-13T12:20:01.5604820Z (73.2 %, 1344 bytes)
+2026-10-13T12:20:01.6023391Z ===< pass_lines :: 3 >===
+2026-10-13T12:20:01.7507381Z (73.1 %, 1345 bytes)
+2026-10-13T12:20:01.7926418Z ===< pass_lines :: 4 >===
+2026-10-13T12:20:01.9407368Z (73.1 %, 1345 bytes)
+2026-10-13T12:20:02.1354851Z ===< pass_lines :: 6 >===
+2026-10-13T12:20:02.2854402Z (73.1 %, 1346 bytes)
+2026-10-13T12:20:02.3279189Z ===< pass_lines :: 8 >===
+2026-10-13T12:20:02.4760379Z (73.1 %, 1346 bytes)
+2026-10-13T12:20:02.5190101Z ===< pass_lines :: 10 >===
+2026-10-13T12:20:02.6669340Z (73.1 %, 1347 bytes)
+2026-10-13T12:20:02.7085990Z ===< pass_unifdef :: 0 >===
+2026-10-13T12:20:02.7126215Z ===< pass_comments :: 0 >===
+2026-10-13T12:20:02.7133161Z ===< pass_ifs :: 0 >===
+2026-10-13T12:20:02.7139459Z ===< pass_special :: b >===
+2026-10-13T12:20:02.7142947Z ===< pass_special :: c >===
+2026-10-13T12:20:02.7146394Z ===< pass_indent :: regular >===
+2026-10-13T12:20:02.9570791Z ===< pass_balanced :: parens-to-zero >===
+2026-10-13T12:20:08.2366393Z (73.5 %, 1328 bytes)
+2026-10-13T12:20:13.1287627Z ===< pass_clex :: rm-toks-1 >===
+2026-10-13T12:20:17.4730754Z (73.5 %, 1326 bytes)
+2026-10-13T12:20:18.4706304Z (73.6 %, 1324 bytes)
+2026-10-13T12:20:18.7218462Z (73.6 %, 1323 bytes)
+2026-10-13T12:20:24.1785150Z (73.6 %, 1320 bytes)
+2026-10-13T12:21:13.2326537Z ===< pass_clex :: rm-toks-2 >===
+2026-10-13T12:22:35.9975292Z ===< pass_clex :: rm-toks-3 >===
+2026-10-13T12:23:51.5520887Z ===< pass_clex :: rm-toks-4 >===
+2026-10-13T12:25:12.1124073Z ===< pass_clex :: rm-toks-5 >===
+2026-10-13T12:26:45.4407016Z ===< pass_clex :: rm-toks-6 >===
+2026-10-13T12:28:06.0883773Z ===< pass_clex :: rm-toks-7 >===
+2026-10-13T12:29:30.6072579Z ===< pass_clex :: rm-toks-8 >===
+2026-10-13T12:30:48.2264616Z ===< pass_clex :: rm-toks-9 >===
+2026-10-13T12:32:02.8846482Z ===< pass_clex :: rm-toks-10 >===
+2026-10-13T12:33:19.3539833Z ===< pass_clex :: rm-toks-11 >===
+2026-10-13T12:34:30.9250457Z ===< pass_clex :: rm-toks-12 >===
+2026-10-13T12:35:41.9308161Z ===< pass_clex :: rm-toks-13 >===
+2026-10-13T12:36:52.4980553Z ===< pass_clex :: rm-toks-14 >===
+2026-10-13T12:38:11.1430111Z ===< pass_clex :: rm-toks-15 >===
+2026-10-13T12:39:16.5559693Z ===< pass_clex :: rm-toks-16 >===
+2026-10-13T12:40:15.7054937Z ===< pass_clex :: rm-tok-pattern-4 >===
+2026-10-13T12:47:55.7020015Z ##[error]The operation was canceled.
+2026-10-13T12:47:55.7090508Z ##[group]Run actions/upload-artifact@v4
+2026-10-13T12:47:55.7090852Z with:
+2026-10-13T12:47:55.7091078Z   name: triage-out
+2026-10-13T12:47:55.7091344Z   path: triage_out/
+2026-10-13T12:47:55.7091602Z   if-no-files-found: ignore
+2026-10-13T12:47:55.7091891Z   compression-level: 6
+2026-10-13T12:47:55.7092156Z   overwrite: false
+2026-10-13T12:47:55.7092415Z   include-hidden-files: false
+2026-10-13T12:47:55.7092699Z env:
+2026-10-13T12:47:55.7093005Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T12:47:55.7093543Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-10-13T12:47:55.7094083Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T12:47:55.7094560Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T12:47:55.7095034Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-10-13T12:47:55.7095649Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-10-13T12:47:55.7096114Z   AWS_STORAGE_PROVIDER: r2-broker
+2026-10-13T12:47:55.7096738Z   R2_BROKER_FUNCTION_URL: https://e7gghvi6g5gw4gaszvu5wrou6i0annob.lambda-url.eu-north-1.on.aws/
+2026-10-13T12:47:55.7097610Z   R2_BROKER_ROLE_ARN: arn:aws:iam::615930035042:role/service-role/cast-r2-broker-role-ro68mail
+2026-10-13T12:47:55.7098168Z   R2_BROKER_REGION: eu-north-1
+2026-10-13T12:47:55.7098449Z ##[endgroup]
+2026-10-13T12:47:55.8895070Z (node:157516) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-10-13T12:47:55.8896802Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-10-13T12:47:55.9034337Z With the provided path, there will be 25 files uploaded
+2026-10-13T12:47:55.9035746Z Artifact name is valid!
+2026-10-13T12:47:55.9036197Z Root directory input is valid!
+2026-10-13T12:47:56.2323735Z Beginning upload of artifact content to blob storage
+2026-10-13T12:47:56.2730842Z (node:157516) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-10-13T12:47:56.5306339Z Uploaded bytes 18418
+2026-10-13T12:47:56.5879736Z Finished uploading artifact content to blob storage!
+2026-10-13T12:47:56.5885721Z SHA256 digest of uploaded artifact zip is 886d22cdd5f6513be9aecf7b6ef8a7c61fbedfe8bd1b02fed563fdbc20e71f8c
+2026-10-13T12:47:56.5886534Z Finalizing artifact upload
+2026-10-13T12:47:56.8564756Z Artifact triage-out.zip successfully finalized. Artifact ID 11814858089
+2026-10-13T12:47:56.8565804Z Artifact triage-out has been successfully uploaded! Final size is 18418 bytes. Artifact ID is 11814858089
+2026-10-13T12:47:56.8570960Z Artifact download URL: https://github.com/manchester-fme/z3/actions/runs/38357008010/artifacts/11814858089
+2026-10-13T12:47:56.8785867Z Post job cleanup.
+2026-10-13T12:47:56.9705617Z [command]/usr/bin/git version
+2026-10-13T12:47:56.9744710Z git version 2.55.0
+2026-10-13T12:47:56.9774983Z Temporarily overriding HOME='/home/runner/work/_temp/91e26048-86a6-4482-9ac2-87b08109de9d' before making global git config changes
+2026-10-13T12:47:56.9777689Z Adding repository directory to the temporary git global config as a safe directory
+2026-10-13T12:47:56.9780418Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/z3/z3
+2026-10-13T12:47:56.9817066Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-10-13T12:47:56.9851311Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-10-13T12:47:57.0090786Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-10-13T12:47:57.0120436Z http.https://github.com/.extraheader
+2026-10-13T12:47:57.0127916Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-10-13T12:47:57.0159673Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-10-13T12:47:57.0384048Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-10-13T12:47:57.0415932Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-10-13T12:47:57.0819966Z Cleaning up orphan processes
+2026-10-13T12:47:57.1240987Z Terminate orphan process: pid (2763) (python3)
+2026-10-13T12:47:57.1491439Z Terminate orphan process: pid (2772) (creduce)
+2026-10-13T12:47:57.1815477Z Terminate orphan process: pid (157500) (creduce)
+2026-10-13T12:47:57.2087750Z Terminate orphan process: pid (157501) (sh)
+2026-10-13T12:47:57.2337923Z Terminate orphan process: pid (157502) (python3)
+2026-10-13T12:47:57.2587742Z Terminate orphan process: pid (157503) (z3)
+2026-10-13T12:47:57.2837610Z Terminate orphan process: pid (157512) (creduce)
+2026-10-13T12:47:57.3004705Z Terminate orphan process: pid (157513) (sh)
+2026-10-13T12:47:57.3137024Z Terminate orphan process: pid (157514) (python3)
+2026-10-13T12:47:57.3271989Z Terminate orphan process: pid (157515) (z3)
+2026-10-13T12:47:57.3280107Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

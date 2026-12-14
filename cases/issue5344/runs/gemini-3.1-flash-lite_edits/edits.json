@@ -1,0 +1,242 @@
+[
+  {
+    "find": "(declare-const x Bool)",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": "(g (m i) (d (n i)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false (ite ((_ is b) (j i)) true false))",
+    "replace": "((_ is b) (j i))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(or (f (g p (d o)) (_ bv1 3)))",
+    "replace": "(f (g p (d o)) (_ bv1 3))",
+    "result": "kept"
+  },
+  {
+    "find": "(_ BitVec 3)",
+    "replace": "(_ BitVec 1)",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(_ bv1 3)",
+    "replace": "(_ bv1 1)",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(declare-sort h 0)",
+    "replace": "(declare-sort h)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-sort l 0)",
+    "replace": "(declare-sort l)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-datatypes ((a 0))",
+    "replace": "(declare-datatypes ((a))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-fun j (h) a)",
+    "replace": "(declare-fun j (h)a)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun n (l) a)",
+    "replace": "(declare-fun n (l)a)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun k (h) (_ BitVec 3))",
+    "replace": "(declare-fun k (h)(_ BitVec 3))",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun m (l) (_ BitVec 3))",
+    "replace": "(declare-fun m (l)(_ BitVec 3))",
+    "result": "kept"
+  },
+  {
+    "find": "(exists ((o a) (p (_ BitVec 3)))",
+    "replace": "(exists ((o a)(p (_ BitVec 3)))",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun f (a (_ BitVec 3)) Bool)",
+    "replace": "(declare-fun f (a (_ BitVec 3))Bool)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun g ((_ BitVec 3) a) a)",
+    "replace": "(declare-fun g ((_ BitVec 3)a)a)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun k (h)(_ BitVec 3))",
+    "replace": "(declare-fun k (h)(_ BitVec 3))",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-fun m (l)(_ BitVec 3))",
+    "replace": "(declare-fun m (l)(_ BitVec 3))",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-const x Bool)",
+    "replace": "(declare-const x Bool)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-fun f (a (_ BitVec 3))Bool)",
+    "replace": "(declare-fun f (a(_ BitVec 3))Bool)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun g ((_ BitVec 3)a)a)",
+    "replace": "(declare-fun g ((_ BitVec 3)a)a)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-fun j (h)a)",
+    "replace": "(declare-fun j (h)a)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-fun n (l)a)",
+    "replace": "(declare-fun n (l)a)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(exists ((o a)(p (_ BitVec 3)))",
+    "replace": "(exists ((o a)(p(_ BitVec 3)))",
+    "result": "kept"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false (ite ((_ is b) (j i)) true false))",
+    "replace": "((_ is b) (j i))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": "(g (m i) (d (n i)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-const x Bool)",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3))",
+    "replace": "(and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3))",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-sort h 0)",
+    "replace": "(declare-sort h)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-sort l 0)",
+    "replace": "(declare-sort l)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(assert (forall ((i h)) (= (f (j i) (k i)) (ite ((_ is r) (j i)) false (ite ((_ is b) (j i)) true false)))))",
+    "replace": "(assert(forall((i h))(=(f(j i)(k i))(ite((_ is r)(j i))false(ite((_ is b)(j i))true false)))))",
+    "result": "kept"
+  },
+  {
+    "find": "(assert (forall ((i l)) (= (g (m i) (n i)) (ite ((_ is r) (n i)) r (ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))))))",
+    "replace": "(assert(forall((i l))(=(g(m i)(n i))(ite((_ is r)(n i))r(ite x(b(c(n i))(n i))(g(m i)(d(n i))))))))",
+    "result": "kept"
+  },
+  {
+    "find": "(assert (exists ((o a)(p(_ BitVec 3))) (and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3)) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))))))",
+    "replace": "(assert(exists((o a)(p(_ bv1 3)))(and(not(f(g p o)(_ bv1 3)))(f(g p(d o))(_ bv1 3))(exists((q l))(and(= o(n q))(=(m q)(_ bv1 3))))(exists((q h))(and(=(k q)(_ bv1 3))(=(j q)(g(_ bv1 3)o)))))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(assert (exists ((o a)(p(_ BitVec 3)))",
+    "replace": "(assert(exists((o a)(p(_ BitVec 3))))",
+    "result": "failure lost"
+  },
+  {
+    "find": " (and (not (f (g p o) (_ bv1 3)))",
+    "replace": "(and(not(f(g p o)(_ bv1 3)))",
+    "result": "kept"
+  },
+  {
+    "find": " (f (g p (d o)) (_ bv1 3))",
+    "replace": "(f(g p(d o))(_ bv1 3))",
+    "result": "kept"
+  },
+  {
+    "find": " (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3))))",
+    "replace": "(exists((q l))(and(= o(n q))(=(m q)(_ bv1 3))))",
+    "result": "kept"
+  },
+  {
+    "find": " (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))))))",
+    "replace": "(exists((q h))(and(=(k q)(_ bv1 3))(=(j q)(g(_ bv1 3)o))))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-datatypes ((a 0))",
+    "replace": "(declare-datatypes((a))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-fun f (a(_ BitVec 3))Bool)",
+    "replace": "(declare-fun f (a(_ BitVec 3)) Bool)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-fun g ((_ BitVec 3)a)a)",
+    "replace": "(declare-fun g ((_ BitVec 3) a) a)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-fun j (h)a)",
+    "replace": "(declare-fun j (h) a)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-fun n (l)a)",
+    "replace": "(declare-fun n (l) a)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-fun f (a(_ BitVec 3))Bool)",
+    "replace": "(declare-fun f(a(_ BitVec 3))Bool)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun g ((_ BitVec 3)a)a)",
+    "replace": "(declare-fun g((_ BitVec 3)a)a)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun j (h)a)",
+    "replace": "(declare-fun j(h)a)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun k (h)(_ BitVec 3))",
+    "replace": "(declare-fun k(h)(_ BitVec 3))",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun m (l)(_ BitVec 3))",
+    "replace": "(declare-fun m(l)(_ BitVec 3))",
+    "result": "kept"
+  }
+]

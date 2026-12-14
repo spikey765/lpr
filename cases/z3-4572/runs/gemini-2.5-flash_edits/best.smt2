@@ -1,0 +1,5 @@
+(declare-const x Bool)
+(declare-datatypes (T T1 T2 T3) ((S (k (s T) (t T1) (r T2) (st T3)))))
+(declare-const ! (Array (_ BitVec 32) (Array (_ BitVec 32) (S (_ BitVec 32) (_ BitVec 32) (_ BitVec 32) Float32))))
+(assert (or x (= (_ bv0 32) (t (select (select (store ! (_ bv0 32) (store (select ! (_ bv0 32)) (_ bv0 32) (k (_ bv0 32) (_ bv0 32) (_ bv0 32) (fp (_ bv0 1) (_ bv0 8) (_ bv0 23))))) (ite x (_ bv0 32) (_ bv1 32))) (_ bv0 32))))))
+(push)

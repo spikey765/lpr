@@ -1,0 +1,70 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-3.5-flash",
+    "start": "cases/cast-case10/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 406,
+    "tokens": 106
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(str.substr a 0 1)",
+      "replace": "a"
+    },
+    "result": "failure lost",
+    "secs": 271.1,
+    "bytes": 406,
+    "tokens": 106
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(abs (str.len a))",
+      "replace": "(str.len a)"
+    },
+    "result": "failure lost",
+    "secs": 271.3,
+    "bytes": 406,
+    "tokens": 106
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(str.replace (str.from_int (str.len b)) (str.from_int 0) \"\")",
+      "replace": "\"\""
+    },
+    "result": "failure lost",
+    "secs": 271.6,
+    "bytes": 406,
+    "tokens": 106
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))",
+      "replace": "\"\""
+    },
+    "result": "failure lost",
+    "secs": 271.8,
+    "bytes": 406,
+    "tokens": 106
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(str.replace (str.from_int 0) (str.from_int (str.len (str.substr a 0 1))) \"\")",
+      "replace": "\"\""
+    },
+    "result": "failure lost",
+    "secs": 272.0,
+    "bytes": 406,
+    "tokens": 106
+  }
+]

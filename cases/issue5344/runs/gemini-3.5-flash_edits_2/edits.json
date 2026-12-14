@@ -1,0 +1,212 @@
+[
+  {
+    "find": "(declare-const x Bool)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": " (or (f (g p (d o)) (_ bv1 3)))",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false (ite ((_ is b) (j i)) true false))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite ((_ is r) (n i)) r (ite x (b (c (n i)) (n i)) (g (m i) (d (n i)))))",
+    "replace": "(g (m i) (d (n i)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(b (c (_ BitVec 3)) (d a))",
+    "replace": "(b (d a))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(or (f (g p (d o)) (_ bv1 3)))",
+    "replace": "(f (g p (d o)) (_ bv1 3))",
+    "result": "kept"
+  },
+  {
+    "find": " (ite ((_ is b) (j i)) true false)",
+    "replace": " ((_ is b) (j i))",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-sort l 0)\n(declare-fun m (l) (_ BitVec 3))\n(declare-fun n (l) a)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) ",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))",
+    "replace": "(f (g (_ bv1 3) o) (_ bv1 3))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(assert (exists ((o a) (p (_ BitVec 3))) (and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3)) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))))))",
+    "replace": "(assert (exists ((o a)) (and (not (f (g (_ bv1 3) o) (_ bv1 3))) (f (g (_ bv1 3) (d o)) (_ bv1 3)) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "ite ((_ is r) (j i)) false ((_ is b) (j i))",
+    "replace": "((_ is b) (j i))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(assert (forall ((i h)) (= (f (j i) (k i)) (ite ((_ is r) (j i)) false ((_ is b) (j i))))))",
+    "replace": "(assert (forall ((i h)) (= (f (j i) (k i)) ((_ is b) (j i)))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(not (f (g p o) (_ bv1 3)))",
+    "replace": "false",
+    "result": "failure lost"
+  },
+  {
+    "find": "(assert (forall ((i h)) (= (f (j i) (k i)) (ite ((_ is r) (j i)) false ((_ is b) (j i))))))",
+    "replace": "(assert (forall ((i h)) (= (f (j i) (k i)) (not ((_ is r) (j i))))))",
+    "result": "failure lost"
+  },
+  {
+    "find": " (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": " (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3))))",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(f (g p (d o)) (_ bv1 3))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": "(b (c (n i)) (n i))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite ((_ is r) (n i)) r (ite x (b (c (n i)) (n i)) (g (m i) (d (n i)))))",
+    "replace": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "result": "kept"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+    "replace": "(and (not ((_ is r) (j i))) ((_ is b) (j i)))",
+    "result": "not shorter"
+  },
+  {
+    "find": "(declare-fun c (a) (_ BitVec 3))\n",
+    "replace": "",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": " (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))",
+    "replace": " (= (k (ch h)) (_ bv1 3))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": "(g (m i) (d (n i)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_ bv1 3)",
+    "replace": "#b001",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+    "replace": "(not ((_ is r) (j i)))",
+    "result": "failure lost"
+  },
+  {
+    "find": " (f (g p (d o)) (_ bv1 3))",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-const x Bool)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": "(b (_ bv1 3) (n i))",
+    "result": "failure lost"
+  },
+  {
+    "find": " (not (f (g p o) (_ bv1 3)))",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(= (m q) (_ bv1 3))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": "(= (k q) (_ bv1 3))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": "(g (_ bv1 3) o)",
+    "replace": "o",
+    "result": "failure lost"
+  },
+  {
+    "find": "(c (n i))",
+    "replace": "(m i)",
+    "result": "kept"
+  },
+  {
+    "find": "(f (g p (d o)) (_ bv1 3))",
+    "replace": "(f (g p o) (_ bv1 3))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-sort h 0)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-sort l 0)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_ BitVec 3)",
+    "replace": "(_ BitVec 1)",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(_ bv1 3)",
+    "replace": "(_ bv1 1)",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+    "replace": "((_ is b) (j i))",
+    "result": "failure lost"
+  },
+  {
+    "find": " (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3))))",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(g (m i) (n i))",
+    "replace": "(g (m i) o)",
+    "result": "failure lost"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "find": "(= (_ bv1 1) (select a (_ bv1 4)))",
+    "replace": "(select a (_ bv1 4))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(= (_ bv1 1) ((_ extract 2 2) (ite (= (_ bv1 1) (select a (_ bv1 4))) ((_ zero_extend 2) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 2)))))",
+    "replace": "((_ extract 2 2) (ite (= (_ bv1 1) (select a (_ bv1 4))) ((_ zero_extend 2) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 2))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(select (store a (_ bv0 4) (select a (_ bv0 4))) ((_ zero_extend 2) v))",
+    "replace": "(select a ((_ zero_extend 2) v))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvnot (bvcomp (_ bv0 3) (ite (= (_ bv1 1) ((_ extract 2 2) (ite (= (_ bv1 1) (select a (_ bv1 4))) ((_ zero_extend 2) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 2))))) (_ bv1 3) (_ bv0 3))))",
+    "replace": "(not (bvcomp (_ bv0 3) (ite (= (_ bv1 1) ((_ extract 2 2) (ite (= (_ bv1 1) (select a (_ bv1 4))) ((_ zero_extend 2) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 2))))) (_ bv1 3) (_ bv0 3))))",
+    "result": "not smaller"
+  },
+  {
+    "find": "(bvnot (bvand ((_ extract 13 13) (ite (= (_ bv1 1) (select (store a (_ bv0 4) (select a (_ bv0 4))) ((_ zero_extend 2) v))) (concat (bvnot (_ bv0 13)) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 13)))) (bvnot (bvand (select a (concat (_ bv1 1) (bvnot (_ bv0 3)))) (bvnot (select (store a (_ bv0 4) (_ bv0 1)) (concat (bvnot (_ bv0 3)) (select a (_ bv0 4)))))))))",
+    "replace": "(not (bvand ((_ extract 13 13) (ite (= (_ bv1 1) (select (store a (_ bv0 4) (select a (_ bv0 4))) ((_ zero_extend 2) v))) (concat (bvnot (_ bv0 13)) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 13)))) (bvnot (bvand (select a (concat (_ bv1 1) (bvnot (_ bv0 3)))) (bvnot (select (store a (_ bv0 4) (_ bv0 1)) (concat (bvnot (_ bv0 3)) (select a (_ bv0 4)))))))))",
+    "result": "not smaller"
+  },
+  {
+    "find": "(bvnot (_ bv0 13))",
+    "replace": "(_ bv8191 13)",
+    "result": "kept"
+  },
+  {
+    "find": "(concat (_ bv1 1) (bvnot (_ bv0 3)))",
+    "replace": "(_ bv15 4)",
+    "result": "kept"
+  },
+  {
+    "find": "((_ extract 2 2) (ite (= (_ bv1 1) (select a (_ bv1 4))) ((_ zero_extend 2) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 2))))",
+    "replace": "(ite (= (_ bv1 1) (select a (_ bv1 4))) (_ bv0 1) (select a (_ bv0 4)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvnot (bvand ((_ extract 13 13) (ite (= (_ bv1 1) (select (store a (_ bv0 4) (select a (_ bv0 4))) ((_ zero_extend 2) v))) (concat (bvnot (_ bv0 13)) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 13)))) (bvnot (bvand (select a (concat (_ bv1 1) (bvnot (_ bv0 3)))) (bvnot (select (store a (_ bv0 4) (_ bv0 1)) (concat (bvnot (_ bv0 3)) (select a (_ bv0 4)))))))))",
+    "replace": "(bvor (bvnot ((_ extract 13 13) (ite (= (_ bv1 1) (select (store a (_ bv0 4) (select a (_ bv0 4))) ((_ zero_extend 2) v))) (concat (bvnot (_ bv0 13)) (select a (_ bv0 4))) (concat (select a (_ bv0 4)) (_ bv0 13))))) (bvand (select a (concat (_ bv1 1) (bvnot (_ bv0 3)))) (bvnot (select (store a (_ bv0 4) (_ bv0 1)) (concat (bvnot (_ bv0 3)) (select a (_ bv0 4))))))))",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(select (store a (_ bv0 4) (_ bv0 1)) (concat (bvnot (_ bv0 3)) (select a (_ bv0 4))))",
+    "replace": "(select a (concat (bvnot (_ bv0 3)) (select a (_ bv0 4))))",
+    "result": "failure lost"
+  }
+]

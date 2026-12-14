@@ -1,0 +1,8 @@
+(declare-fun _s () Bool)
+(declare-fun u () Bool)
+(declare-fun s () String)
+(declare-fun t () String)
+(assert (distinct "" s))
+(assert (xor u _s (str.prefixof "53" (str.++ s "0"))))
+(assert (or (not (str.contains s t)) _s))
+(check-sat)

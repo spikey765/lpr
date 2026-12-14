@@ -1,0 +1,37 @@
+[
+  {
+    "find": "(push)",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(fp (_ bv0 1) (_ bv0 8) (_ bv0 23))",
+    "replace": "(_ +inf)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(or x (= (_ bv0 32) (t (select (select (store ! (_ bv0 32) (store (select ! (_ bv0 32)) (_ bv0 32) (k (_ bv0 32) (_ bv0 32) (_ bv0 32) (fp (_ bv0 1) (_ bv0 8) (_ bv0 23))))) (ite x (_ bv0 32) (_ bv1 32))) (_ bv0 32))))))",
+    "replace": "(= (_ bv0 32) (t (select (select (store ! (_ bv0 32) (store (select ! (_ bv0 32)) (_ bv0 32) (k (_ bv0 32) (_ bv0 32) (_ bv0 32) (fp (_ bv0 1) (_ bv0 8) (_ bv0 23))))) (ite x (_ bv0 32) (_ bv1 32))) (_ bv0 32))))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x (_ bv0 32) (_ bv1 32))",
+    "replace": "(_ bv0 32)",
+    "result": "failure lost"
+  },
+  {
+    "find": "((S (k (s T) (t T1) (r T2) (st T3))))",
+    "replace": "(S (k (s T) (t T1) (r T2) (st T3)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "()",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-fun ! ()",
+    "replace": "(declare-const !",
+    "result": "kept"
+  }
+]

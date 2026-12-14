@@ -1,0 +1,7 @@
+bin/
+.env
+__pycache__/
+*.pyc
+cases/*/runs/*/candidate.smt2
+artifact/
+tools/ddsmt_patched/ddsmt/

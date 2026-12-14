@@ -1,0 +1,2 @@
+(assert (or (forall ((b Bool)) true) (forall ((b Bool)) (or (exists ((a Bool)) true) (forall ((a Bool)) false) (exists ((b Bool)) (or (forall ((x Bool)) false) (forall ((a Bool)) (not (distinct (and (not b) (or (exists ((x Bool)) true) (forall ((x Bool) (x Bool)) (forall ((x Bool)) false)))) (and (not b) (or (exists ((x Bool)) true) (forall ((x Bool) (x Bool)) (forall ((x Bool)) false)))))))))))))
+(check-sat)

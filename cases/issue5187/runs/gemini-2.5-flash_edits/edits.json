@@ -1,0 +1,57 @@
+[
+  {
+    "find": "(div 1 (div 2 2))",
+    "replace": "1",
+    "result": "failure lost"
+  },
+  {
+    "find": "(set-logic QF_ANIA)",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-const a (Array Bool Int))",
+    "replace": "(declare-const a Int)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(select (store a true 0) v)",
+    "replace": "0",
+    "result": "failure lost"
+  },
+  {
+    "find": "(+ i 2)",
+    "replace": "i",
+    "result": "failure lost"
+  },
+  {
+    "find": "(div 1 (div 2 2))",
+    "replace": "(div 1 1)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(push)",
+    "replace": "",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(pop)",
+    "replace": "",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(* 3 i)",
+    "replace": "i",
+    "result": "failure lost"
+  },
+  {
+    "find": "(store a true 0)",
+    "replace": "a",
+    "result": "failure lost"
+  },
+  {
+    "find": "(div 1 (div 2 2))",
+    "replace": "(div 1 2)",
+    "result": "failure lost"
+  }
+]

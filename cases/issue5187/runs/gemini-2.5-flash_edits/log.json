@@ -1,0 +1,136 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/issue5187/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(div 1 (div 2 2))",
+      "replace": "1"
+    },
+    "result": "failure lost",
+    "secs": 71.0,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(set-logic QF_ANIA)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 71.1,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(declare-const a (Array Bool Int))",
+      "replace": "(declare-const a Int)"
+    },
+    "result": "failure lost",
+    "secs": 71.2,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(select (store a true 0) v)",
+      "replace": "0"
+    },
+    "result": "failure lost",
+    "secs": 71.3,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(+ i 2)",
+      "replace": "i"
+    },
+    "result": "failure lost",
+    "secs": 101.5,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(div 1 (div 2 2))",
+      "replace": "(div 1 1)"
+    },
+    "result": "failure lost",
+    "secs": 141.5,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(push)",
+      "replace": ""
+    },
+    "result": "text not found exactly once",
+    "secs": 141.5,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(pop)",
+      "replace": ""
+    },
+    "result": "text not found exactly once",
+    "secs": 141.5,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(* 3 i)",
+      "replace": "i"
+    },
+    "result": "failure lost",
+    "secs": 141.6,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(store a true 0)",
+      "replace": "a"
+    },
+    "result": "failure lost",
+    "secs": 241.2,
+    "bytes": 244,
+    "tokens": 86
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(div 1 (div 2 2))",
+      "replace": "(div 1 2)"
+    },
+    "result": "failure lost",
+    "secs": 241.3,
+    "bytes": 244,
+    "tokens": 86
+  }
+]

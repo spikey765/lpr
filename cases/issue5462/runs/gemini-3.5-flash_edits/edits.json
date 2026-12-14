@@ -1,0 +1,77 @@
+[
+  {
+    "find": "(bvcomp (_ bv0 32) (bvor (_ bv1 32) (bvlshr ((_ zero_extend 24) (select b (_ bv1 32))) ((_ zero_extend 24) (select b (bvadd k (_ bv2 32)))))))",
+    "replace": "(_ bv0 1)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvcomp (_ bv0 1) (ite (= (_ bv1 32) (bvor ((_ zero_extend 24) (select a m)) (bvadd (bvor (concat (_ bv0 24) (select a (bvnor m (_ bv0 32)))) (bvadd (_ bv1 32) (concat (_ bv0 24) (select a (_ bv1 32))))) ((_ zero_extend 24) (select a (bvadd m (_ bv2 32))))))) (_ bv1 1) (_ bv0 1)))",
+    "replace": "(_ bv0 1)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(store (store (store (store a (bvadd j (_ bv3 32)) (_ bv0 8)) (bvsdiv m (_ bv2 32)) (_ bv0 8)) (bvadd j (_ bv1 32)) (_ bv0 8)) j ((_ extract 7 0) j))",
+    "replace": "a",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-fun k () (_ BitVec 32))\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "((_ zero_extend 24) (select b (bvadd k (_ bv2 32))))",
+    "replace": "(_ bv0 32)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-fun k () (_ BitVec 32))\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvadd k (_ bv2 32))",
+    "replace": "(_ bv2 32)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvsmod (_ bv1 1) (bvshl (ite (= b (store (store (store (store a (bvadd j (_ bv3 32)) (_ bv0 8)) (bvsdiv m (_ bv2 32)) (_ bv0 8)) (bvadd j (_ bv1 32)) (_ bv0 8)) j ((_ extract 7 0) j))) (_ bv1 1) (_ bv0 1)) (bvcomp (_ bv0 1) (ite (= (_ bv1 32) (bvor ((_ zero_extend 24) (select a m)) (bvadd (bvor (concat (_ bv0 24) (select a (bvnor m (_ bv0 32)))) (bvadd (_ bv1 32) (concat (_ bv0 24) (select a (_ bv1 32))))) ((_ zero_extend 24) (select a (bvadd m (_ bv2 32))))))) (_ bv1 1) (_ bv0 1)))))",
+    "replace": "(_ bv0 1)",
+    "result": "failure lost"
+  },
+  {
+    "find": "((_ extract 7 0) j)",
+    "replace": "(_ bv0 8)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvadd (_ bv1 32) (concat (_ bv0 24) (select a (_ bv1 32))))",
+    "replace": "(_ bv1 32)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvnor m (_ bv0 32))",
+    "replace": "m",
+    "result": "failure lost"
+  },
+  {
+    "find": "(concat (_ bv0 24) (select a (_ bv1 32)))",
+    "replace": "((_ zero_extend 24) (select a (_ bv1 32)))",
+    "result": "not shorter"
+  },
+  {
+    "find": " (bvadd k (_ bv2 32))",
+    "replace": " k",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvsdiv m (_ bv2 32))",
+    "replace": "m",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvadd j (_ bv3 32))",
+    "replace": "j",
+    "result": "failure lost"
+  }
+]

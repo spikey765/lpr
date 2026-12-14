@@ -1,0 +1,180 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/issue5236/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 475,
+    "tokens": 209
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(and (exists ((? I)) (not (= t (wh ?)))))",
+      "replace": "(exists ((? I)) (not (= t (wh ?))))"
+    },
+    "result": "kept",
+    "secs": 32.5,
+    "bytes": 469,
+    "tokens": 206
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(((a (o (_ BitVec 2))))))",
+      "replace": "(((c (o (_ BitVec 2))))))"
+    },
+    "result": "not smaller",
+    "secs": 32.5,
+    "bytes": 469,
+    "tokens": 206
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(((wh (_1 a) (_2 (_ BitVec 2))))))",
+      "replace": "(((c_t (_1 a) (_2 (_ BitVec 2))))))"
+    },
+    "result": "not smaller",
+    "secs": 32.5,
+    "bytes": 469,
+    "tokens": 206
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(o (_ BitVec 2))",
+      "replace": "(_ (_ BitVec 2))"
+    },
+    "result": "not smaller",
+    "secs": 32.5,
+    "bytes": 469,
+    "tokens": 206
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(_ bv0 2)",
+      "replace": "#b00"
+    },
+    "result": "kept",
+    "secs": 32.7,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(o (_ BitVec 2))",
+      "replace": "(_ BitVec 2)"
+    },
+    "result": "failure lost",
+    "secs": 72.2,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(_1 a) (_2 (_ BitVec 2))",
+      "replace": "a (_ BitVec 2)"
+    },
+    "result": "failure lost",
+    "secs": 72.3,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "I 0",
+      "replace": "I"
+    },
+    "result": "failure lost",
+    "secs": 72.4,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "((t a))",
+      "replace": "(t a)"
+    },
+    "result": "failure lost",
+    "secs": 133.4,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(forall ((? I))",
+      "replace": "(forall (? I)"
+    },
+    "result": "failure lost",
+    "secs": 133.5,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(exists ((? I))",
+      "replace": "(exists (? I)"
+    },
+    "result": "failure lost",
+    "secs": 133.7,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(o (_ BitVec 2))",
+      "replace": "(_ BitVec 2)"
+    },
+    "result": "failure lost",
+    "secs": 199.1,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(a (_ BitVec 2) a)",
+      "replace": "(a BitVec 2 a)"
+    },
+    "result": "failure lost",
+    "secs": 199.2,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(_ BitVec 2))",
+      "replace": "BitVec 2)"
+    },
+    "result": "text not found exactly once",
+    "secs": 199.2,
+    "bytes": 464,
+    "tokens": 202
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(_2 (_ BitVec 2))",
+      "replace": "(_ BitVec 2)"
+    },
+    "result": "failure lost",
+    "secs": 199.3,
+    "bytes": 464,
+    "tokens": 202
+  }
+]

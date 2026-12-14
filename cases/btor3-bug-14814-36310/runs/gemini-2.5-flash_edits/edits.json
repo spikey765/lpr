@@ -1,0 +1,47 @@
+[
+  {
+    "find": "(= (_ bv0 1) (bvnot (",
+    "replace": "(= (_ bv1 1) (",
+    "result": "failure lost"
+  },
+  {
+    "find": "(bvcomp (_ bv0 1) (bvnot (ite (bvult (_ bv0 14) ((_ zero_extend 13) (select a (_ bv0 1)))) (_ bv1 1) (_ bv0 1))))",
+    "replace": "(ite (bvult (_ bv0 14) ((_ zero_extend 13) (select a (_ bv0 1)))) (_ bv1 1) (_ bv0 1))",
+    "result": "kept"
+  },
+  {
+    "find": "(bvand (bvnot (select (store a (_ bv1 1) (_ bv0 1)) b)) (bvcomp (_ bv0 1) (select (store a b (_ bv0 1)) (_ bv0 1))))",
+    "replace": "(bvnot (bvor (select (store a (_ bv1 1) (_ bv0 1)) b) (select (store a b (_ bv0 1)) (_ bv0 1))))",
+    "result": "kept"
+  },
+  {
+    "find": "(select a (_ bv0 1))",
+    "replace": "(select a b)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite (bvult (_ bv0 14) ((_ zero_extend 13) (select a (_ bv0 1)))) (_ bv1 1) (_ bv0 1))",
+    "replace": "(select a (_ bv0 1))",
+    "result": "kept"
+  },
+  {
+    "find": "(store a b (_ bv0 1))",
+    "replace": "(store a b b)",
+    "result": "kept"
+  },
+  {
+    "find": "(bvnot (bvand (select a (_ bv0 1)) (bvnot (bvor (select (store a (_ bv1 1) (_ bv0 1)) b) (select (store a b b) (_ bv0 1)))))))",
+    "replace": "(bvor (bvnot (select a (_ bv0 1))) (select (store a (_ bv1 1) (_ bv0 1)) b) (select (store a b b) (_ bv0 1)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(store a (_ bv1 1) (_ bv0 1))",
+    "replace": "(store a (_ bv1 1) b)",
+    "result": "kept"
+  },
+  {
+    "find": "(select (store a b b) (_ bv0 1))",
+    "replace": "(select (store a b b) b)",
+    "result": "failure lost"
+  }
+]

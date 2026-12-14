@@ -1,0 +1,160 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-3.1-flash-lite",
+    "start": "cases/cast-case10/ddsmt_best.smt2",
+    "secs": 0.0,
+    "bytes": 406
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(abs (str.len a))",
+      "replace": "(str.len a)"
+    },
+    "result": "failure lost",
+    "secs": 5.5,
+    "bytes": 406
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(str.from_int (str.len (str.substr a 0 1)))",
+      "replace": "(str.from_int (str.len a))"
+    },
+    "result": "failure lost",
+    "secs": 5.8,
+    "bytes": 406
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-fun a () String)",
+      "replace": "(declare-const a String)"
+    },
+    "result": "kept",
+    "secs": 10.6,
+    "bytes": 405
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-fun b () String)",
+      "replace": "(declare-const b String)"
+    },
+    "result": "kept",
+    "secs": 10.8,
+    "bytes": 404
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(str.from_int 0)",
+      "replace": "(str.from_int 0)"
+    },
+    "result": "text not found exactly once",
+    "secs": 10.8,
+    "bytes": 404
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(str.from_int (str.len b))",
+      "replace": "(str.from_int (str.len b))"
+    },
+    "result": "text not found exactly once",
+    "secs": 10.9,
+    "bytes": 404
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(str.substr a 0 1)",
+      "replace": "a"
+    },
+    "result": "failure lost",
+    "secs": 14.2,
+    "bytes": 404
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(str.from_int (str.len a))",
+      "replace": "a"
+    },
+    "result": "failure lost",
+    "secs": 14.6,
+    "bytes": 404
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(abs (str.len a))",
+      "replace": "(str.len a)"
+    },
+    "result": "failure lost",
+    "secs": 14.8,
+    "bytes": 404
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(str.from_int (str.len (str.substr a 0 1)))",
+      "replace": "(str.from_int (str.len a))"
+    },
+    "result": "failure lost",
+    "secs": 40.7,
+    "bytes": 404
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(str.replace (str.from_int (str.len b)) (str.from_int 0) \"\")",
+      "replace": "(str.from_int (str.len b))"
+    },
+    "result": "failure lost",
+    "secs": 41.0,
+    "bytes": 404
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(str.from_int (abs (str.len a)))",
+      "replace": "(str.from_int (str.len a))"
+    },
+    "result": "failure lost",
+    "secs": 41.2,
+    "bytes": 404
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(declare-const a String)",
+      "replace": "(declare-fun a () String)"
+    },
+    "result": "not shorter",
+    "secs": 44.0,
+    "bytes": 404
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(declare-const b String)",
+      "replace": "(declare-fun b () String)"
+    },
+    "result": "not shorter",
+    "secs": 44.0,
+    "bytes": 404
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(str.from_int 0)",
+      "replace": "(int.to.str 0)"
+    },
+    "result": "text not found exactly once",
+    "secs": 44.0,
+    "bytes": 404
+  }
+]

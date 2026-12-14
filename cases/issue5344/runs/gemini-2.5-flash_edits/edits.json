@@ -1,0 +1,67 @@
+[
+  {
+    "find": "(ite ((_ is b) (j i)) true false)",
+    "replace": "((_ is b) (j i))",
+    "result": "kept"
+  },
+  {
+    "find": "(or (f (g p (d o)) (_ bv1 3)))",
+    "replace": "(f (g p (d o)) (_ bv1 3))",
+    "result": "kept"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+    "replace": "(and (not ((_ is r) (j i))) ((_ is b) (j i)))",
+    "result": "not smaller"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+    "replace": "((_ is b) (j i))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": "(b (c (n i)) (n i))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": "(exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3))))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": "(not (f (g p o) (_ bv1 3)))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": "(g (m i) (d (n i)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3)) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))))",
+    "replace": "(and (not (f (g p o) (_ bv1 3))) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "((_ is b) (j i))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": "((_ is r) (n i))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": "(= (m q) (_ bv1 3))",
+    "replace": "true",
+    "result": "failure lost"
+  }
+]

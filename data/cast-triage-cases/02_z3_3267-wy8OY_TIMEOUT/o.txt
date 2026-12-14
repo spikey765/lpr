@@ -1,0 +1,6 @@
+(error "line 23 column 104: unknown constant r4")
+(error "line 34 column 228: unknown constant q1")
+(error "line 35 column 53: unknown constant q1")
+(error "line 38 column 95: unknown constant q1")
+(error "line 40 column 62: unknown constant q1")
+(error "line 48 column 17: unknown constant q1")

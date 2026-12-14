@@ -1,0 +1,114 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-3.5-flash",
+    "start": "cases/issue5462/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 884,
+    "tokens": 352
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvadd k (_ bv2 32))",
+      "replace": "k"
+    },
+    "result": "failure lost",
+    "secs": 39.6,
+    "bytes": 884,
+    "tokens": 352
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvadd j (_ bv3 32))",
+      "replace": "j"
+    },
+    "result": "failure lost",
+    "secs": 39.8,
+    "bytes": 884,
+    "tokens": 352
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvsdiv m (_ bv2 32))",
+      "replace": "m"
+    },
+    "result": "failure lost",
+    "secs": 39.9,
+    "bytes": 884,
+    "tokens": 352
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvadd j (_ bv1 32))",
+      "replace": "j"
+    },
+    "result": "failure lost",
+    "secs": 40.0,
+    "bytes": 884,
+    "tokens": 352
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(bvnor m (_ bv0 32))",
+      "replace": "m"
+    },
+    "result": "failure lost",
+    "secs": 40.2,
+    "bytes": 884,
+    "tokens": 352
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(concat (_ bv0 24) (select a (_ bv1 32)))",
+      "replace": "((_ zero_extend 24) (select a (_ bv1 32)))"
+    },
+    "result": "failure lost",
+    "secs": 117.4,
+    "bytes": 884,
+    "tokens": 352
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(concat (_ bv0 24) (select a (bvnor m (_ bv0 32))))",
+      "replace": "((_ zero_extend 24) (select a (bvnor m (_ bv0 32))))"
+    },
+    "result": "failure lost",
+    "secs": 117.6,
+    "bytes": 884,
+    "tokens": 352
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "((_ extract 7 0) j)",
+      "replace": "(_ bv0 8)"
+    },
+    "result": "failure lost",
+    "secs": 117.8,
+    "bytes": 884,
+    "tokens": 352
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(bvadd m (_ bv2 32))",
+      "replace": "m"
+    },
+    "result": "failure lost",
+    "secs": 117.9,
+    "bytes": 884,
+    "tokens": 352
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "secs": 0.0,
+    "bytes": 884
+  },
+  {
+    "round": 1,
+    "event": "rejected",
+    "candidate_bytes": 242,
+    "secs": 40.8,
+    "bytes": 884
+  },
+  {
+    "round": 2,
+    "event": "rejected",
+    "candidate_bytes": 1947,
+    "secs": 111.9,
+    "bytes": 884
+  },
+  {
+    "round": 3,
+    "event": "rejected",
+    "candidate_bytes": 599,
+    "secs": 156.4,
+    "bytes": 884
+  }
+]

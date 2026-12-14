@@ -1,0 +1,152 @@
+[
+  {
+    "find": "(o (_ BitVec 2))",
+    "replace": "(_ BitVec 2)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_1 a)",
+    "replace": "a",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_2 (_ BitVec 2))",
+    "replace": "(_ BitVec 2)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(and (exists ((? I)) (not (= t (wh ?)))))",
+    "replace": "(exists ((? I)) (not (= t (wh ?))))",
+    "result": "kept"
+  },
+  {
+    "find": "(w ?)",
+    "replace": "?",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_ bv0 2)",
+    "replace": "#b00",
+    "result": "kept"
+  },
+  {
+    "find": "(((wh (_1 a) (_2 (_ BitVec 2))))))",
+    "replace": "(((_ (_1 a) (_2 (_ BitVec 2)))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(ite (bvslt (h ?) (_ bv0 2)) e r)",
+    "replace": "e",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(ite (bvslt (h ?) #b00) e r)",
+    "replace": "e",
+    "result": "failure lost"
+  },
+  {
+    "find": "((t a))",
+    "replace": "(t a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(forall ((? I)) (= (w (w ?) (h ?) (wh ?)) (w (ite (bvslt (h ?) #b00) e r) (h ?) (wh ?)))))",
+    "replace": "(forall (? I) (= (w (w ?) (h ?) (wh ?)) (w (ite (bvslt (h ?) #b00) e r) (h ?) (wh ?)))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(exists ((? I)) (not (= t (wh ?))))",
+    "replace": "(exists (? I) (not (= t (wh ?))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(exists ((t a)) (exists ((? I)) (not (= t (wh ?))))))",
+    "replace": "(exists ((t a) (? I)) (not (= t (wh ?))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-sort I 0)",
+    "replace": "(declare-sort I)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-fun e () a)",
+    "replace": "(declare-const e a)",
+    "result": "kept"
+  },
+  {
+    "find": "(declare-fun r () a)",
+    "replace": "(declare-const r a)",
+    "result": "kept"
+  },
+  {
+    "find": "(a (_ BitVec 2) a)",
+    "replace": "(a a a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "((a 0))",
+    "replace": "(a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "((t 0))",
+    "replace": "(t)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(((wh (_1 a) (_2 (_ BitVec 2))))))",
+    "replace": "(((wh)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(((a (o (_ BitVec 2))))))",
+    "replace": "(((a)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(not (= t (wh ?)))",
+    "replace": "(distinct t (wh ?))",
+    "result": "kept"
+  },
+  {
+    "find": "(o (_ BitVec 2))",
+    "replace": "(o BitVec 2)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_1 a)",
+    "replace": "a",
+    "result": "failure lost"
+  },
+  {
+    "find": "(a (_ BitVec 2) a)",
+    "replace": "(a BitVec 2 a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(h (I) (_ BitVec 2))",
+    "replace": "(h (I) BitVec 2)",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(_2 (_ BitVec 2))",
+    "replace": "(_2 BitVec 2)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(o (_ BitVec 2))",
+    "replace": "(_ BitVec 2)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_1 a)",
+    "replace": "a",
+    "result": "failure lost"
+  },
+  {
+    "find": "(_2 (_ BitVec 2))",
+    "replace": "(_ BitVec 2)",
+    "result": "failure lost"
+  }
+]

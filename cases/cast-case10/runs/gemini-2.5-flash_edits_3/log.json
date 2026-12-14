@@ -1,0 +1,158 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/cast-case10/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 406,
+    "tokens": 106
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(abs (str.len a))",
+      "replace": "(str.len a)"
+    },
+    "result": "failure lost",
+    "secs": 35.5,
+    "bytes": 406,
+    "tokens": 106
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(str.replace (str.from_int 0) (str.from_int (str.len (str.substr a 0 1))) \"\")",
+      "replace": "(str.replace \"0\" (str.from_int (str.len (str.substr a 0 1))) \"\")"
+    },
+    "result": "kept",
+    "secs": 35.7,
+    "bytes": 393,
+    "tokens": 103
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(str.replace (str.from_int 0) (str.replace (str.from_int (str.len b)) (str.from_int 0) \"\") (str.replace (str.from_int (abs (str.len a))) (str.from_int (str.len b)) (str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))))",
+      "replace": "(str.replace \"0\" (str.replace (str.from_int (str.len b)) (str.from_int 0) \"\") (str.replace (str.from_int (abs (str.len a))) (str.from_int (str.len b)) (str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))))"
+    },
+    "result": "kept",
+    "secs": 35.9,
+    "bytes": 380,
+    "tokens": 100
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(str.replace (str.from_int (str.len b)) (str.from_int 0) \"\")",
+      "replace": "(str.replace (str.from_int (str.len b)) \"0\" \"\")"
+    },
+    "result": "kept",
+    "secs": 36.1,
+    "bytes": 367,
+    "tokens": 97
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(str.replace (str.from_int 0) (str.from_int (str.len b)) (str.from_int (str.len a)))",
+      "replace": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))"
+    },
+    "result": "kept",
+    "secs": 36.3,
+    "bytes": 354,
+    "tokens": 94
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-fun a () String)",
+      "replace": "(declare-const a String)"
+    },
+    "result": "kept",
+    "secs": 114.3,
+    "bytes": 353,
+    "tokens": 92
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-fun b () String)",
+      "replace": "(declare-const b String)"
+    },
+    "result": "kept",
+    "secs": 114.6,
+    "bytes": 352,
+    "tokens": 90
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(str.substr a 0 1)",
+      "replace": "(str.at a 0)"
+    },
+    "result": "kept",
+    "secs": 114.8,
+    "bytes": 346,
+    "tokens": 89
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(str.replace \"0\" (str.from_int (str.len (str.at a 0))) \"\")",
+      "replace": "\"0\""
+    },
+    "result": "failure lost",
+    "secs": 178.9,
+    "bytes": 346,
+    "tokens": 89
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))",
+      "replace": "(ite (= (str.len b) 0) (str.from_int (str.len a)) \"0\")"
+    },
+    "result": "not smaller",
+    "secs": 178.9,
+    "bytes": 346,
+    "tokens": 89
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(str.replace \"0\" (str.from_int (str.len b)) (str.from_int (str.len a)))",
+      "replace": "\"\""
+    },
+    "result": "failure lost",
+    "secs": 246.6,
+    "bytes": 346,
+    "tokens": 89
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(str.from_int (str.len b))",
+      "replace": "\"0\""
+    },
+    "result": "text not found exactly once",
+    "secs": 246.6,
+    "bytes": 346,
+    "tokens": 89
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(str.from_int (abs (str.len a)))",
+      "replace": "(str.from_int (str.len a))"
+    },
+    "result": "failure lost",
+    "secs": 406.2,
+    "bytes": 346,
+    "tokens": 89
+  }
+]

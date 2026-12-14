@@ -1,0 +1,132 @@
+[
+  {
+    "find": "(declare-const x Bool)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": " (ite ((_ is b) (j i)) true false)",
+    "replace": " true",
+    "result": "failure lost"
+  },
+  {
+    "find": " (or (f (g p (d o)) (_ bv1 3)))",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": " (ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": " (g (m i) (d (n i)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o))))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": " (ite ((_ is b) (j i)) true false)",
+    "replace": " ((_ is b) (j i))",
+    "result": "kept"
+  },
+  {
+    "find": " (or (f (g p (d o)) (_ bv1 3)))",
+    "replace": " (f (g p (d o)) (_ bv1 3))",
+    "result": "kept"
+  },
+  {
+    "find": " (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3))))",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-sort h 0)\n(declare-fun j (h) a)\n(declare-fun k (h) (_ BitVec 3))\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-sort l 0)\n(declare-fun m (l) (_ BitVec 3))\n(declare-fun n (l) a)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(assert (exists ((o a) (p (_ BitVec 3))) (and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3)) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))))))",
+    "replace": "(assert (not (f (g (_ bv1 3) o) (_ bv1 3))))\n(assert (f (g (_ bv1 3) (d o)) (_ bv1 3)))\n(declare-const o a)",
+    "result": "failure lost"
+  },
+  {
+    "find": "(= (g (m i) (n i)) (ite ((_ is r) (n i)) r (ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))))",
+    "replace": "(= (g (m i) (n i)) (ite x (b (c (n i)) (n i)) (g (m i) (d (n i)))))",
+    "result": "kept"
+  },
+  {
+    "find": "(_ bv1 3)",
+    "replace": "#b001",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": "(b (c (n i)) (n i))",
+    "result": "failure lost"
+  },
+  {
+    "find": " (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3))))",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-fun c (a) (_ BitVec 3))",
+    "replace": "",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+    "replace": "((_ is b) (j i))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3)) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))))\n",
+    "replace": "(and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3)) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))))\n",
+    "result": "text not found exactly once"
+  },
+  {
+    "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+    "replace": "(not ((_ is r) (j i)))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(b (c (n i)) (n i))",
+    "replace": "r",
+    "result": "failure lost"
+  },
+  {
+    "find": "(not (f (g p o) (_ bv1 3)))",
+    "replace": "true",
+    "result": "failure lost"
+  },
+  {
+    "find": " (d o)",
+    "replace": " o",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-fun f (a (_ BitVec 3)) Bool)",
+    "replace": "(declare-fun f (a (_ BitVec 3)) Bool)",
+    "result": "not shorter"
+  },
+  {
+    "find": "(assert (forall ((i h)) (= (f (j i) (k i)) (ite ((_ is r) (j i)) false ((_ is b) (j i))))))",
+    "replace": "(assert (forall ((i h)) (= (f (j i) (k i)) ((_ is b) (j i)))))",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-const x Bool)",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": " (ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+    "replace": " (b (c (n i)) (n i))",
+    "result": "failure lost"
+  }
+]

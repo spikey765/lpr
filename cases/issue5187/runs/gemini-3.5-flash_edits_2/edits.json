@@ -1,0 +1,27 @@
+[
+  {
+    "find": "(set-logic QF_ANIA)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(declare-const v Bool)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": " (select (store a true 0) v)",
+    "replace": " 1",
+    "result": "failure lost"
+  },
+  {
+    "find": "(push)\n(assert (< 0 (* (+ i 2) (select (store a true 0) v))))\n(check-sat)\n(pop)\n",
+    "replace": "",
+    "result": "failure lost"
+  },
+  {
+    "find": "(assert (= (* 3 i) (div 1 (div 2 2))))",
+    "replace": "(assert (= i (div 1 (div 2 2))))",
+    "result": "failure lost"
+  }
+]

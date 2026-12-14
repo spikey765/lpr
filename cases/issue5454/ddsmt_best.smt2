@@ -1,0 +1,6 @@
+(set-logic ALIA)
+(declare-fun i () Int)
+(declare-fun r () (Array Int Bool))
+(declare-fun a () (Array Bool (Array Int Bool)))
+(assert (= (store a (>= i 0) r) (store a false (store (store r 0 true) i true))))
+(check-sat)

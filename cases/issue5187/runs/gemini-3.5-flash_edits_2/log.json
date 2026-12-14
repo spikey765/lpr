@@ -1,0 +1,60 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-3.5-flash",
+    "start": "cases/issue5187/ddsmt_best.smt2",
+    "secs": 0.0,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(set-logic QF_ANIA)\n",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 21.2,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(declare-const v Bool)\n",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 21.3,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": " (select (store a true 0) v)",
+      "replace": " 1"
+    },
+    "result": "failure lost",
+    "secs": 51.5,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(push)\n(assert (< 0 (* (+ i 2) (select (store a true 0) v))))\n(check-sat)\n(pop)\n",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 51.6,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(assert (= (* 3 i) (div 1 (div 2 2))))",
+      "replace": "(assert (= i (div 1 (div 2 2))))"
+    },
+    "result": "failure lost",
+    "secs": 51.7,
+    "bytes": 244
+  }
+]

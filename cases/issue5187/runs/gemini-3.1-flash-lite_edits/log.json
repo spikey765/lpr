@@ -1,0 +1,200 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-3.1-flash-lite",
+    "start": "cases/issue5187/ddsmt_best.smt2",
+    "secs": 0.0,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(div 1 (div 2 2))",
+      "replace": "1"
+    },
+    "result": "failure lost",
+    "secs": 3.5,
+    "bytes": 244
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(push)\n(assert (< 0 (* (+ i 2) (select (store a true 0) v))))\n(check-sat)\n(pop)",
+      "replace": "(assert (< 0 (* (+ i 2) (select (store a true 0) v))))\n(check-sat)"
+    },
+    "result": "kept",
+    "secs": 3.7,
+    "bytes": 231
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(set-logic QF_ANIA)",
+      "replace": "(set-logic QF_AUFLIA)"
+    },
+    "result": "not shorter",
+    "secs": 3.7,
+    "bytes": 231
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "declare-const v Bool",
+      "replace": "declare-const v Bool"
+    },
+    "result": "not shorter",
+    "secs": 3.7,
+    "bytes": 231
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(declare-const a (Array Bool Int))",
+      "replace": "(declare-const a (Array Bool Int))"
+    },
+    "result": "not shorter",
+    "secs": 3.7,
+    "bytes": 231
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(push)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 7.6,
+    "bytes": 231
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(pop)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 7.7,
+    "bytes": 231
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(check-sat)\n(pop)\n(check-sat)",
+      "replace": "(check-sat)"
+    },
+    "result": "failure lost",
+    "secs": 7.8,
+    "bytes": 231
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "declare-const",
+      "replace": "declare-fun"
+    },
+    "result": "text not found exactly once",
+    "secs": 7.8,
+    "bytes": 231
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "set-logic QF_ANIA",
+      "replace": "set-logic QF_AUFNIA"
+    },
+    "result": "not shorter",
+    "secs": 7.8,
+    "bytes": 231
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "declare-const v Bool",
+      "replace": "declare-fun v () Bool"
+    },
+    "result": "not shorter",
+    "secs": 21.1,
+    "bytes": 231
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "declare-const i Int",
+      "replace": "declare-fun i () Int"
+    },
+    "result": "not shorter",
+    "secs": 21.1,
+    "bytes": 231
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "declare-const a (Array Bool Int)",
+      "replace": "declare-fun a () (Array Bool Int)"
+    },
+    "result": "not shorter",
+    "secs": 21.1,
+    "bytes": 231
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "set-logic QF_ANIA",
+      "replace": "set-logic QF_NIA"
+    },
+    "result": "failure lost",
+    "secs": 21.2,
+    "bytes": 231
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "select (store a true 0) v",
+      "replace": "ite v 0 (select a v)"
+    },
+    "result": "failure lost",
+    "secs": 51.3,
+    "bytes": 231
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "declare-const",
+      "replace": "declare-fun"
+    },
+    "result": "text not found exactly once",
+    "secs": 54.7,
+    "bytes": 231
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "v Bool",
+      "replace": "v () Bool"
+    },
+    "result": "not shorter",
+    "secs": 54.7,
+    "bytes": 231
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "i Int",
+      "replace": "i () Int"
+    },
+    "result": "not shorter",
+    "secs": 54.8,
+    "bytes": 231
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "a (Array Bool Int)",
+      "replace": "a () (Array Bool Int)"
+    },
+    "result": "not shorter",
+    "secs": 54.8,
+    "bytes": 231
+  }
+]

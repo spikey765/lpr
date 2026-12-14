@@ -1,0 +1,301 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-3.5-flash",
+    "start": "cases/issue5344/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 779,
+    "tokens": 375
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(or (f (g p (d o)) (_ bv1 3)))",
+      "replace": "(f (g p (d o)) (_ bv1 3))"
+    },
+    "result": "kept",
+    "secs": 147.0,
+    "bytes": 774,
+    "tokens": 372
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(ite ((_ is b) (j i)) true false)",
+      "replace": "((_ is b) (j i))"
+    },
+    "result": "kept",
+    "secs": 147.2,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+      "replace": "(b (c (n i)) (n i))"
+    },
+    "result": "failure lost",
+    "secs": 147.3,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(ite x",
+      "replace": "(ite true"
+    },
+    "result": "not smaller",
+    "secs": 147.4,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+      "replace": "(not ((_ is r) (j i)))"
+    },
+    "result": "failure lost",
+    "secs": 213.8,
+    "bytes": 757,
+    "tokens": 367
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(b (c (n i)) (n i))",
+      "replace": "(b (m i) (n i))"
+    },
+    "result": "kept",
+    "secs": 214.0,
+    "bytes": 753,
+    "tokens": 364
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))",
+      "replace": "(= (j q) (g (_ bv1 3) o))"
+    },
+    "result": "failure lost",
+    "secs": 214.0,
+    "bytes": 753,
+    "tokens": 364
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(and (= o (n q)) (= (m q) (_ bv1 3)))",
+      "replace": "(= o (n q))"
+    },
+    "result": "failure lost",
+    "secs": 214.1,
+    "bytes": 753,
+    "tokens": 364
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(g (_ bv1 3) o)",
+      "replace": "(g p o)"
+    },
+    "result": "failure lost",
+    "secs": 284.5,
+    "bytes": 753,
+    "tokens": 364
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(= (m q) (_ bv1 3))",
+      "replace": "(= (m q) p)"
+    },
+    "result": "kept",
+    "secs": 284.7,
+    "bytes": 745,
+    "tokens": 360
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(= (k q) (_ bv1 3))",
+      "replace": "(= (k q) p)"
+    },
+    "result": "kept",
+    "secs": 284.8,
+    "bytes": 737,
+    "tokens": 356
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(f (g p o) (_ bv1 3))",
+      "replace": "(f (g p o) p)"
+    },
+    "result": "kept",
+    "secs": 285.0,
+    "bytes": 729,
+    "tokens": 352
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(f (g p (d o)) (_ bv1 3))",
+      "replace": "(f (g p (d o)) p)"
+    },
+    "result": "kept",
+    "secs": 285.2,
+    "bytes": 721,
+    "tokens": 348
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(and (not (f (g p o) p)) (f (g p (d o)) p)",
+      "replace": "(and (f (g p (d o)) p)"
+    },
+    "result": "failure lost",
+    "secs": 356.4,
+    "bytes": 721,
+    "tokens": 348
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(ite ((_ is r) (n i)) r (ite x (b (m i) (n i)) (g (m i) (d (n i)))))",
+      "replace": "(ite x (b (m i) (n i)) (g (m i) (d (n i))))"
+    },
+    "result": "kept",
+    "secs": 356.6,
+    "bytes": 696,
+    "tokens": 333
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(and (= (k q) p) (= (j q) (g (_ bv1 3) o)))",
+      "replace": "(= (k q) p)"
+    },
+    "result": "failure lost",
+    "secs": 356.7,
+    "bytes": 696,
+    "tokens": 333
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "((_ is b) (j i))",
+      "replace": "true"
+    },
+    "result": "failure lost",
+    "secs": 356.8,
+    "bytes": 696,
+    "tokens": 333
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": " (exists ((q h)) (and (= (k q) p) (= (j q) (g (_ bv1 3) o)))))",
+      "replace": ")"
+    },
+    "result": "failure lost",
+    "secs": 356.9,
+    "bytes": 696,
+    "tokens": 333
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(declare-datatypes ((a 0)) (((r) (b (c (_ BitVec 3)) (d a)))))",
+      "replace": "(declare-datatype a ((r) (b (c (_ BitVec 3)) (d a))))"
+    },
+    "result": "kept",
+    "secs": 393.1,
+    "bytes": 687,
+    "tokens": 326
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(_ bv1 3)",
+      "replace": "#b001"
+    },
+    "result": "kept",
+    "secs": 393.3,
+    "bytes": 683,
+    "tokens": 322
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "((r)",
+      "replace": "(r"
+    },
+    "result": "failure lost",
+    "secs": 469.4,
+    "bytes": 683,
+    "tokens": 322
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(exists ((o a) (p (_ BitVec 3)))",
+      "replace": "(exists ((o a) (p (_ BitVec 3)) (q l))"
+    },
+    "result": "not smaller",
+    "secs": 469.5,
+    "bytes": 683,
+    "tokens": 322
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(exists ((q l)) (and (= o (n q)) (= (m q) p)))",
+      "replace": "(and (= o (n q)) (= (m q) p))"
+    },
+    "result": "failure lost",
+    "secs": 469.6,
+    "bytes": 683,
+    "tokens": 322
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(and (= o (n q)) (= (m q) p))",
+      "replace": "(= (m q) p)"
+    },
+    "result": "failure lost",
+    "secs": 540.5,
+    "bytes": 683,
+    "tokens": 322
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(ite x (b (m i) (n i)) (g (m i) (d (n i))))",
+      "replace": "(b (m i) (n i))"
+    },
+    "result": "failure lost",
+    "secs": 540.6,
+    "bytes": 683,
+    "tokens": 322
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": "(ite ((_ is r) (j i)) false ((_ is b) (j i)))",
+      "replace": "((_ is b) (j i))"
+    },
+    "result": "failure lost",
+    "secs": 616.8,
+    "bytes": 683,
+    "tokens": 322
+  }
+]

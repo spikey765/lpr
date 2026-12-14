@@ -1,0 +1,180 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-2.5-flash",
+    "start": "cases/z3-4737/ddsmt_best.smt2",
+    "temperature": 0.7,
+    "thinking": "default",
+    "rounds": 10,
+    "patience": 3,
+    "secs": 0.0,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(set-option:fp.xform.inline_eager false)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 64.5,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "\"00\"",
+      "replace": "\"\""
+    },
+    "result": "not smaller",
+    "secs": 64.5,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(= \"\" (str.at match_str 0))",
+      "replace": "false"
+    },
+    "result": "failure lost",
+    "secs": 64.6,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(declare-var l_in (Array Int Int))",
+      "replace": "(declare-var l_in Int)"
+    },
+    "result": "failure lost",
+    "secs": 64.8,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "Bool Bool Bool Bool Bool Bool Bool Bool Bool",
+      "replace": "Bool"
+    },
+    "result": "failure lost",
+    "secs": 64.9,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-var b_3_0_0 Bool)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 149.7,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-var b_3_0_1 Bool)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 149.8,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-var b_3_1_1 Bool)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 149.9,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-var b_3_1_2 Bool)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 150.0,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-var b_3_2_2 Bool)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 150.1,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(and (funcR__sem 0 0 \"\" l_out1 0 l_out2 ind_out2 b_10_0_0 b_10_0_1 b_10_1_1 false b_10_1_2 b_10_2_2 b_10_0_3 b_10_1_3 b_10_2_3 b_10_3_3) (funcR__sem 0 0 \"00\" l_out1 0 l_out2 ind_out2 b_3_0_0 b_3_0_1 b_3_1_1 true b_3_1_2 b_3_2_2 b_3_0_3 b_3_1_3 b_3_2_3 b_3_3_3) (funcR__sem 0 0 \"\" l_out1 0 l_out2 ind_out2 b_5_0_0 true b_5_1_1 b_5_0_2 b_5_1_2 b_5_2_2 b_5_0_3 b_5_1_3 b_5_2_3 b_5_3_3))",
+      "replace": "(funcR__sem 0 0 \"\" l_out1 0 l_out2 ind_out2 b_10_0_0 b_10_0_1 b_10_1_1 false b_10_1_2 b_10_2_2 b_10_0_3 b_10_1_3 b_10_2_3 b_10_3_3)"
+    },
+    "result": "failure lost",
+    "secs": 219.4,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(=> true (funcR__sem n1 n2 match_str l_in ind_in l_out1 ind_out1 false (= \"\" (str.at match_str 0)) false false false false false false false false false false false false false)))",
+      "replace": "(funcR__sem n1 n2 match_str l_in ind_in l_out1 ind_out1 false (= \"\" (str.at match_str 0)) false false false false false false false false false false false false false)"
+    },
+    "result": "text not found exactly once",
+    "secs": 219.4,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(Array Int Int)",
+      "replace": "(Array Int)"
+    },
+    "result": "text not found exactly once",
+    "secs": 219.4,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(Array Int Int)",
+      "replace": "(Array Int)"
+    },
+    "result": "text not found exactly once",
+    "secs": 219.4,
+    "bytes": 1782,
+    "tokens": 342
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(Array Int Int)",
+      "replace": "(Array Int)"
+    },
+    "result": "text not found exactly once",
+    "secs": 219.5,
+    "bytes": 1782,
+    "tokens": 342
+  }
+]

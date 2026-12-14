@@ -1,0 +1,490 @@
+[
+  {
+    "round": 0,
+    "event": "start",
+    "model": "gemini-3.1-flash-lite",
+    "start": "cases/issue5344/ddsmt_best.smt2",
+    "secs": 0.0,
+    "bytes": 779
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(declare-const x Bool)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 3.8,
+    "bytes": 779
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+      "replace": "(g (m i) (d (n i)))"
+    },
+    "result": "failure lost",
+    "secs": 4.0,
+    "bytes": 779
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(ite ((_ is r) (j i)) false (ite ((_ is b) (j i)) true false))",
+      "replace": "((_ is b) (j i))"
+    },
+    "result": "failure lost",
+    "secs": 4.1,
+    "bytes": 779
+  },
+  {
+    "round": 1,
+    "edit": {
+      "find": "(or (f (g p (d o)) (_ bv1 3)))",
+      "replace": "(f (g p (d o)) (_ bv1 3))"
+    },
+    "result": "kept",
+    "secs": 4.3,
+    "bytes": 774
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(_ BitVec 3)",
+      "replace": "(_ BitVec 1)"
+    },
+    "result": "text not found exactly once",
+    "secs": 9.9,
+    "bytes": 774
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(_ bv1 3)",
+      "replace": "(_ bv1 1)"
+    },
+    "result": "text not found exactly once",
+    "secs": 9.9,
+    "bytes": 774
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-sort h 0)",
+      "replace": "(declare-sort h)"
+    },
+    "result": "failure lost",
+    "secs": 10.0,
+    "bytes": 774
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-sort l 0)",
+      "replace": "(declare-sort l)"
+    },
+    "result": "failure lost",
+    "secs": 10.1,
+    "bytes": 774
+  },
+  {
+    "round": 2,
+    "edit": {
+      "find": "(declare-datatypes ((a 0))",
+      "replace": "(declare-datatypes ((a))"
+    },
+    "result": "failure lost",
+    "secs": 10.2,
+    "bytes": 774
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(declare-fun j (h) a)",
+      "replace": "(declare-fun j (h)a)"
+    },
+    "result": "kept",
+    "secs": 14.5,
+    "bytes": 773
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(declare-fun n (l) a)",
+      "replace": "(declare-fun n (l)a)"
+    },
+    "result": "kept",
+    "secs": 14.6,
+    "bytes": 772
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(declare-fun k (h) (_ BitVec 3))",
+      "replace": "(declare-fun k (h)(_ BitVec 3))"
+    },
+    "result": "kept",
+    "secs": 14.8,
+    "bytes": 771
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(declare-fun m (l) (_ BitVec 3))",
+      "replace": "(declare-fun m (l)(_ BitVec 3))"
+    },
+    "result": "kept",
+    "secs": 15.0,
+    "bytes": 770
+  },
+  {
+    "round": 3,
+    "edit": {
+      "find": "(exists ((o a) (p (_ BitVec 3)))",
+      "replace": "(exists ((o a)(p (_ BitVec 3)))"
+    },
+    "result": "kept",
+    "secs": 15.2,
+    "bytes": 769
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(declare-fun f (a (_ BitVec 3)) Bool)",
+      "replace": "(declare-fun f (a (_ BitVec 3))Bool)"
+    },
+    "result": "kept",
+    "secs": 19.2,
+    "bytes": 768
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(declare-fun g ((_ BitVec 3) a) a)",
+      "replace": "(declare-fun g ((_ BitVec 3)a)a)"
+    },
+    "result": "kept",
+    "secs": 19.4,
+    "bytes": 766
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(declare-fun k (h)(_ BitVec 3))",
+      "replace": "(declare-fun k (h)(_ BitVec 3))"
+    },
+    "result": "not shorter",
+    "secs": 19.4,
+    "bytes": 766
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(declare-fun m (l)(_ BitVec 3))",
+      "replace": "(declare-fun m (l)(_ BitVec 3))"
+    },
+    "result": "not shorter",
+    "secs": 19.4,
+    "bytes": 766
+  },
+  {
+    "round": 4,
+    "edit": {
+      "find": "(declare-const x Bool)",
+      "replace": "(declare-const x Bool)"
+    },
+    "result": "not shorter",
+    "secs": 19.4,
+    "bytes": 766
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(declare-fun f (a (_ BitVec 3))Bool)",
+      "replace": "(declare-fun f (a(_ BitVec 3))Bool)"
+    },
+    "result": "kept",
+    "secs": 25.4,
+    "bytes": 765
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(declare-fun g ((_ BitVec 3)a)a)",
+      "replace": "(declare-fun g ((_ BitVec 3)a)a)"
+    },
+    "result": "not shorter",
+    "secs": 25.4,
+    "bytes": 765
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(declare-fun j (h)a)",
+      "replace": "(declare-fun j (h)a)"
+    },
+    "result": "not shorter",
+    "secs": 25.4,
+    "bytes": 765
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(declare-fun n (l)a)",
+      "replace": "(declare-fun n (l)a)"
+    },
+    "result": "not shorter",
+    "secs": 25.4,
+    "bytes": 765
+  },
+  {
+    "round": 5,
+    "edit": {
+      "find": "(exists ((o a)(p (_ BitVec 3)))",
+      "replace": "(exists ((o a)(p(_ BitVec 3)))"
+    },
+    "result": "kept",
+    "secs": 25.6,
+    "bytes": 764
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(ite ((_ is r) (j i)) false (ite ((_ is b) (j i)) true false))",
+      "replace": "((_ is b) (j i))"
+    },
+    "result": "failure lost",
+    "secs": 30.3,
+    "bytes": 764
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))",
+      "replace": "(g (m i) (d (n i)))"
+    },
+    "result": "failure lost",
+    "secs": 30.4,
+    "bytes": 764
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(declare-const x Bool)",
+      "replace": ""
+    },
+    "result": "failure lost",
+    "secs": 30.5,
+    "bytes": 764
+  },
+  {
+    "round": 6,
+    "edit": {
+      "find": "(and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3))",
+      "replace": "(and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3))"
+    },
+    "result": "not shorter",
+    "secs": 30.5,
+    "bytes": 764
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(declare-sort h 0)",
+      "replace": "(declare-sort h)"
+    },
+    "result": "failure lost",
+    "secs": 68.6,
+    "bytes": 764
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(declare-sort l 0)",
+      "replace": "(declare-sort l)"
+    },
+    "result": "failure lost",
+    "secs": 68.7,
+    "bytes": 764
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(assert (forall ((i h)) (= (f (j i) (k i)) (ite ((_ is r) (j i)) false (ite ((_ is b) (j i)) true false)))))",
+      "replace": "(assert(forall((i h))(=(f(j i)(k i))(ite((_ is r)(j i))false(ite((_ is b)(j i))true false)))))"
+    },
+    "result": "kept",
+    "secs": 68.9,
+    "bytes": 750
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(assert (forall ((i l)) (= (g (m i) (n i)) (ite ((_ is r) (n i)) r (ite x (b (c (n i)) (n i)) (g (m i) (d (n i))))))))",
+      "replace": "(assert(forall((i l))(=(g(m i)(n i))(ite((_ is r)(n i))r(ite x(b(c(n i))(n i))(g(m i)(d(n i))))))))"
+    },
+    "result": "kept",
+    "secs": 69.1,
+    "bytes": 731
+  },
+  {
+    "round": 7,
+    "edit": {
+      "find": "(assert (exists ((o a)(p(_ BitVec 3))) (and (not (f (g p o) (_ bv1 3))) (f (g p (d o)) (_ bv1 3)) (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3)))) (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))))))",
+      "replace": "(assert(exists((o a)(p(_ bv1 3)))(and(not(f(g p o)(_ bv1 3)))(f(g p(d o))(_ bv1 3))(exists((q l))(and(= o(n q))(=(m q)(_ bv1 3))))(exists((q h))(and(=(k q)(_ bv1 3))(=(j q)(g(_ bv1 3)o)))))))"
+    },
+    "result": "failure lost",
+    "secs": 69.2,
+    "bytes": 731
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": "(assert (exists ((o a)(p(_ BitVec 3)))",
+      "replace": "(assert(exists((o a)(p(_ BitVec 3))))"
+    },
+    "result": "failure lost",
+    "secs": 73.7,
+    "bytes": 731
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": " (and (not (f (g p o) (_ bv1 3)))",
+      "replace": "(and(not(f(g p o)(_ bv1 3)))"
+    },
+    "result": "kept",
+    "secs": 73.8,
+    "bytes": 726
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": " (f (g p (d o)) (_ bv1 3))",
+      "replace": "(f(g p(d o))(_ bv1 3))"
+    },
+    "result": "kept",
+    "secs": 74.0,
+    "bytes": 722
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": " (exists ((q l)) (and (= o (n q)) (= (m q) (_ bv1 3))))",
+      "replace": "(exists((q l))(and(= o(n q))(=(m q)(_ bv1 3))))"
+    },
+    "result": "kept",
+    "secs": 74.2,
+    "bytes": 714
+  },
+  {
+    "round": 8,
+    "edit": {
+      "find": " (exists ((q h)) (and (= (k q) (_ bv1 3)) (= (j q) (g (_ bv1 3) o)))))))",
+      "replace": "(exists((q h))(and(=(k q)(_ bv1 3))(=(j q)(g(_ bv1 3)o))))))"
+    },
+    "result": "failure lost",
+    "secs": 74.3,
+    "bytes": 714
+  },
+  {
+    "round": 9,
+    "edit": {
+      "find": "(declare-datatypes ((a 0))",
+      "replace": "(declare-datatypes((a))"
+    },
+    "result": "failure lost",
+    "secs": 80.2,
+    "bytes": 714
+  },
+  {
+    "round": 9,
+    "edit": {
+      "find": "(declare-fun f (a(_ BitVec 3))Bool)",
+      "replace": "(declare-fun f (a(_ BitVec 3)) Bool)"
+    },
+    "result": "not shorter",
+    "secs": 80.2,
+    "bytes": 714
+  },
+  {
+    "round": 9,
+    "edit": {
+      "find": "(declare-fun g ((_ BitVec 3)a)a)",
+      "replace": "(declare-fun g ((_ BitVec 3) a) a)"
+    },
+    "result": "not shorter",
+    "secs": 80.3,
+    "bytes": 714
+  },
+  {
+    "round": 9,
+    "edit": {
+      "find": "(declare-fun j (h)a)",
+      "replace": "(declare-fun j (h) a)"
+    },
+    "result": "not shorter",
+    "secs": 80.3,
+    "bytes": 714
+  },
+  {
+    "round": 9,
+    "edit": {
+      "find": "(declare-fun n (l)a)",
+      "replace": "(declare-fun n (l) a)"
+    },
+    "result": "not shorter",
+    "secs": 80.3,
+    "bytes": 714
+  },
+  {
+    "round": 10,
+    "edit": {
+      "find": "(declare-fun f (a(_ BitVec 3))Bool)",
+      "replace": "(declare-fun f(a(_ BitVec 3))Bool)"
+    },
+    "result": "kept",
+    "secs": 88.3,
+    "bytes": 713
+  },
+  {
+    "round": 10,
+    "edit": {
+      "find": "(declare-fun g ((_ BitVec 3)a)a)",
+      "replace": "(declare-fun g((_ BitVec 3)a)a)"
+    },
+    "result": "kept",
+    "secs": 88.5,
+    "bytes": 712
+  },
+  {
+    "round": 10,
+    "edit": {
+      "find": "(declare-fun j (h)a)",
+      "replace": "(declare-fun j(h)a)"
+    },
+    "result": "kept",
+    "secs": 88.7,
+    "bytes": 711
+  },
+  {
+    "round": 10,
+    "edit": {
+      "find": "(declare-fun k (h)(_ BitVec 3))",
+      "replace": "(declare-fun k(h)(_ BitVec 3))"
+    },
+    "result": "kept",
+    "secs": 88.9,
+    "bytes": 710
+  },
+  {
+    "round": 10,
+    "edit": {
+      "find": "(declare-fun m (l)(_ BitVec 3))",
+      "replace": "(declare-fun m(l)(_ BitVec 3))"
+    },
+    "result": "kept",
+    "secs": 89.1,
+    "bytes": 709
+  }
+]
